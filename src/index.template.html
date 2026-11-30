@@ -675,7 +675,10 @@ const pct = v => v==null ? "-" : Math.round(v*100) + "%";
 
 const start = parse(D.meta.start), exam = parse(D.meta.exam);
 const today = new Date(); today.setHours(0,0,0,0);
-const daysLeft = Math.max(0, Math.round((exam - today)/DAY));
+/* Countdown runs to the last study day (the day before the exam): nothing gets done on exam day. */
+const lastDay = new Date(exam.getTime() - DAY);
+const daysLeft = Math.max(0, Math.round((lastDay - today)/DAY));
+const isExam = today >= exam;
 const dayIdx = Math.min(D.days.length, Math.max(1, Math.floor((today - start)/DAY) + 1));
 const dateOf = n => new Date(start.getTime() + (n-1)*DAY);
 
@@ -700,11 +703,11 @@ const hoursDone = D.days.reduce((s,d)=>s+(d.actualHours || (dayDone(d) ? d.hours
 
 /* ---------- nav + hero ---------- */
 const words = ["Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty","Twenty-one","Twenty-two","Twenty-three"];
-$("#navCount").innerHTML = daysLeft === 0 ? "<span>Exam day</span>" : `<span>${daysLeft}</span> days`;
+$("#navCount").innerHTML = isExam ? "<span>Exam day</span>" : daysLeft === 0 ? "<span>Last day</span>" : `<span>${daysLeft}</span> days left`;
 if (daysLeft > 0 && daysLeft < words.length) { $("#heroDays").textContent = words[daysLeft] + (daysLeft===1?" day":" days"); $(".hero h1").setAttribute("aria-label", words[daysLeft] + " days to a clean AFM pass."); }
-if (daysLeft === 0) $("#heroDays").textContent = "Exam day.";
+if (daysLeft === 0) $("#heroDays").textContent = isExam ? "Exam day." : "Last study day";
 $("#dialNum").textContent = daysLeft;
-$("#dialCap").innerHTML = `day${daysLeft===1?"":"s"} until <b>${fmt(exam)}</b>`;
+$("#dialCap").innerHTML = `day${daysLeft===1?"":"s"} left, last study day <b>${fmt(lastDay)}</b>`;
 $("#finaleDate").innerHTML = esc(fmt(exam)) + "<span>.</span>";
 $("#updated").textContent = "Last updated " + fmt(parse(D.meta.updated));
 
@@ -781,7 +784,7 @@ $("#updated").textContent = "Last updated " + fmt(parse(D.meta.updated));
 
 (function next(){
   const d = D.days[dayIdx-1];
-  $("#nextLabel").textContent = daysLeft===0 ? "Exam day" : `Day ${d.day}, ${fmt(dateOf(d.day))}, ${d.hours} h`;
+  $("#nextLabel").textContent = isExam ? "Exam day" : `Day ${d.day}, ${fmt(dateOf(d.day))}, ${d.hours} h`;
   $("#nextFocus").textContent = d.focus;
   $("#nextTasks").textContent = d.tasks;
   const qs = D.questions.filter(q => q.day===d.day && q.tier!=="Mock");
@@ -812,9 +815,9 @@ const stepsOf = d => d.steps && d.steps.length ? d.steps : d.tasks.split(/\.\s+(
   const d = D.days[dayIdx-1];
   const m1 = D.meta.mock1 ? Math.round((parse(D.meta.mock1) - today)/DAY) : null;
   const plural = (n, w) => `${n} ${w}${n===1?"":"s"}`;
-  $("#tdEyebrow").textContent = daysLeft===0 ? "Exam day" : `Today · Day ${d.day} · ${fmt(dateOf(d.day))} · ${d.hours} h`;
+  $("#tdEyebrow").textContent = isExam ? "Exam day" : `Today · Day ${d.day} · ${fmt(dateOf(d.day))} · ${d.hours} h`;
   $("#tdCounts").innerHTML = (m1!=null && m1>0 ? `<span class="td-count hot"><b>${plural(m1,"day")}</b> to Mock 1</span>` : m1===0 ? `<span class="td-count hot"><b>Mock 1</b> is today</span>` : "")
-    + `<span class="td-count"><b>${plural(daysLeft,"day")}</b> to the exam</span>`
+    + (isExam ? `<span class="td-count hot"><b>Exam day</b></span>` : daysLeft===0 ? `<span class="td-count"><b>Last study day</b> · exam tomorrow</span>` : `<span class="td-count"><b>${plural(daysLeft,"day")}</b> left · last study day ${fmt(lastDay)}</span>`)
     + `<span class="td-count"><b>${(D.methods||[]).filter(x=>x.status==="todo").length}</b> methods never done</span>`;
   $("#tdFocus").textContent = d.focus;
   $("#tdReality").innerHTML = d.reality ? esc(d.reality) : "Do today's list in order. Mark each question, then send the marks here.";

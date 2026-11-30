@@ -5,7 +5,7 @@ window.AFM_DATA = {
   "start": "2026-11-19",
   "exam": "2026-12-11",
   "updated": "2026-11-30",
-  "planRule": "Every calculation method in the AFM syllabus attempted at least once before Mock 1 on 4 Dec. The Mar/Jun 2026 and Sep/Dec 2025 papers are kept unseen for the mocks.",
+  "planRule": "Every calculation method in the syllabus learned and attempted before Mock 1 on 4 Dec. New topic: learn it first, attempt that question, then a second one unseen. Mar/Jun 2026 and Sep/Dec 2025 papers kept unseen for the mocks.",
   "mock1": "2026-12-04"
  },
  "topicFrequency": {
@@ -127,64 +127,49 @@ window.AFM_DATA = {
    "day": 12,
    "phase": "2 Plug the gaps",
    "hours": 3.5,
-   "focus": "Swaps and collars: hedging tools you have never touched",
-   "tasks": "Watch the numerical and narrative questions video. Attempt Fitzharis unseen in 45 minutes and mark it. Read the swap valuation article. Drill Pault (a)(i) and (b). Write your hedging checklist from memory.",
+   "focus": "Swaps and collars: learn them, then do Fitzharis",
+   "tasks": "Learn interest rate swaps and collars from Fitzharis's tutor material and model answer. Attempt Fitzharis yourself. Mark it.",
    "steps": [
     {
-     "t": "15 min",
-     "do": "Watch the ACCA video on numerical and narrative questions. It targets your biggest leak: blank discussion parts."
-    },
-    {
-     "t": "45 min",
-     "do": "Fitzharis Co, timed and unseen. Spreadsheet for (a), word processor for (b) and (c).",
+     "t": "2 h",
+     "do": "LEARN. Open Fitzharis's tutor folder, notes and workings, plus the model answer. Work through (a) line by line: how each swap leg is paid, why the collar uses a bought put and a sold call, how each % result is built. Write the method in your own words as you go. Read the ACCA interest rate article if your tutor material does not cover collars.",
      "q": "Q21"
     },
     {
-     "t": "20 min",
-     "do": "Mark it in Gemini (afm-examiner, one question per chat) and send the result here to log."
+     "t": "45 min",
+     "do": "Close the answer. Attempt Fitzharis yourself, timed, with only your own method notes. This is a SEEN attempt: the point is to reproduce the method, not to be surprised by it."
     },
     {
      "t": "20 min",
-     "do": "Read the article on interest rate forwards and swap valuation."
-    },
-    {
-     "t": "30 min",
-     "do": "Pault Co (a)(i) and (b) only: forward rates from the spot yield curve, then the swap's value. Check against the model answer line by line.",
-     "q": "Q19"
+     "do": "Mark it in Gemini (afm-examiner) and send the result here. Anything you could not reproduce goes in the ledger."
     },
     {
      "t": "15 min",
-     "do": "From memory, one page: loan v deposit, buy v sell, calls v puts, both collar legs, both swap legs. Photograph it."
+     "do": "Watch the ACCA video on numerical and narrative questions: it is aimed at your blank-discussion habit."
     }
    ],
    "notes": [
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
     "Swap: net cost = your own borrowing + swap leg you pay - swap leg you receive. Fitzharis asks for the rates paid between counterparties, so show every leg.",
-    "Collar on a LOAN: buy a put (cap) and sell a call (floor) on IR futures. Collar on a DEPOSIT: buy a call, sell a put. Net premium = premium paid - premium received.",
+    "Collar on a LOAN: buy a put (cap) and sell a call (floor) on IR futures. Collar on a DEPOSIT: buy a call, sell a put. Net premium = paid - received.",
     "Options on IR futures: a put pays off when the futures price falls (rates rise). Exercise only if it is in the money at the expected closing futures price.",
-    "Forward rate from spot rates: (1+s2)^2/(1+s1) - 1. The fair swap rate makes PV(fixed leg) = PV(floating leg at the forward rates).",
-    "Option value goes up with time to expiry and volatility (calls and puts). A higher risk-free rate raises call value and lowers put value. That is Fitzharis (c)."
+    "Option value rises with time to expiry and volatility (calls and puts). A higher risk-free rate raises call value and lowers put value: Fitzharis (c)."
    ],
    "media": [
-    {
-     "kind": "video",
-     "title": "Dealing with numerical and narrative questions in AFM",
-     "url": "https://youtu.be/kG30S_v432U",
-     "why": "Your scripts lose 20+ marks a time on blank narrative. Watch for how to split time between the two."
-    },
-    {
-     "kind": "article",
-     "title": "Determining interest rate forwards and their application to swap valuation",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/interest-rate-swap-valuation.html",
-     "why": "Exactly the method in Pault (a)(i) and (b). Copy its layout."
-    },
     {
      "kind": "article",
      "title": "How to answer an interest rate risk management question",
      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/hedging.html",
-     "why": "Read the part on collars and swaps before Fitzharis if you have 10 spare minutes."
+     "why": "Read during the learn block if the tutor notes are thin on collars."
+    },
+    {
+     "kind": "video",
+     "title": "Dealing with numerical and narrative questions in AFM",
+     "url": "https://youtu.be/kG30S_v432U",
+     "why": "Your scripts lose 20+ marks a time on blank narrative."
     }
    ],
-   "reality": "Swaps and collars: never calculated one. Interest rate risk was in 5 of the last 8 sittings. If one turns up on Friday's mock and you freeze, that is 15 marks gone on the most predictable topic in the paper. Do it tonight, not 'tomorrow morning'."
+   "reality": "You've never calculated a swap or a collar, so tonight you LEARN them properly, then prove it on Fitzharis. Interest rate risk was in 5 of the last 8 sittings. Two hours of learning now beats sitting frozen on Friday."
   },
   {
    "status": null,
@@ -192,94 +177,79 @@ window.AFM_DATA = {
    "day": 13,
    "phase": "2 Plug the gaps",
    "hours": 8,
-   "focus": "Cost of capital, APV, bonds and dividend capacity",
-   "tasks": "APV video, then Amberle timed and marked. M&M formula video and bond article, then the Kingtim bond drill. Dividend policy video, then Cadnam timed and marked. Build a re-gearing template.",
+   "focus": "Learn APV and bonds, then prove it unseen on Pault",
+   "tasks": "Learn APV, then attempt Amberle. Learn bond valuation and the yield curve, then attempt Kingtim (b)(i)-(iii). Then Pault (a)(i) and (b) unseen.",
    "steps": [
     {
-     "t": "20 min",
-     "do": "Watch the ACCA topic explainer on Adjusted Present Value."
-    },
-    {
-     "t": "45 min",
-     "do": "Amberle Co, timed. Full APV in the spreadsheet; (b) in the word processor.",
+     "t": "2 h",
+     "do": "LEARN APV. Watch the ACCA APV explainer, then work through Amberle's tutor notes and model answer line by line: ungeared Ke, base-case NPV, issue costs, tax shield, subsidy. Write the APV template in your own words.",
      "q": "Q31"
     },
     {
+     "t": "45 min",
+     "do": "Attempt Amberle yourself from a blank sheet (your template only, no answer open)."
+    },
+    {
      "t": "20 min",
      "do": "Mark it in Gemini and log it here."
     },
     {
-     "t": "15 min",
-     "do": "Watch how to use the AFM Modigliani and Miller formula (on the formula sheet since Sep 2024)."
-    },
-    {
-     "t": "20 min",
-     "do": "Read the bond valuation and bond yields article."
-    },
-    {
-     "t": "40 min",
-     "do": "Kingtim Co (b)(i)-(iii) only: current WACC, new bond value + yield to maturity, revised Ke and WACC. Check against the model answer.",
+     "t": "1.5 h",
+     "do": "LEARN bonds. Read the ACCA bond valuation and yield article and the swap valuation article. Then work through Kingtim's model answer for (b)(i)-(iii): Kd from the yield curve + credit spread, bond value, yield to maturity, revised Ke and WACC.",
      "q": "Q60"
     },
     {
-     "t": "20 min",
-     "do": "Watch the ACCA topic explainer on dividend theory and dividend policy."
-    },
-    {
-     "t": "45 min",
-     "do": "Cadnam Co, timed. Give (c) eight applied points for eight marks.",
-     "q": "Q10"
-    },
-    {
-     "t": "20 min",
-     "do": "Mark it in Gemini and log it here."
+     "t": "40 min",
+     "do": "Close the answer and redo Kingtim (b)(i)-(iii) yourself. Check line by line."
     },
     {
      "t": "30 min",
-     "do": "Watch the cost of capital explainer, then build your re-gearing template: asset beta, equity beta, Ke, Kd from the yield curve, WACC."
+     "do": "UNSEEN: Pault (a)(i) and (b). Forward rates from the spot yield curve and the swap's value use what you learned this afternoon, so this is your second exposure. Check against the model answer.",
+     "q": "Q19"
     }
    ],
    "notes": [
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
     "APV = base-case NPV at the UNGEARED cost of equity (asset beta into CAPM) - issue costs + PV of the tax shield + PV of any subsidy.",
-    "Issue costs: gross up the amount raised = funds needed / (1 - cost %). Check whether the question says they are tax-deductible.",
-    "Tax shield = interest x tax rate, discounted at the pre-tax cost of debt (or the risk-free rate if the question tells you to). Use debt capacity if the question says so.",
-    "Subsidised loan benefit = (normal rate - subsidised rate) x loan x (1 - tax), discounted at the normal cost of debt.",
-    "Bond value = coupons and redemption discounted at the spot yield curve rate + the credit spread for that rating and year. YTM = the IRR of price against those flows.",
-    "Dividend capacity = free cash flow to equity: operating cash flow after tax and interest, less reinvestment (replacement + growth capex, working capital), plus or minus debt flows."
+    "Issue costs: amount raised = funds needed / (1 - cost %). Check whether they are tax-deductible.",
+    "Tax shield = interest x tax rate, discounted at the pre-tax cost of debt (or the risk-free rate if told to).",
+    "Subsidised loan = (normal rate - subsidised rate) x loan x (1 - tax), discounted at the normal cost of debt.",
+    "Bond value = each flow discounted at the spot yield curve rate + the credit spread for its rating. YTM = the IRR of price against those flows.",
+    "Forward rate from spot rates: (1+s2)^2/(1+s1) - 1. Fair swap rate makes PV(fixed) = PV(floating at forwards)."
    ],
    "media": [
     {
      "kind": "video",
      "title": "Topic explainer: Adjusted Present Value",
      "url": "https://youtu.be/U7Wk4DeVilQ",
-     "why": "Before Amberle. Watch for the order: base case, then each financing side effect."
-    },
-    {
-     "kind": "video",
-     "title": "How to use the AFM Modigliani and Miller formula",
-     "url": "https://www.youtube.com/watch?v=ePQ3fnW6Y3M",
-     "why": "When the rearranged M&M formula applies and when it does not."
+     "why": "Start of the APV learn block."
     },
     {
      "kind": "article",
      "title": "Bond valuation and bond yields",
      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/bond-valuation-yields.html",
-     "why": "Bond price, yield to maturity, spot yield curve. Exactly Kingtim (b)(ii)."
+     "why": "Start of the bonds learn block: bond price, YTM, spot yield curve."
+    },
+    {
+     "kind": "article",
+     "title": "Determining interest rate forwards and their application to swap valuation",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/interest-rate-swap-valuation.html",
+     "why": "Read before Pault: it is the exact method."
     },
     {
      "kind": "video",
-     "title": "Topic explainer: Dividend theory & dividend policy",
-     "url": "https://youtu.be/pKqbOef2XeA",
-     "why": "Before Cadnam: dividend capacity and signalling arguments for (b)."
+     "title": "How to use the AFM Modigliani and Miller formula",
+     "url": "https://www.youtube.com/watch?v=ePQ3fnW6Y3M",
+     "why": "When the rearranged M&M formula applies (formula sheet since Sep 2024)."
     },
     {
      "kind": "video",
      "title": "Topic explainer: Cost of capital",
      "url": "https://youtu.be/ZF0vSvGap68",
-     "why": "Re-gearing betas and WACC: the spine of every Section A valuation."
+     "why": "If re-gearing still feels shaky after Joshua."
     }
    ],
-   "reality": "APV was in 3 of the last 8 sittings. You have done ZERO. Bonds and credit spreads sit inside nearly every cost of capital working and you have done zero. Stop hoping they skip it this time."
+   "reality": "APV was in 3 of the last 8 sittings and you've done zero. Bonds and credit spreads sit inside nearly every cost of capital working. Today you learn them properly, so by tonight they are methods you own, not hopes."
   },
   {
    "status": null,
@@ -287,29 +257,25 @@ window.AFM_DATA = {
    "day": 14,
    "phase": "2 Plug the gaps",
    "hours": 8,
-   "focus": "Valuations you haven't done: IPO, FCFE, demerger",
-   "tasks": "Read the reverse takeovers article, then Zulla timed and marked. Valuations video, then Garnod timed and marked. Defence and restructuring videos, then Newimber timed and marked. Business valuations article.",
+   "focus": "Learn valuations and demergers: Zulla, then Garnod unseen, then Newimber",
+   "tasks": "Learn IPO valuation (DVM, FCFF) and reverse takeovers, then attempt Zulla. Garnod unseen. Learn demergers, then attempt Newimber.",
    "steps": [
     {
-     "t": "20 min",
-     "do": "Read the reverse takeovers article; skim alternative methods of listing."
+     "t": "2 h",
+     "do": "LEARN valuations. Watch the ACCA valuations explainer, read the reverse takeovers article, then work through Zulla's model answer line by line: dividend model with changing growth, historical growth rate, FCFF from profit.",
+     "q": "Q11"
     },
     {
      "t": "45 min",
-     "do": "Zulla Co, timed: DVM and free cash flow values, then IPO v reverse takeover.",
-     "q": "Q11"
+     "do": "Close the answer and attempt Zulla yourself."
     },
     {
      "t": "20 min",
      "do": "Mark it in Gemini and log it here."
     },
     {
-     "t": "20 min",
-     "do": "Watch the ACCA topic explainer on valuations."
-    },
-    {
      "t": "45 min",
-     "do": "Garnod Co, timed: FCFE value, minimum price, price for 60% of gains, defences.",
+     "do": "UNSEEN: Garnod. FCFE is the same family as the FCF valuations you have done, so this is your second exposure.",
      "q": "Q02"
     },
     {
@@ -317,83 +283,68 @@ window.AFM_DATA = {
      "do": "Mark it in Gemini and log it here."
     },
     {
-     "t": "25 min",
-     "do": "Watch the explainers on defence strategies and on corporate restructuring."
+     "t": "1.5 h",
+     "do": "LEARN demergers. Watch the ACCA corporate restructuring explainer, then work through Newimber's tutor notes and model answer: how the WACC changes when a division leaves, then the FCF value of the new company.",
+     "q": "Q14"
     },
     {
      "t": "45 min",
-     "do": "Newimber Co, timed: change in WACC on a demerger, FCF value of the new company.",
-     "q": "Q14"
+     "do": "Close the answer and attempt Newimber yourself."
     },
     {
      "t": "20 min",
      "do": "Mark it in Gemini and log it here."
-    },
-    {
-     "t": "30 min",
-     "do": "Read the business valuations article; one line per method on when to use it."
     }
    ],
    "notes": [
-    "DVM with non-constant growth: PV of the low dividends (years 1-3) + [D4 / (Ke - g)] discounted 3 years. The growing perpetuity is valued at the end of year 3.",
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
+    "DVM with changing growth: PV of the low dividends (years 1-3) + [D4 / (Ke - g)] discounted 3 years.",
     "Historical growth = (latest / earliest)^(1/years) - 1. Zulla: revenue 358 to 603 over 5 years.",
-    "FCFF from profit: profit after tax + depreciation (TAD) + interest x (1 - t) - cash investment. Firm value = FCFF(1+g)/(WACC - g); equity = firm value - debt.",
-    "FCFE value = FCFE(1+g)/(Ke - g). Gains = combined value - (acquirer + target values). Price = target value + its share of the gains.",
-    "Demerger: the remaining company's asset beta changes once the division's beta weight leaves. Re-gear to get the new Ke and WACC.",
-    "Reverse takeover: faster and cheaper, raises no new money directly, takes on the shell's history, and regulators may still require IPO-style disclosure."
+    "FCFF from profit: profit after tax + TAD + interest x (1 - t) - cash investment. Firm value = FCFF(1+g)/(WACC - g); equity = firm - debt.",
+    "FCFE value = FCFE(1+g)/(Ke - g). Gains = combined value - (acquirer + target). Price = target value + its share of the gains.",
+    "Demerger: the remaining company's asset beta changes once the division's weight leaves. Re-gear for the new Ke and WACC.",
+    "Reverse takeover: faster and cheaper, raises no new money directly, inherits the shell's history; regulators may still demand IPO-level disclosure."
    ],
    "media": [
-    {
-     "kind": "article",
-     "title": "Reverse takeovers",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/reverse-takeovers.html",
-     "why": "Zulla (c) is answered by this article: benefits and drawbacks against an IPO."
-    },
-    {
-     "kind": "article",
-     "title": "Alternative methods of listing",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/learning-outcome-c1f.html",
-     "why": "IPO v Dutch auction, SPAC, direct listing. A fresh-syllabus area, so skim it."
-    },
     {
      "kind": "video",
      "title": "Topic explainer: Valuations",
      "url": "https://www.youtube.com/watch?v=895nNnHbsmA",
-     "why": "Before Garnod: which cash flow goes with which discount rate."
+     "why": "Start of the valuations learn block."
+    },
+    {
+     "kind": "article",
+     "title": "Reverse takeovers",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/reverse-takeovers.html",
+     "why": "Zulla (c) is answered by this article."
     },
     {
      "kind": "video",
      "title": "Topic explainer: Defence strategies against hostile M&A",
      "url": "https://youtu.be/4GKssXlcv5k",
-     "why": "Garnod (c) and Joshua (b)(v), which you left blank twice."
+     "why": "Before Garnod (c); you also left Joshua (b)(v) blank twice."
     },
     {
      "kind": "video",
      "title": "Topic explainer: Corporate restructuring",
      "url": "https://youtu.be/md3E_woKB4g",
-     "why": "Demergers, sell-offs and MBOs before Newimber."
-    },
-    {
-     "kind": "article",
-     "title": "Business valuations",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/business-valuations.html",
-     "why": "How to tackle a valuation question end to end."
+     "why": "Start of the demerger learn block."
     }
    ],
-   "reality": "M&A and valuation was in 7 of the last 8 sittings: it is coming on the 11th, full stop. You've done P/E and FCF to the firm. Dividend valuation, FCFE and demergers? Nothing. A 50-mark Section A on one of those and you're scrambling. Not happening."
+   "reality": "M&A and valuation was in 7 of the last 8 sittings. Today is the biggest learning day before the mock: dividend valuation, FCFE and demergers go from zero to done. Learn properly, then do them yourself, no shortcuts."
   },
   {
    "status": null,
    "actualHours": null,
    "day": 15,
    "phase": "2 Plug the gaps",
-   "hours": 8,
-   "focus": "Section A hedging report, ratio analysis, money market hedge",
-   "tasks": "Northney as a full Section A report and mark it. GCR timed and marked. Adverane money market drill. Eview (a) drill. Interest rate article. Mock set-up and an early night.",
+   "hours": 7,
+   "focus": "Second exposures, unseen: Northney, Eview; learn ratios, then GCR",
+   "tasks": "Northney unseen as a full Section A report. Learn ratio analysis from the High K Co answer, then attempt GCR. Learn the money market hedge, then redo it. Eview (a) unseen. Mock set-up and an early night.",
    "steps": [
     {
      "t": "90 min",
-     "do": "Northney Co, full Section A under exam conditions. Stop Excel at 45 minutes, then write the report.",
+     "do": "UNSEEN: Northney, full Section A under exam conditions (second collar exposure after Fitzharis; netting and futures you already know). Stop Excel at 45 minutes and write the report.",
      "q": "Q20"
     },
     {
@@ -401,8 +352,12 @@ window.AFM_DATA = {
      "do": "Mark it in Gemini; log the report and professional marks separately."
     },
     {
+     "t": "30 min",
+     "do": "LEARN ratio analysis: read the High K Co answer in papers/Dec 2017 - Answers.pdf (Q3) for structure: which ratios, how they are grouped, how omissions are written up."
+    },
+    {
      "t": "45 min",
-     "do": "GCR, timed: 10 marks of ratios and trends, 10 of discussion including omissions.",
+     "do": "Attempt GCR: 10 marks of ratios and trends, 10 of discussion including omissions.",
      "q": "Q16"
     },
     {
@@ -410,39 +365,33 @@ window.AFM_DATA = {
      "do": "Mark it in Gemini and log it here."
     },
     {
-     "t": "20 min",
-     "do": "Adverane Co (a): money market hedge lines first, then futures. Check against the model answer.",
+     "t": "30 min",
+     "do": "LEARN the money market hedge from Adverane's model answer (a), then close it and redo the money market lines from a blank sheet.",
      "q": "Q47"
     },
     {
      "t": "30 min",
-     "do": "Eview Co (a) calculation only, then read the model answer for (b).",
+     "do": "UNSEEN: Eview (a) calculation only (second restructuring exposure after Newimber), then read the model answer for (b).",
      "q": "Q25"
     },
     {
      "t": "30 min",
-     "do": "Mock set-up: spreadsheet layout, report skeleton (To/From/Date/Subject, introduction, headings, conclusion), one pass over the formula sheet. In bed by 11."
+     "do": "Mock set-up: spreadsheet layout, report skeleton, one pass over the formula sheet. In bed by 11."
     }
    ],
    "notes": [
-    "Multilateral netting: a who-owes-whom table, convert at spot to one currency, net per company, then show the single payment each way.",
-    "Currency futures: buy or sell the contract currency, the first month after the transaction date, contracts = amount / contract size, lock-in rate by the basis method.",
-    "Collar for a DEPOSIT = buy a call (floor) + sell a put (cap). The call pays off if rates fall.",
-    "Money market hedge, foreign receipt: borrow the foreign PV now (interest rate x months/12), convert at spot, deposit at home. Payment: the reverse.",
-    "Ratios: ROCE, operating margin, asset turnover, gearing, interest cover, liquidity, EPS, P/E, dividend cover, plus per-unit KPIs. Compare with the competitor on level and trend. Name the omissions: those are easy marks."
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
+    "Multilateral netting: a who-owes-whom table, convert at spot, net per company, single payment each way.",
+    "Collar for a DEPOSIT = buy a call (floor) + sell a put (cap).",
+    "Money market hedge, foreign receipt: borrow the foreign PV now (rate x months/12), convert at spot, deposit at home. Payment: the reverse.",
+    "Ratios: ROCE, margin, asset turnover, gearing, interest cover, liquidity, EPS, P/E, dividend cover, per-unit KPIs. Compare level and trend with the competitor. Name the omissions."
    ],
    "media": [
     {
      "kind": "article",
      "title": "How to answer a foreign exchange risk management question",
      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/foreign-exchange-risk-mgt.html",
-     "why": "Before Northney: what each piece of FX data in the scenario is for."
-    },
-    {
-     "kind": "video",
-     "title": "Topic explainer: Marking to market",
-     "url": "https://youtu.be/GXmETDV7Jzw",
-     "why": "The futures cash-flow point the examiner rewards in hedging discussions."
+     "why": "Before Northney."
     },
     {
      "kind": "video",
@@ -451,7 +400,7 @@ window.AFM_DATA = {
      "why": "One clean sentence on basis risk for every futures recommendation."
     }
    ],
-   "reality": "Tomorrow you sit a real paper, unseen and timed. Tonight is not for heroics or new topics at midnight. Do the work, set up your layout, sleep. Tired brains leave requirements blank, and you already have a habit of that."
+   "reality": "Today you prove the last three days stuck: unseen questions on methods you learned this week. Then you stop, set up, sleep. Tired brains leave requirements blank, and you already have that habit."
   },
   {
    "status": null,
@@ -493,74 +442,56 @@ window.AFM_DATA = {
    "day": 17,
    "phase": "3 Mocks and repair",
    "hours": 7,
-   "focus": "Repair Mock 1, all-report Section A, expected NPV",
-   "tasks": "Redo the three worst Mock 1 requirements. Kampai as an all-report Section A and mark it. Hathaway (a)(i)-(iii). Read the securitisation, Islamic finance and green finance articles. M&A videos.",
+   "focus": "Repair Mock 1, learn dividend capacity, Kampai unseen",
+   "tasks": "Redo the three worst Mock 1 requirements. Learn dividend capacity, then attempt Cadnam. Kampai unseen as an all-report Section A.",
    "steps": [
     {
      "t": "60 min",
      "do": "Redo the three worst requirements from Mock 1 on a blank sheet."
     },
     {
+     "t": "1.5 h",
+     "do": "LEARN dividend capacity: watch the ACCA dividend policy explainer, then work through Cadnam's tutor notes and model answer line by line.",
+     "q": "Q10"
+    },
+    {
+     "t": "45 min",
+     "do": "Close the answer and attempt Cadnam yourself."
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
      "t": "90 min",
-     "do": "Kampai Co: all-report Section A, timed.",
+     "do": "UNSEEN: Kampai, all-report Section A (P/E and FCF valuation you now know).",
      "q": "Q22"
     },
     {
      "t": "30 min",
      "do": "Mark it in Gemini and log it here."
-    },
-    {
-     "t": "30 min",
-     "do": "Hathaway Co (a)(i)-(iii): expected NPV and the decision tree.",
-     "q": "Q28"
-    },
-    {
-     "t": "45 min",
-     "do": "Read the articles on securitisation and tranching, Islamic finance and green finance: three bullet points each."
-    },
-    {
-     "t": "30 min",
-     "do": "Watch the explainers on synergies and on valuation of acquisitions."
     }
    ],
    "notes": [
-    "All-report Section A: half the marks are words. One heading per requirement and one paragraph per chunk of marks.",
-    "Expected NPV = sum of probability x NPV. In a decision tree, work backwards from the end and compare the value of proceeding with the value of selling now.",
-    "Securitisation: pool the assets, issue tranches (senior, mezzanine, equity), rated by risk. Sukuk = asset-backed, no interest, return from the asset."
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
+    "Dividend capacity = free cash flow to equity: operating cash after tax and interest, less reinvestment (capex, working capital), plus or minus debt flows.",
+    "All-report Section A: half the marks are words. One heading per requirement."
    ],
    "media": [
     {
-     "kind": "article",
-     "title": "Securitisation and tranching",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/toxic-assets.html",
-     "why": "Came up inside Zhichi Dec 2021. Know senior, mezzanine and equity tranches."
-    },
-    {
-     "kind": "article",
-     "title": "Aspects of Islamic finance",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/aspects-of-islamic-finance.html",
-     "why": "Murabaha, ijara, mudaraba, musharaka, sukuk: one line each."
-    },
-    {
-     "kind": "article",
-     "title": "Green finance",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/green-finance.html",
-     "why": "A short newer-syllabus area: what it is, advantages and disadvantages."
+     "kind": "video",
+     "title": "Topic explainer: Dividend theory & dividend policy",
+     "url": "https://youtu.be/pKqbOef2XeA",
+     "why": "Start of the dividend learn block."
     },
     {
      "kind": "video",
      "title": "Topic explainer: Synergies post-merger",
      "url": "https://youtu.be/8Fy9Z3CCrAc",
-     "why": "Revenue, cost and financial synergies, plus why they fail."
-    },
-    {
-     "kind": "video",
-     "title": "Topic explainer: Valuation of acquisitions",
-     "url": "https://youtu.be/urmeSPkbEc4",
-     "why": "Pairs with Kampai."
+     "why": "Before Kampai."
     }
    ],
-   "reality": "Whatever Mock 1 said, it is data, not a verdict. Under 50? Good, now you know exactly where the leaks are. Over 50? Don't get comfortable: one mock is luck, three is evidence."
+   "reality": "Whatever Mock 1 said is data, not a verdict. Under 50? Now you know exactly where the leaks are. Over 50? One mock is luck, three is evidence."
   },
   {
    "status": null,
@@ -568,12 +499,12 @@ window.AFM_DATA = {
    "day": 18,
    "phase": "3 Mocks and repair",
    "hours": 7,
-   "focus": "International NPV, project duration, discussion bank",
-   "tasks": "Blackbosca timed and marked. Fernhurst (a) and (b) duration and sensitivity drill. International project appraisal part 2. Build the discussion bank. Re-read the mistake ledger.",
+   "focus": "International NPV unseen, expected NPV and duration, APV again",
+   "tasks": "Blackbosca unseen. Learn expected NPV, then Hathaway. Learn project duration, then Fernhurst. Zhichi's APV part unseen. Discussion bank.",
    "steps": [
     {
      "t": "45 min",
-     "do": "Blackbosca Co, timed: international NPV with royalties, losses carried forward and double tax relief.",
+     "do": "UNSEEN: Blackbosca (second international NPV after McKeever).",
      "q": "Q07"
     },
     {
@@ -581,43 +512,64 @@ window.AFM_DATA = {
      "do": "Mark it in Gemini and log it here."
     },
     {
+     "t": "20 min",
+     "do": "LEARN: read Hathaway's model answer for (a)(i)-(iii): expected NPV and the decision tree."
+    },
+    {
      "t": "30 min",
-     "do": "Fernhurst Co (a) and (b): project duration and the sensitivity of the selling price.",
-     "q": "Q42"
+     "do": "Close it and do Hathaway (a)(i)-(iii) yourself.",
+     "q": "Q28"
     },
     {
      "t": "20 min",
-     "do": "Read international project appraisal part 2 (the 50-mark version)."
-    },
-    {
-     "t": "90 min",
-     "do": "Discussion bank from model answers: 6 points each for hedging, treasury, dividend policy, IPO v RTO, defences, demerger/MBO, ESG, real-option assumptions, valuation assumptions."
+     "do": "LEARN: read Fernhurst's model answer for duration and the selling-price sensitivity."
     },
     {
      "t": "30 min",
-     "do": "Re-read the whole mistake ledger out loud."
+     "do": "Close it and do Fernhurst (a) and (b) yourself.",
+     "q": "Q42"
+    },
+    {
+     "t": "45 min",
+     "do": "UNSEEN: Zhichi, the APV appendix only (second APV exposure after Amberle). Check against the model answer.",
+     "q": "Q18"
+    },
+    {
+     "t": "60 min",
+     "do": "Discussion bank: 6 points each for hedging, treasury, dividend policy, IPO v RTO, defences, demerger/MBO, ESG, valuation assumptions."
+    },
+    {
+     "t": "20 min",
+     "do": "Read securitisation and Islamic finance: three bullets each."
     }
    ],
    "notes": [
-    "Project (Macaulay) duration = sum of (year x PV of that year's flow) / total PV of the flows.",
-    "Sensitivity = NPV / PV of the flows affected. The answer is the % change that makes NPV zero.",
-    "Overseas tax: pay local tax; top up at home only if the home rate is higher; double tax relief stops double payment."
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
+    "Expected NPV = sum of probability x NPV. Decision trees: work backwards from the end.",
+    "Project duration = sum of (year x PV of that year's flow) / total PV.",
+    "Sensitivity = NPV / PV of the flows affected."
    ],
    "media": [
+    {
+     "kind": "article",
+     "title": "Securitisation and tranching",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/toxic-assets.html",
+     "why": "Zhichi has a securitisation part: senior, mezzanine, equity tranches."
+    },
+    {
+     "kind": "article",
+     "title": "Aspects of Islamic finance",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/aspects-of-islamic-finance.html",
+     "why": "One line each on murabaha, ijara, mudaraba, musharaka, sukuk."
+    },
     {
      "kind": "article",
      "title": "International project appraisal - part 2",
      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/international-project-appraisal---part-2.html",
      "why": "How the examiner wants a 50-mark international NPV laid out."
-    },
-    {
-     "kind": "video",
-     "title": "Topic explainer: International investment and financing decisions",
-     "url": "https://youtu.be/XLb2OdHA07E",
-     "why": "Political risk, remittance blocks, financing abroad: the discussion half."
     }
    ],
-   "reality": "Your calculations are already pass standard. Your WORDS are failing you. Today you build the bank of points so that in the exam you are never staring at a blank word processor again."
+   "reality": "Your calculations are pass standard; your words are not. The discussion bank today means you're never staring at a blank word processor again."
   },
   {
    "status": null,
@@ -653,25 +605,21 @@ window.AFM_DATA = {
    "day": 20,
    "phase": "3 Mocks and repair",
    "hours": 6,
-   "focus": "Repair Mock 2 + real-option drill",
-   "tasks": "Redo the three worst Mock 2 requirements. Talam (b)(ii) real-option drill. If APV scored under 60%, skim Zhichi's APV answer. Re-read the ledger.",
+   "focus": "Repair Mock 2, learn real options to abandon",
+   "tasks": "Redo the three worst Mock 2 requirements. Learn real options to abandon or delay, then do Talam (b)(ii). Re-read the ledger.",
    "steps": [
     {
      "t": "90 min",
      "do": "Redo the three worst requirements from Mock 2 on a blank sheet."
     },
     {
-     "t": "30 min",
-     "do": "Talam Co (b)(ii): identify the option type and the five BSOP inputs, state the value, then the expanded NPV.",
+     "t": "1 h",
+     "do": "LEARN: watch the ACCA explainer on option pricing in investment decisions, then work through Talam's tutor notes and model answer for (b)(ii).",
      "q": "Q59"
     },
     {
      "t": "30 min",
-     "do": "Watch the ACCA explainer on applying option pricing theory to investment decisions."
-    },
-    {
-     "t": "45 min",
-     "do": "If Amberle scored under 60%: read Zhichi's APV model answer."
+     "do": "Close it and redo Talam (b)(ii): option type, five inputs, value, expanded NPV."
     },
     {
      "t": "30 min",
@@ -679,23 +627,24 @@ window.AFM_DATA = {
     }
    ],
    "notes": [
-    "Real options: follow-on/expand = call, abandon = put, delay = call. Pe = PV of the future cash flows, Pa = the exercise cost, t = years until the decision."
+    "New topic = LEARN first (tutor material + model answer, worked through line by line), then attempt that question yourself, then a SECOND question unseen. Never meet a method for the first time unseen.",
+    "Real options: expand or follow-on = call, abandon or sell = put, delay = call. Pe = PV of the flows, Pa = exercise price, t = years to the decision."
    ],
    "media": [
     {
      "kind": "video",
      "title": "Topic explainer: Application of option pricing theory in investment decisions",
      "url": "https://youtu.be/m05vR7k9MOY",
-     "why": "Which real option is a call and which is a put."
+     "why": "Start of the learn block."
     },
     {
      "kind": "video",
      "title": "Topic explainer: Black-Scholes Options Pricing (BSOP) model",
      "url": "https://youtu.be/OqhvlYH_ftc",
-     "why": "The inputs and the CBE calculator; you lost a mark on Littlebredy for not stating the value."
+     "why": "You lost a mark on Littlebredy for not stating the value."
     }
    ],
-   "reality": "Two days out from your last mock. Don't learn new things. Fix the things you keep getting wrong."
+   "reality": "Two days to your last mock. Fix the things you keep getting wrong, nothing fancier."
   },
   {
    "status": null,
@@ -1034,7 +983,7 @@ window.AFM_DATA = {
    "topic": "Dividend capacity & policy",
    "note": "Dividend capacity (FCFE) and the cost of keeping a dividend policy; governance of pay v dividends.",
    "why": "Dividend capacity was last examined in Jun 2026 Q1, which stays unseen for Mock 6, and no 2023-2025 paper on the list tests it. Cadnam is the newest dividend-capacity question on the list.",
-   "day": 13,
+   "day": 17,
    "where": "Drive: Past papers and relevant material > Dec 2019 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/17i_nMlecgL09tIZxpv0HSu_DCktOeya-/view",
@@ -1248,7 +1197,7 @@ window.AFM_DATA = {
    "topic": "Cost of capital & APV",
    "note": "APV 50-marker (subsidised loan, tax shield, issue costs) + securitisation. Only if Amberle scores under 60%.",
    "why": "APV has not been examined since this paper (Dec 2021), and no 2023-2025 question on the list covers it. Zhichi is the newest APV question and has an examiner report in the project.",
-   "day": 11,
+   "day": 18,
    "where": "Drive: Past papers and relevant material > Dec 2021 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1Jn-R-bTb06JQZ56pm_Vaf0pbvCwY7luq/view",
@@ -1485,7 +1434,7 @@ window.AFM_DATA = {
    "topic": "Investment appraisal (NPV / international)",
    "note": "Expected NPV, decision tree, sell-the-concept alternative. Do (a)(i)-(iii).",
    "why": "The only question in the library that drills expected NPV and a decision tree, which recent papers use inside investment appraisal.",
-   "day": 17,
+   "day": 18,
    "where": "Drive: Past papers and relevant material > March 2020",
    "links": {
     "q": "https://drive.google.com/file/d/17XKO0SuIWBaA_R9OniP7VxmUREV6j8Nv/view",
@@ -2590,7 +2539,7 @@ window.AFM_DATA = {
    "method": "Money market hedge",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Adverane (a), day 15"
+   "plan": "Learn + redo: Adverane, day 15"
   },
   {
    "area": "Treasury & risk (E)",
@@ -2618,28 +2567,28 @@ window.AFM_DATA = {
    "method": "IR collar (loan and deposit)",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Fitzharis day 12, Northney day 15"
+   "plan": "Learn: Fitzharis day 12. Unseen: Northney day 15"
   },
   {
    "area": "Treasury & risk (E)",
    "method": "Interest rate swap: payments and net cost",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Fitzharis, day 12"
+   "plan": "Learn + attempt: Fitzharis, day 12"
   },
   {
    "area": "Treasury & risk (E)",
    "method": "Swap valuation from the spot yield curve",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Pault, day 12"
+   "plan": "Learn: articles day 13. Unseen: Pault day 13"
   },
   {
    "area": "Treasury & risk (E)",
    "method": "Option value drivers (time, volatility, rates)",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Fitzharis (c), day 12"
+   "plan": "Learn: Fitzharis (c), day 12"
   },
   {
    "area": "Investment appraisal (B)",
@@ -2667,21 +2616,21 @@ window.AFM_DATA = {
    "method": "Real option with BSOP (expand / follow-on call)",
    "status": "weak",
    "evidence": "Littlebredy: inputs right, value never stated",
-   "plan": "Talam (b)(ii), day 20"
+   "plan": "Learn abandon/delay: Talam, day 20"
   },
   {
    "area": "Investment appraisal (B)",
    "method": "Expected NPV and decision trees",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Hathaway, day 17"
+   "plan": "Learn + attempt: Hathaway, day 18"
   },
   {
    "area": "Investment appraisal (B)",
    "method": "Project duration and sensitivity analysis",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Fernhurst, day 18"
+   "plan": "Learn + attempt: Fernhurst, day 18"
   },
   {
    "area": "Cost of capital (B)",
@@ -2695,14 +2644,14 @@ window.AFM_DATA = {
    "method": "APV: base case, issue costs, tax shield, subsidy",
    "status": "todo",
    "evidence": "Never done (3 of last 8 sittings)",
-   "plan": "Amberle, day 13"
+   "plan": "Learn: Amberle day 13. Unseen: Zhichi day 18"
   },
   {
    "area": "Cost of capital (B)",
    "method": "Bond value, YTM, Kd from yield curve + credit spread",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Kingtim, day 13"
+   "plan": "Learn + attempt: Kingtim, day 13"
   },
   {
    "area": "Cost of capital (B)",
@@ -2737,21 +2686,21 @@ window.AFM_DATA = {
    "method": "Dividend valuation model with non-constant growth",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Zulla, day 14"
+   "plan": "Learn + attempt: Zulla, day 14"
   },
   {
    "area": "M&A and valuation (C)",
    "method": "FCFE valuation, minimum price, split of gains",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Garnod, day 14"
+   "plan": "Unseen after Zulla: Garnod, day 14"
   },
   {
    "area": "M&A and valuation (C)",
    "method": "IPO v reverse takeover, listing methods",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Zulla (c), day 14"
+   "plan": "Learn: article + Zulla (c), day 14"
   },
   {
    "area": "M&A and valuation (C)",
@@ -2772,14 +2721,14 @@ window.AFM_DATA = {
    "method": "Demerger: change in WACC, value of the new company",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Newimber, day 14"
+   "plan": "Learn + attempt: Newimber, day 14"
   },
   {
    "area": "Reorganisation (D)",
    "method": "Unbundling / sell-off: price, EPS, SFP, WACC",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Eview (a), day 15"
+   "plan": "Unseen after Newimber: Eview (a), day 15"
   },
   {
    "area": "Reorganisation (D)",
@@ -2793,14 +2742,14 @@ window.AFM_DATA = {
    "method": "Dividend capacity (FCFE) and dividend policy",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Cadnam, day 13"
+   "plan": "Learn + attempt: Cadnam, day 17 (after the mock)"
   },
   {
    "area": "Financial strategy (A)",
    "method": "Ratio and trend analysis v a competitor",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "GCR, day 15"
+   "plan": "Learn: High K Co answer. Attempt: GCR, day 15"
   },
   {
    "area": "Financial strategy (A)",
@@ -2843,7 +2792,7 @@ window.AFM_DATA = {
   "73 technical marks left blank across five scripts. Read that again. SEVENTY-THREE.",
   "Nobody fails AFM because a formula was hard. They fail because they ran out of time on the words. That's you right now.",
   "Feeling ready is worth nothing. A 50 on an unseen mock is worth something.",
-  "Eleven days. That's 11 more chances to do it properly or 11 more excuses. Pick.",
+  "Ten study days left. That's 10 more chances to do it properly or 11 more excuses. Pick.",
   "The examiner doesn't care that you 'knew it'. If it's not on the page, it's zero.",
   "Stop rereading notes. Reading feels like studying. It isn't. Attempt, mark, log.",
   "Every 'I'll do it tomorrow' is a question you'll meet for the first time in the exam hall. Good luck with that.",
