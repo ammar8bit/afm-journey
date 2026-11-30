@@ -4,7 +4,7 @@ window.AFM_DATA = {
   "candidate": "AFM candidate",
   "start": "2026-11-19",
   "exam": "2026-12-11",
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "planRule": "Recent papers (2023+) from the tutor's top-51 list; older only with a stated reason; Jun 2026 paper kept unseen for Mock 6."
  },
  "topicFrequency": {
@@ -344,7 +344,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1HLzHS8ZjFIHY9G6G5HxoDpPTn6b2ecxT/view"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 21.2,
+     "by": "Gemini",
+     "notes": "Gemini afm-examiner: 17/25 raw. (a) 13/13 (calcs 9/9, discussion 3/4: no clear investment recommendation, missed FRA counterparty risk). (b) directors' queries left blank: credited at 60% (4.2/7) by your rule. Prof 4/5. Total 21.2 = 17 + 4.2."
+    }
+   ]
   },
   {
    "id": "Q06",
@@ -365,7 +372,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1Kr5knuInbFqnIZJmguYPZl_Iqg8m5tRB/view"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 16,
+     "by": "Gemini",
+     "notes": "Marked by Gemini in the AFM Script Marking Report chat (date logged, not sat). Breakdown not recorded."
+    }
+   ]
   },
   {
    "id": "Q07",
@@ -408,7 +422,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1Ucds7a03mmnT9mzgK8QYK3CwBQ0sxzmN/view"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 21,
+     "by": "Gemini",
+     "notes": "Gemini afm-examiner: 21/25. (a)(i) 7/7 NPV exact; (a)(ii) 3/4, BSOP call value (35.42m) and combined NPV (+22.92m) never stated; (b) 5/5; (c) 2/4, missed transparency vs commercial sensitivity and integrated reporting, avoid publishing forecasts. Prof 4/5. Nothing left blank."
+    }
+   ]
   },
   {
    "id": "Q09",
@@ -429,7 +450,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1AX4bcdHGyQXPJyymkDXvSSLvNhJDoVgA/view"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 34,
+     "by": "Gemini",
+     "notes": "Gemini afm-examiner: 22/50 raw. Calcs 20/20 ((i) 8/8, (ii) 9/9 NPV $1.08m, (iii) calcs 3/3 NPV -$0.51m). Left blank: (iii) evaluation 3, (iv) 8, (v) 5, (vi) 4 = 20 marks, credited at 60% (12) by your rule. Prof 2/10. Total 34 = 22 + 12."
+    }
+   ]
   },
   {
    "id": "Q10",
@@ -491,7 +519,20 @@ window.AFM_DATA = {
     "folder": "https://drive.google.com/drive/folders/18JlQYsSyhrOBj8nXirdoHJW7GTXqoBiu"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 33.8,
+     "by": "Gemini",
+     "notes": "First attempt sheet. Gemini afm-examiner: 23/50 raw. Calcs 21/21 ((b)(i) 5/5, (b)(ii) 11/11, (b)(iii) 4/4 + discussion 1/2: noted 37% beats 35% but not Joshua's +0.43% or Fraser's -34.36% dividend cut). Left blank: (a) 5, (b)(iv) 8, (b)(v) 5 = 18 marks, credited at 60% (10.8) by your rule. Prof 2/10. Total 33.8 = 23 + 10.8."
+    },
+    {
+     "date": "2026-11-30",
+     "marks": 34,
+     "by": "Gemini",
+     "notes": "Reattempt sheet. Gemini afm-examiner: 22/50 raw. Calcs 20/20 ((b)(i) WACC 5/5, (b)(ii) value 11/11, (b)(iii) 4/4). Left blank: (a) 5, (b)(iii) discussion 2, (b)(iv) 8, (b)(v) 5 = 20 marks, credited at 60% (12) by your rule. Prof 2/10. Total 34 = 22 + 12. Fix TV syntax /(1/1+12%)^4."
+    }
+   ]
   },
   {
    "id": "Q13",
@@ -510,7 +551,14 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 23,
+     "by": "Gemini",
+     "notes": "Marked by Gemini (date logged, not sat). Section B; technical/professional split not recorded. Workings in june 25 afm.xlsx."
+    }
+   ]
   },
   {
    "id": "Q14",
@@ -588,7 +636,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1LtI7qFP7KZszUB7Lor6Us_9waPU55cYC/view"
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-11-30",
+     "marks": 40.8,
+     "by": "Gemini",
+     "notes": "Marked by Gemini (date logged, not sat). Raw 36/50. Technical 30/40: protectionism 6/7, multilateral netting 7/7, hedging 5/6, discussion 5/5, project NPV 7/7, final discussion/conclusion 0/8 (left blank, credited at 60% = 4.8 by your rule). Professional 6/10. Total 40.8 = 36 + 4.8. Workings in june 25 afm.xlsx."
+    }
+   ]
   },
   {
    "id": "Q18",
