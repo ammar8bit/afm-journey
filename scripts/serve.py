@@ -15,6 +15,7 @@ import webbrowser
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
@@ -31,6 +32,17 @@ class Handler(SimpleHTTPRequestHandler):
             except Exception as exc:  # serve the last good build rather than failing
                 print("Build failed, serving the previous dist/index.html:", exc)
         super().do_GET()
+
+    def translate_path(self, path):
+        # /papers/... serves the offline past-paper PDFs from the repo's papers/ folder (gitignored).
+        p = unquote(path.split("?")[0].split("#")[0])
+        if p.startswith("/papers/"):
+            papers = (build.ROOT / "papers").resolve()
+            target = (build.ROOT / p.lstrip("/")).resolve()
+            if target.is_relative_to(papers):
+                return str(target)
+            return str(papers / "__missing__")
+        return super().translate_path(path)
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")

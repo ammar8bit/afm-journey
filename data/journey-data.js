@@ -5,7 +5,8 @@ window.AFM_DATA = {
   "start": "2026-11-19",
   "exam": "2026-12-11",
   "updated": "2026-11-30",
-  "planRule": "Recent papers (2023+) from the tutor's top-51 list; older only with a stated reason; Jun 2026 paper kept unseen for Mock 6."
+  "planRule": "Every calculation method in the AFM syllabus attempted at least once before Mock 1 on 4 Dec. The Mar/Jun 2026 and Sep/Dec 2025 papers are kept unseen for the mocks.",
+  "mock1": "2026-12-04"
  },
  "topicFrequency": {
   "FX hedging": 5,
@@ -44,8 +45,8 @@ window.AFM_DATA = {
    "phase": "1 Foundations",
    "hours": 3,
    "focus": "FX hedging + unseen M&A",
-   "tasks": "Hedging day. First redo Gogarth (a) on a blank sheet with no notes (25 min): set-up line, lock-in rate by the basis method, contracts, over/under-hedge, options premium. Then attempt Passmore unseen (45 min) + mark: check buy/sell, number of contracts, month, option type line by line. Then Garnod unseen and timed (45 min) + mark: your first true M&A baseline.",
-   "status": null,
+   "tasks": "Passmore unseen: 20.5/25 (marked by Claude, confirmed by Gemini). Gogarth blank-sheet redo and Garnod were skipped; Garnod moved to day 14.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -53,8 +54,8 @@ window.AFM_DATA = {
    "phase": "1 Foundations",
    "hours": 4,
    "focus": "Interest rate hedging",
-   "tasks": "Watch the Abertafol video, then attempt it yourself (45 min) + mark. Attempt Sohbet unseen (45 min) + mark. Ignore under/over-hedge; use the lock-in rate only when no forecast rates are given.",
-   "status": null,
+   "tasks": "Abertafol: 17/25 raw (21.2 logged; part (b) left blank). Sohbet: 16/25.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -62,8 +63,8 @@ window.AFM_DATA = {
    "phase": "1 Foundations",
    "hours": 4,
    "focus": "Investment appraisal + BSOP",
-   "tasks": "Watch the Blackbosca video, then attempt it yourself (45 min) + mark. Attempt Littlebredy unseen with the Black-Scholes calculator (45 min) + mark.",
-   "status": null,
+   "tasks": "Littlebredy: 21/25. Blackbosca skipped; moved to day 18.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -71,8 +72,8 @@ window.AFM_DATA = {
    "phase": "1 Foundations",
    "hours": 4,
    "focus": "International NPV (50-marker)",
-   "tasks": "Attempt McKeever as a full Section A report (90 min) + mark. Use report format: short introduction, a heading per requirement, conclusion.",
-   "status": null,
+   "tasks": "McKeever: 22/50 raw (34 logged). Every calculation right, no report written at all.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -80,7 +81,7 @@ window.AFM_DATA = {
    "phase": "2 Build speed",
    "hours": 5,
    "focus": "Dividend capacity + IPO valuation",
-   "tasks": "Watch the Cadnam video, then attempt it yourself (45 min) + mark. Attempt Zulla unseen (45 min) + mark.",
+   "tasks": "Skipped. Cadnam moved to day 13, Zulla to day 14.",
    "status": null,
    "actualHours": null
   },
@@ -89,8 +90,8 @@ window.AFM_DATA = {
    "phase": "2 Build speed",
    "hours": 5,
    "focus": "M&A 50-marker",
-   "tasks": "Attempt Joshua as a full report (90 min) + mark. Attempt Mortexa unseen (45 min) + mark.",
-   "status": null,
+   "tasks": "Joshua: 23/50 raw (33.8 logged), all calcs right, narrative blank. Mortexa: 23/25.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -98,7 +99,7 @@ window.AFM_DATA = {
    "phase": "2 Build speed",
    "hours": 5,
    "focus": "Reconstruction + ratio analysis",
-   "tasks": "Watch the Newimber video, then attempt it yourself (45 min) + mark. Work through the NPP & Sun handout (demerger, share-for-share ratio). Attempt GCR unseen (45 min) + mark.",
+   "tasks": "Skipped. Newimber moved to day 14, GCR to day 15. NPP handout dropped (Newimber covers demergers).",
    "status": null,
    "actualHours": null
   },
@@ -107,8 +108,8 @@ window.AFM_DATA = {
    "phase": "2 Build speed",
    "hours": 5,
    "focus": "Hedging 50-marker",
-   "tasks": "Attempt Mahoney as a full report (90 min) + mark. Redo any hedging question that scored under 50%.",
-   "status": null,
+   "tasks": "Mahoney: 36/50 raw (40.8 logged); final 8-mark discussion left as placeholders. Redo of weak hedging not done.",
+   "status": "Done",
    "actualHours": null
   },
   {
@@ -116,108 +117,641 @@ window.AFM_DATA = {
    "phase": "2 Build speed",
    "hours": 6,
    "focus": "APV 50-marker + bonds",
-   "tasks": "Attempt Zhichi as a full report (90 min) + mark. Watch the Pault video, then attempt it yourself (45 min) + mark.",
+   "tasks": "Joshua reattempt: 22/50 raw (34 logged), same blank narrative parts. Zhichi and Pault skipped; Pault moved to day 12.",
    "status": null,
    "actualHours": null
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 12,
-   "phase": "2 Build speed",
-   "hours": 6,
-   "focus": "Hedging 50-marker + swaps",
-   "tasks": "Attempt Northney as a full report (90 min) + mark. Attempt Fitzharis, the interest rate swap question (45 min) + mark.",
-   "status": null,
-   "actualHours": null
+   "phase": "2 Plug the gaps",
+   "hours": 3.5,
+   "focus": "Swaps and collars: hedging tools you have never touched",
+   "tasks": "Watch the numerical and narrative questions video. Attempt Fitzharis unseen in 45 minutes and mark it. Read the swap valuation article. Drill Pault (a)(i) and (b). Write your hedging checklist from memory.",
+   "steps": [
+    {
+     "t": "15 min",
+     "do": "Watch the ACCA video on numerical and narrative questions. It targets your biggest leak: blank discussion parts."
+    },
+    {
+     "t": "45 min",
+     "do": "Fitzharis Co, timed and unseen. Spreadsheet for (a), word processor for (b) and (c).",
+     "q": "Q21"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini (afm-examiner, one question per chat) and send the result here to log."
+    },
+    {
+     "t": "20 min",
+     "do": "Read the article on interest rate forwards and swap valuation."
+    },
+    {
+     "t": "30 min",
+     "do": "Pault Co (a)(i) and (b) only: forward rates from the spot yield curve, then the swap's value. Check against the model answer line by line.",
+     "q": "Q19"
+    },
+    {
+     "t": "15 min",
+     "do": "From memory, one page: loan v deposit, buy v sell, calls v puts, both collar legs, both swap legs. Photograph it."
+    }
+   ],
+   "notes": [
+    "Swap: net cost = your own borrowing + swap leg you pay - swap leg you receive. Fitzharis asks for the rates paid between counterparties, so show every leg.",
+    "Collar on a LOAN: buy a put (cap) and sell a call (floor) on IR futures. Collar on a DEPOSIT: buy a call, sell a put. Net premium = premium paid - premium received.",
+    "Options on IR futures: a put pays off when the futures price falls (rates rise). Exercise only if it is in the money at the expected closing futures price.",
+    "Forward rate from spot rates: (1+s2)^2/(1+s1) - 1. The fair swap rate makes PV(fixed leg) = PV(floating leg at the forward rates).",
+    "Option value goes up with time to expiry and volatility (calls and puts). A higher risk-free rate raises call value and lowers put value. That is Fitzharis (c)."
+   ],
+   "media": [
+    {
+     "kind": "video",
+     "title": "Dealing with numerical and narrative questions in AFM",
+     "url": "https://youtu.be/kG30S_v432U",
+     "why": "Your scripts lose 20+ marks a time on blank narrative. Watch for how to split time between the two."
+    },
+    {
+     "kind": "article",
+     "title": "Determining interest rate forwards and their application to swap valuation",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/interest-rate-swap-valuation.html",
+     "why": "Exactly the method in Pault (a)(i) and (b). Copy its layout."
+    },
+    {
+     "kind": "article",
+     "title": "How to answer an interest rate risk management question",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/hedging.html",
+     "why": "Read the part on collars and swaps before Fitzharis if you have 10 spare minutes."
+    }
+   ],
+   "reality": "Swaps and collars: never calculated one. Interest rate risk was in 5 of the last 8 sittings. If one turns up on Friday's mock and you freeze, that is 15 marks gone on the most predictable topic in the paper. Do it tonight, not 'tomorrow morning'."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 13,
-   "phase": "2 Build speed",
-   "hours": 6,
-   "focus": "M&A 50-marker",
-   "tasks": "Attempt Kampai as a full all-report question (90 min) + mark. Attempt Halstock unseen (45 min) + mark.",
-   "status": null,
-   "actualHours": null
+   "phase": "2 Plug the gaps",
+   "hours": 8,
+   "focus": "Cost of capital, APV, bonds and dividend capacity",
+   "tasks": "APV video, then Amberle timed and marked. M&M formula video and bond article, then the Kingtim bond drill. Dividend policy video, then Cadnam timed and marked. Build a re-gearing template.",
+   "steps": [
+    {
+     "t": "20 min",
+     "do": "Watch the ACCA topic explainer on Adjusted Present Value."
+    },
+    {
+     "t": "45 min",
+     "do": "Amberle Co, timed. Full APV in the spreadsheet; (b) in the word processor.",
+     "q": "Q31"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "15 min",
+     "do": "Watch how to use the AFM Modigliani and Miller formula (on the formula sheet since Sep 2024)."
+    },
+    {
+     "t": "20 min",
+     "do": "Read the bond valuation and bond yields article."
+    },
+    {
+     "t": "40 min",
+     "do": "Kingtim Co (b)(i)-(iii) only: current WACC, new bond value + yield to maturity, revised Ke and WACC. Check against the model answer.",
+     "q": "Q60"
+    },
+    {
+     "t": "20 min",
+     "do": "Watch the ACCA topic explainer on dividend theory and dividend policy."
+    },
+    {
+     "t": "45 min",
+     "do": "Cadnam Co, timed. Give (c) eight applied points for eight marks.",
+     "q": "Q10"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "30 min",
+     "do": "Watch the cost of capital explainer, then build your re-gearing template: asset beta, equity beta, Ke, Kd from the yield curve, WACC."
+    }
+   ],
+   "notes": [
+    "APV = base-case NPV at the UNGEARED cost of equity (asset beta into CAPM) - issue costs + PV of the tax shield + PV of any subsidy.",
+    "Issue costs: gross up the amount raised = funds needed / (1 - cost %). Check whether the question says they are tax-deductible.",
+    "Tax shield = interest x tax rate, discounted at the pre-tax cost of debt (or the risk-free rate if the question tells you to). Use debt capacity if the question says so.",
+    "Subsidised loan benefit = (normal rate - subsidised rate) x loan x (1 - tax), discounted at the normal cost of debt.",
+    "Bond value = coupons and redemption discounted at the spot yield curve rate + the credit spread for that rating and year. YTM = the IRR of price against those flows.",
+    "Dividend capacity = free cash flow to equity: operating cash flow after tax and interest, less reinvestment (replacement + growth capex, working capital), plus or minus debt flows."
+   ],
+   "media": [
+    {
+     "kind": "video",
+     "title": "Topic explainer: Adjusted Present Value",
+     "url": "https://youtu.be/U7Wk4DeVilQ",
+     "why": "Before Amberle. Watch for the order: base case, then each financing side effect."
+    },
+    {
+     "kind": "video",
+     "title": "How to use the AFM Modigliani and Miller formula",
+     "url": "https://www.youtube.com/watch?v=ePQ3fnW6Y3M",
+     "why": "When the rearranged M&M formula applies and when it does not."
+    },
+    {
+     "kind": "article",
+     "title": "Bond valuation and bond yields",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/bond-valuation-yields.html",
+     "why": "Bond price, yield to maturity, spot yield curve. Exactly Kingtim (b)(ii)."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Dividend theory & dividend policy",
+     "url": "https://youtu.be/pKqbOef2XeA",
+     "why": "Before Cadnam: dividend capacity and signalling arguments for (b)."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Cost of capital",
+     "url": "https://youtu.be/ZF0vSvGap68",
+     "why": "Re-gearing betas and WACC: the spine of every Section A valuation."
+    }
+   ],
+   "reality": "APV was in 3 of the last 8 sittings. You have done ZERO. Bonds and credit spreads sit inside nearly every cost of capital working and you have done zero. Stop hoping they skip it this time."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 14,
-   "phase": "2 Build speed",
-   "hours": 6,
-   "focus": "International NPV 50-marker + reconstruction",
-   "tasks": "Attempt Drimpton as a full report (90 min) + mark. Attempt Eview (45 min) + mark. Redo your weakest question so far.",
-   "status": null,
-   "actualHours": null
+   "phase": "2 Plug the gaps",
+   "hours": 8,
+   "focus": "Valuations you haven't done: IPO, FCFE, demerger",
+   "tasks": "Read the reverse takeovers article, then Zulla timed and marked. Valuations video, then Garnod timed and marked. Defence and restructuring videos, then Newimber timed and marked. Business valuations article.",
+   "steps": [
+    {
+     "t": "20 min",
+     "do": "Read the reverse takeovers article; skim alternative methods of listing."
+    },
+    {
+     "t": "45 min",
+     "do": "Zulla Co, timed: DVM and free cash flow values, then IPO v reverse takeover.",
+     "q": "Q11"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "20 min",
+     "do": "Watch the ACCA topic explainer on valuations."
+    },
+    {
+     "t": "45 min",
+     "do": "Garnod Co, timed: FCFE value, minimum price, price for 60% of gains, defences.",
+     "q": "Q02"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "25 min",
+     "do": "Watch the explainers on defence strategies and on corporate restructuring."
+    },
+    {
+     "t": "45 min",
+     "do": "Newimber Co, timed: change in WACC on a demerger, FCF value of the new company.",
+     "q": "Q14"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "30 min",
+     "do": "Read the business valuations article; one line per method on when to use it."
+    }
+   ],
+   "notes": [
+    "DVM with non-constant growth: PV of the low dividends (years 1-3) + [D4 / (Ke - g)] discounted 3 years. The growing perpetuity is valued at the end of year 3.",
+    "Historical growth = (latest / earliest)^(1/years) - 1. Zulla: revenue 358 to 603 over 5 years.",
+    "FCFF from profit: profit after tax + depreciation (TAD) + interest x (1 - t) - cash investment. Firm value = FCFF(1+g)/(WACC - g); equity = firm value - debt.",
+    "FCFE value = FCFE(1+g)/(Ke - g). Gains = combined value - (acquirer + target values). Price = target value + its share of the gains.",
+    "Demerger: the remaining company's asset beta changes once the division's beta weight leaves. Re-gear to get the new Ke and WACC.",
+    "Reverse takeover: faster and cheaper, raises no new money directly, takes on the shell's history, and regulators may still require IPO-style disclosure."
+   ],
+   "media": [
+    {
+     "kind": "article",
+     "title": "Reverse takeovers",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/reverse-takeovers.html",
+     "why": "Zulla (c) is answered by this article: benefits and drawbacks against an IPO."
+    },
+    {
+     "kind": "article",
+     "title": "Alternative methods of listing",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/learning-outcome-c1f.html",
+     "why": "IPO v Dutch auction, SPAC, direct listing. A fresh-syllabus area, so skim it."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Valuations",
+     "url": "https://www.youtube.com/watch?v=895nNnHbsmA",
+     "why": "Before Garnod: which cash flow goes with which discount rate."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Defence strategies against hostile M&A",
+     "url": "https://youtu.be/4GKssXlcv5k",
+     "why": "Garnod (c) and Joshua (b)(v), which you left blank twice."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Corporate restructuring",
+     "url": "https://youtu.be/md3E_woKB4g",
+     "why": "Demergers, sell-offs and MBOs before Newimber."
+    },
+    {
+     "kind": "article",
+     "title": "Business valuations",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/business-valuations.html",
+     "why": "How to tackle a valuation question end to end."
+    }
+   ],
+   "reality": "M&A and valuation was in 7 of the last 8 sittings: it is coming on the 11th, full stop. You've done P/E and FCF to the firm. Dividend valuation, FCFE and demergers? Nothing. A 50-mark Section A on one of those and you're scrambling. Not happening."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 15,
-   "phase": "3 Mocks",
-   "hours": 7,
-   "focus": "MOCK 1 - Mar/Jun 2024 paper",
-   "tasks": "Sit Mahoney + Littlebredy + Garnod in 3h15 (CBE conditions). Mark (send to Claude). 2h review: rewrite your weakest requirement.",
-   "status": null,
-   "actualHours": null
+   "phase": "2 Plug the gaps",
+   "hours": 8,
+   "focus": "Section A hedging report, ratio analysis, money market hedge",
+   "tasks": "Northney as a full Section A report and mark it. GCR timed and marked. Adverane money market drill. Eview (a) drill. Interest rate article. Mock set-up and an early night.",
+   "steps": [
+    {
+     "t": "90 min",
+     "do": "Northney Co, full Section A under exam conditions. Stop Excel at 45 minutes, then write the report.",
+     "q": "Q20"
+    },
+    {
+     "t": "30 min",
+     "do": "Mark it in Gemini; log the report and professional marks separately."
+    },
+    {
+     "t": "45 min",
+     "do": "GCR, timed: 10 marks of ratios and trends, 10 of discussion including omissions.",
+     "q": "Q16"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "20 min",
+     "do": "Adverane Co (a): money market hedge lines first, then futures. Check against the model answer.",
+     "q": "Q47"
+    },
+    {
+     "t": "30 min",
+     "do": "Eview Co (a) calculation only, then read the model answer for (b).",
+     "q": "Q25"
+    },
+    {
+     "t": "30 min",
+     "do": "Mock set-up: spreadsheet layout, report skeleton (To/From/Date/Subject, introduction, headings, conclusion), one pass over the formula sheet. In bed by 11."
+    }
+   ],
+   "notes": [
+    "Multilateral netting: a who-owes-whom table, convert at spot to one currency, net per company, then show the single payment each way.",
+    "Currency futures: buy or sell the contract currency, the first month after the transaction date, contracts = amount / contract size, lock-in rate by the basis method.",
+    "Collar for a DEPOSIT = buy a call (floor) + sell a put (cap). The call pays off if rates fall.",
+    "Money market hedge, foreign receipt: borrow the foreign PV now (interest rate x months/12), convert at spot, deposit at home. Payment: the reverse.",
+    "Ratios: ROCE, operating margin, asset turnover, gearing, interest cover, liquidity, EPS, P/E, dividend cover, plus per-unit KPIs. Compare with the competitor on level and trend. Name the omissions: those are easy marks."
+   ],
+   "media": [
+    {
+     "kind": "article",
+     "title": "How to answer a foreign exchange risk management question",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/foreign-exchange-risk-mgt.html",
+     "why": "Before Northney: what each piece of FX data in the scenario is for."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Marking to market",
+     "url": "https://youtu.be/GXmETDV7Jzw",
+     "why": "The futures cash-flow point the examiner rewards in hedging discussions."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Basis risk",
+     "url": "https://youtu.be/bwVFL1le9E8",
+     "why": "One clean sentence on basis risk for every futures recommendation."
+    }
+   ],
+   "reality": "Tomorrow you sit a real paper, unseen and timed. Tonight is not for heroics or new topics at midnight. Do the work, set up your layout, sleep. Tired brains leave requirements blank, and you already have a habit of that."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 16,
-   "phase": "3 Mocks",
+   "phase": "3 Mocks and repair",
    "hours": 7,
-   "focus": "MOCK 2 - Sep/Dec 2024 paper",
-   "tasks": "Sit Northney + Mortexa + Zulla in 3h15. Mark + 2h review. Note: collar for a deposit = buy call + sell put.",
-   "status": null,
-   "actualHours": null
+   "focus": "MOCK 1: unseen past paper, 3h15, exam conditions",
+   "tasks": "Sit the Mar/Jun 2026 past exam on the ACCA Practice Platform in 3h15. Mark each question in its own Gemini chat. Log every lost mark and pick the three worst requirements for tomorrow.",
+   "steps": [
+    {
+     "t": "Before",
+     "do": "Phone in another room. Water, calculator, nothing else. Open the ACCA Practice Platform."
+    },
+    {
+     "t": "3h15",
+     "do": "Sit the Mar/Jun 2026 past exam (if it is not on the Platform, use ACCA's Sep/Dec 2026 mock exam). Q1 90 min, Q2 45, Q3 45. Hard stops."
+    },
+    {
+     "t": "60 min",
+     "do": "Mark each question in its own Gemini chat (afm-examiner) and send the marks here."
+    },
+    {
+     "t": "60 min",
+     "do": "Log every lost mark here; pick the three worst requirements for day 17."
+    }
+   ],
+   "notes": [
+    "Read all the requirements before the scenario. Write the report headings first.",
+    "When the time for a question is up, move on. A rough answer to every requirement beats a perfect answer to half of them.",
+    "Every number gets a sentence: so what, for whom, and what you recommend."
+   ],
+   "media": [],
+   "reality": "This is where you find out whether you're ready or just FEEL ready. No pausing, no peeking at the formula sheet you haven't learned, no 'quick break'. The exam won't give you one, so you don't get one either."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 17,
-   "phase": "3 Mocks",
+   "phase": "3 Mocks and repair",
    "hours": 7,
-   "focus": "MOCK 3 - Mar/Jun 2025 paper",
-   "tasks": "Sit Kampai (all-report Q1) + Sohbet + GCR in 3h15. Mark + 2h review.",
-   "status": null,
-   "actualHours": null
+   "focus": "Repair Mock 1, all-report Section A, expected NPV",
+   "tasks": "Redo the three worst Mock 1 requirements. Kampai as an all-report Section A and mark it. Hathaway (a)(i)-(iii). Read the securitisation, Islamic finance and green finance articles. M&A videos.",
+   "steps": [
+    {
+     "t": "60 min",
+     "do": "Redo the three worst requirements from Mock 1 on a blank sheet."
+    },
+    {
+     "t": "90 min",
+     "do": "Kampai Co: all-report Section A, timed.",
+     "q": "Q22"
+    },
+    {
+     "t": "30 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "30 min",
+     "do": "Hathaway Co (a)(i)-(iii): expected NPV and the decision tree.",
+     "q": "Q28"
+    },
+    {
+     "t": "45 min",
+     "do": "Read the articles on securitisation and tranching, Islamic finance and green finance: three bullet points each."
+    },
+    {
+     "t": "30 min",
+     "do": "Watch the explainers on synergies and on valuation of acquisitions."
+    }
+   ],
+   "notes": [
+    "All-report Section A: half the marks are words. One heading per requirement and one paragraph per chunk of marks.",
+    "Expected NPV = sum of probability x NPV. In a decision tree, work backwards from the end and compare the value of proceeding with the value of selling now.",
+    "Securitisation: pool the assets, issue tranches (senior, mezzanine, equity), rated by risk. Sukuk = asset-backed, no interest, return from the asset."
+   ],
+   "media": [
+    {
+     "kind": "article",
+     "title": "Securitisation and tranching",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/toxic-assets.html",
+     "why": "Came up inside Zhichi Dec 2021. Know senior, mezzanine and equity tranches."
+    },
+    {
+     "kind": "article",
+     "title": "Aspects of Islamic finance",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/aspects-of-islamic-finance.html",
+     "why": "Murabaha, ijara, mudaraba, musharaka, sukuk: one line each."
+    },
+    {
+     "kind": "article",
+     "title": "Green finance",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/green-finance.html",
+     "why": "A short newer-syllabus area: what it is, advantages and disadvantages."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Synergies post-merger",
+     "url": "https://youtu.be/8Fy9Z3CCrAc",
+     "why": "Revenue, cost and financial synergies, plus why they fail."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Valuation of acquisitions",
+     "url": "https://youtu.be/urmeSPkbEc4",
+     "why": "Pairs with Kampai."
+    }
+   ],
+   "reality": "Whatever Mock 1 said, it is data, not a verdict. Under 50? Good, now you know exactly where the leaks are. Over 50? Don't get comfortable: one mock is luck, three is evidence."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 18,
-   "phase": "3 Mocks",
-   "hours": 6,
-   "focus": "REPAIR DAY",
-   "tasks": "Redo the 3 worst requirements from Mocks 1-3. Re-attempt 2 'Redo' questions from the tracker. If ahead: one Tier 3 question in your weakest topic. Re-read Examiner_Report_Insights section 3.",
-   "status": null,
-   "actualHours": null
-  },
-  {
-   "day": 19,
-   "phase": "3 Mocks",
+   "phase": "3 Mocks and repair",
    "hours": 7,
-   "focus": "MOCK 4 - Sep/Dec 2025 paper",
-   "tasks": "Sit Drimpton + Halstock + Passmore in 3h15. Mark + 2h review.",
-   "status": null,
-   "actualHours": null
+   "focus": "International NPV, project duration, discussion bank",
+   "tasks": "Blackbosca timed and marked. Fernhurst (a) and (b) duration and sensitivity drill. International project appraisal part 2. Build the discussion bank. Re-read the mistake ledger.",
+   "steps": [
+    {
+     "t": "45 min",
+     "do": "Blackbosca Co, timed: international NPV with royalties, losses carried forward and double tax relief.",
+     "q": "Q07"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
+    },
+    {
+     "t": "30 min",
+     "do": "Fernhurst Co (a) and (b): project duration and the sensitivity of the selling price.",
+     "q": "Q42"
+    },
+    {
+     "t": "20 min",
+     "do": "Read international project appraisal part 2 (the 50-mark version)."
+    },
+    {
+     "t": "90 min",
+     "do": "Discussion bank from model answers: 6 points each for hedging, treasury, dividend policy, IPO v RTO, defences, demerger/MBO, ESG, real-option assumptions, valuation assumptions."
+    },
+    {
+     "t": "30 min",
+     "do": "Re-read the whole mistake ledger out loud."
+    }
+   ],
+   "notes": [
+    "Project (Macaulay) duration = sum of (year x PV of that year's flow) / total PV of the flows.",
+    "Sensitivity = NPV / PV of the flows affected. The answer is the % change that makes NPV zero.",
+    "Overseas tax: pay local tax; top up at home only if the home rate is higher; double tax relief stops double payment."
+   ],
+   "media": [
+    {
+     "kind": "article",
+     "title": "International project appraisal - part 2",
+     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/international-project-appraisal---part-2.html",
+     "why": "How the examiner wants a 50-mark international NPV laid out."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: International investment and financing decisions",
+     "url": "https://youtu.be/XLb2OdHA07E",
+     "why": "Political risk, remittance blocks, financing abroad: the discussion half."
+    }
+   ],
+   "reality": "Your calculations are already pass standard. Your WORDS are failing you. Today you build the bank of points so that in the exam you are never staring at a blank word processor again."
   },
   {
+   "status": null,
+   "actualHours": null,
+   "day": 19,
+   "phase": "3 Mocks and repair",
+   "hours": 7,
+   "focus": "MOCK 2: ACCA Practice Platform mock, 3h15",
+   "tasks": "Sit ACCA's Sep/Dec 2026 mock exam on the Practice Platform in 3h15. Mark each question in Gemini. Log the mistakes and pick the three worst requirements.",
+   "steps": [
+    {
+     "t": "3h15",
+     "do": "Sit ACCA's Sep/Dec 2026 mock exam on the Practice Platform (or Mar/Jun 2026 if you used the mock on day 16)."
+    },
+    {
+     "t": "60 min",
+     "do": "Mark each question in its own Gemini chat."
+    },
+    {
+     "t": "60 min",
+     "do": "Log the mistakes here; pick the three worst requirements for day 20."
+    }
+   ],
+   "notes": [
+    "Same rules as Mock 1. Compare the professional marks: are you writing more?"
+   ],
+   "media": [],
+   "reality": "Second full paper. If the same mistake shows up twice, that's not bad luck, that's a habit, and habits fail exams."
+  },
+  {
+   "status": null,
+   "actualHours": null,
    "day": 20,
-   "phase": "3 Mocks",
-   "hours": 8,
-   "focus": "MOCK 5 - Pre-December 2026 mock",
-   "tasks": "Sit your tutor's / ACCA's pre-December 2026 mock in 3h15. Mark + 2h review. Re-test any topic that scored below 50%.",
-   "status": null,
-   "actualHours": null
+   "phase": "3 Mocks and repair",
+   "hours": 6,
+   "focus": "Repair Mock 2 + real-option drill",
+   "tasks": "Redo the three worst Mock 2 requirements. Talam (b)(ii) real-option drill. If APV scored under 60%, skim Zhichi's APV answer. Re-read the ledger.",
+   "steps": [
+    {
+     "t": "90 min",
+     "do": "Redo the three worst requirements from Mock 2 on a blank sheet."
+    },
+    {
+     "t": "30 min",
+     "do": "Talam Co (b)(ii): identify the option type and the five BSOP inputs, state the value, then the expanded NPV.",
+     "q": "Q59"
+    },
+    {
+     "t": "30 min",
+     "do": "Watch the ACCA explainer on applying option pricing theory to investment decisions."
+    },
+    {
+     "t": "45 min",
+     "do": "If Amberle scored under 60%: read Zhichi's APV model answer."
+    },
+    {
+     "t": "30 min",
+     "do": "Re-read the mistake ledger."
+    }
+   ],
+   "notes": [
+    "Real options: follow-on/expand = call, abandon = put, delay = call. Pe = PV of the future cash flows, Pa = the exercise cost, t = years until the decision."
+   ],
+   "media": [
+    {
+     "kind": "video",
+     "title": "Topic explainer: Application of option pricing theory in investment decisions",
+     "url": "https://youtu.be/m05vR7k9MOY",
+     "why": "Which real option is a call and which is a put."
+    },
+    {
+     "kind": "video",
+     "title": "Topic explainer: Black-Scholes Options Pricing (BSOP) model",
+     "url": "https://youtu.be/OqhvlYH_ftc",
+     "why": "The inputs and the CBE calculator; you lost a mark on Littlebredy for not stating the value."
+    }
+   ],
+   "reality": "Two days out from your last mock. Don't learn new things. Fix the things you keep getting wrong."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 21,
-   "phase": "3 Mocks",
-   "hours": 8,
-   "focus": "MOCK 6 - Mar/Jun 2026 paper (most recent)",
-   "tasks": "Sit Pittu + Colmcille + Trimpley at your real exam time of day. Mark + review. Final error-log pass.",
-   "status": null,
-   "actualHours": null
+   "phase": "3 Mocks and repair",
+   "hours": 7,
+   "focus": "MOCK 3: Sep/Dec 2025 paper at exam time",
+   "tasks": "Sit the Sep/Dec 2025 paper (Drimpton, Halstock, Passmore) at your real exam time of day. Mark each question in Gemini. Do a final pass on the ledger.",
+   "steps": [
+    {
+     "t": "3h15",
+     "do": "Sit Drimpton + Halstock + Passmore at your real exam time of day. You've seen Passmore, so give it exactly 45 minutes and treat it as a speed test."
+    },
+    {
+     "t": "60 min",
+     "do": "Mark each question in Gemini and log it here."
+    },
+    {
+     "t": "30 min",
+     "do": "Final pass over the mistake ledger."
+    }
+   ],
+   "notes": [
+    "Same timing as the real exam. Practise the 15-minute start: read the requirements, plan the headings."
+   ],
+   "media": [],
+   "reality": "Last dress rehearsal. Run it like the real one: same time, same snacks, same rules."
   },
   {
+   "status": null,
+   "actualHours": null,
    "day": 22,
    "phase": "4 Exam prep",
    "hours": 3,
-   "focus": "LIGHT DAY - no new questions",
-   "tasks": "Read error log, Master Knowledge File, hedging set-up checklist, report template, formulae sheet. Check exam logistics. Sleep early.",
-   "status": null,
-   "actualHours": null
+   "focus": "Light day: no new questions",
+   "tasks": "Read the mistake ledger, the hedging checklist, the report template and the formula sheet. Check exam logistics. Sleep early.",
+   "steps": [
+    {
+     "t": "60 min",
+     "do": "Read the mistake ledger and your hedging checklist."
+    },
+    {
+     "t": "30 min",
+     "do": "Report template and formula sheet: know where everything is."
+    },
+    {
+     "t": "30 min",
+     "do": "Logistics: centre, ID, arrival time, food. Then stop."
+    }
+   ],
+   "notes": [
+    "Nothing new today. Rest is part of the plan."
+   ],
+   "media": [],
+   "reality": "You've done the work. Tonight you sleep. Cramming at 1am is how people forget which side of a collar they buy."
   }
  ],
  "questions": [
@@ -237,7 +771,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1_3F9lStuSx0ccAl_CIwOwq8pZc7egISY/view",
     "paperFolder": "https://drive.google.com/drive/folders/172iQtg-7CgyDyNYQ9WjFkfFvI2DXLyd4",
     "notes": "https://drive.google.com/file/d/1yiTHRIwNFo3vo2RdczA8BiYUb6T4azDo/view",
-    "folder": "https://drive.google.com/drive/folders/1iQ8pYVPamSZrKSwSMPzTU8C58qVESGIk"
+    "folder": "https://drive.google.com/drive/folders/1iQ8pYVPamSZrKSwSMPzTU8C58qVESGIk",
+    "local": {
+     "q": "papers/Jun 2023 - Question paper.pdf",
+     "a": "papers/Jun 2023 - Answers.pdf"
+    }
    },
    "video": true,
    "attempts": [
@@ -256,16 +794,20 @@ window.AFM_DATA = {
    "sitting": "Jun 2024 Q3",
    "marks": 25,
    "topic": "M&A & valuation",
-   "note": "Your first unseen, timed M&A attempt (baseline). Also in Mock 1 (Jun 2024 paper).",
+   "note": "FCFE growth valuation, minimum price, price for 60% of gains, defence strategies. No calc needed in (a).",
    "why": null,
-   "day": 3,
+   "day": 14,
    "where": "Drive: Past papers and relevant material > March/June 2024 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1OuGtlRhiI5NdwrLfC0Bgn3xC4eQk0RhZ/view",
     "a": "https://drive.google.com/file/d/1dVmmg3OUd1CHOt0IUUw0lYR7nxF1Gaft/view",
     "paperFolder": "https://drive.google.com/drive/folders/17kD5IVxm-DvswKoZno0QS3XsGzT6AZgP",
     "notes": "https://drive.google.com/file/d/1mNye_zoTa6vjDrJ3F05NjKyvVgI9-hY0/view",
-    "xlsx": "https://drive.google.com/file/d/1eI3Bn-ti-nKps3VGglGo51yBjyBbSWqt/view"
+    "xlsx": "https://drive.google.com/file/d/1eI3Bn-ti-nKps3VGglGo51yBjyBbSWqt/view",
+    "local": {
+     "q": "papers/Jun 2024 - Question paper.pdf",
+     "a": "papers/Jun 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -287,7 +829,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1wCaXItbOdy_19k1YwolEC_2wg-OUWLil",
     "notes": "https://drive.google.com/file/d/1S30XL5fjuRROlTtJarqcCT19kttp70Nl/view",
     "xlsx": "https://drive.google.com/file/d/1Zc37UaWOeXjzD3da5RssywVEMMhzwVpa/view",
-    "folder": "https://drive.google.com/drive/folders/15A7osKshiU00klc3pJXOhn8z6rC1OBvX"
+    "folder": "https://drive.google.com/drive/folders/15A7osKshiU00klc3pJXOhn8z6rC1OBvX",
+    "local": {
+     "q": "papers/Jun 2021 - Question paper.pdf",
+     "a": "papers/Jun 2021 - Answers.pdf"
+    }
    },
    "video": true,
    "attempts": [
@@ -341,7 +887,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1asE4j3qkJ0lWC_Nug4UfzBXCS9wt-QwD/view",
     "paperFolder": "https://drive.google.com/drive/folders/1Sk9smfCduAVxcjaGGvY3a0pRvgHrD8pv",
     "notes": "https://drive.google.com/file/d/1njpR8Ke4Ayn3cvOWfq8C7_HpL65LTNy_/view",
-    "xlsx": "https://drive.google.com/file/d/1HLzHS8ZjFIHY9G6G5HxoDpPTn6b2ecxT/view"
+    "xlsx": "https://drive.google.com/file/d/1HLzHS8ZjFIHY9G6G5HxoDpPTn6b2ecxT/view",
+    "local": {
+     "q": "papers/Dec 2023 - Question paper.pdf",
+     "a": "papers/Dec 2023 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -369,7 +919,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1xOQ_38AcY60C05ha01rRrBDZuslq8kyN/view",
     "paperFolder": "https://drive.google.com/drive/folders/17M9tdGWHYuocvS470L-WNZfjxwKyHEK3",
     "notes": "https://drive.google.com/file/d/1IV5gHcuTI_BUQQdfHcggK6_qCqAlcaNZ/view",
-    "xlsx": "https://drive.google.com/file/d/1Kr5knuInbFqnIZJmguYPZl_Iqg8m5tRB/view"
+    "xlsx": "https://drive.google.com/file/d/1Kr5knuInbFqnIZJmguYPZl_Iqg8m5tRB/view",
+    "local": {
+     "q": "papers/Jun 2025 - Question paper.pdf",
+     "a": "papers/Jun 2025 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -390,7 +944,7 @@ window.AFM_DATA = {
    "topic": "Investment appraisal (NPV / international)",
    "note": "",
    "why": null,
-   "day": 5,
+   "day": 18,
    "where": "Drive: Past papers and relevant material > march june 2023",
    "links": {
     "q": "https://drive.google.com/file/d/1aqZ_KAuRuvn3zHifESd0NHlqQMGaZjGy/view",
@@ -398,7 +952,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/172iQtg-7CgyDyNYQ9WjFkfFvI2DXLyd4",
     "notes": "https://drive.google.com/file/d/1RCWYGZkXapylNUgY6Blvr_5G2i8m9UQb/view",
     "xlsx": "https://drive.google.com/file/d/1wm4FJ6ydGUuaVUTEYVH12Qv1DwCmW31J/view",
-    "folder": "https://drive.google.com/drive/folders/1hXm0jrF5Z7UqJLOcbAitXV8ZpaFYXvds"
+    "folder": "https://drive.google.com/drive/folders/1hXm0jrF5Z7UqJLOcbAitXV8ZpaFYXvds",
+    "local": {
+     "q": "papers/Jun 2023 - Question paper.pdf",
+     "a": "papers/Jun 2023 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -419,7 +977,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1dVmmg3OUd1CHOt0IUUw0lYR7nxF1Gaft/view",
     "paperFolder": "https://drive.google.com/drive/folders/17kD5IVxm-DvswKoZno0QS3XsGzT6AZgP",
     "notes": "https://drive.google.com/file/d/16ENcBW48eQ5vLbOYM56GwiDhKFLLgDhY/view",
-    "xlsx": "https://drive.google.com/file/d/1Ucds7a03mmnT9mzgK8QYK3CwBQ0sxzmN/view"
+    "xlsx": "https://drive.google.com/file/d/1Ucds7a03mmnT9mzgK8QYK3CwBQ0sxzmN/view",
+    "local": {
+     "q": "papers/Jun 2024 - Question paper.pdf",
+     "a": "papers/Jun 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -447,7 +1009,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1asE4j3qkJ0lWC_Nug4UfzBXCS9wt-QwD/view",
     "paperFolder": "https://drive.google.com/drive/folders/1Sk9smfCduAVxcjaGGvY3a0pRvgHrD8pv",
     "notes": "https://drive.google.com/file/d/1l7c17tI1az9_BwEcKfZoiUYjnbrLXIQE/view",
-    "xlsx": "https://drive.google.com/file/d/1AX4bcdHGyQXPJyymkDXvSSLvNhJDoVgA/view"
+    "xlsx": "https://drive.google.com/file/d/1AX4bcdHGyQXPJyymkDXvSSLvNhJDoVgA/view",
+    "local": {
+     "q": "papers/Dec 2023 - Question paper.pdf",
+     "a": "papers/Dec 2023 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -466,9 +1032,9 @@ window.AFM_DATA = {
    "sitting": "Dec 2019 Q2",
    "marks": 25,
    "topic": "Dividend capacity & policy",
-   "note": "",
+   "note": "Dividend capacity (FCFE) and the cost of keeping a dividend policy; governance of pay v dividends.",
    "why": "Dividend capacity was last examined in Jun 2026 Q1, which stays unseen for Mock 6, and no 2023-2025 paper on the list tests it. Cadnam is the newest dividend-capacity question on the list.",
-   "day": 7,
+   "day": 13,
    "where": "Drive: Past papers and relevant material > Dec 2019 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/17i_nMlecgL09tIZxpv0HSu_DCktOeya-/view",
@@ -477,7 +1043,11 @@ window.AFM_DATA = {
     "notes": "https://drive.google.com/file/d/1Mk0EJBYBNcAio-x_urxYEPhJSu0RX-xJ/view",
     "notesKind": "summary",
     "xlsx": "https://drive.google.com/file/d/1rHaUXEqVi81ntePxfo-8px5xQToVQrvE/view",
-    "folder": "https://drive.google.com/drive/folders/1T7BE-snXSaY19MMDO4x6XrD6UcQP5IXk"
+    "folder": "https://drive.google.com/drive/folders/1T7BE-snXSaY19MMDO4x6XrD6UcQP5IXk",
+    "local": {
+     "q": "papers/Dec 2019 - Question paper.pdf",
+     "a": "papers/Dec 2019 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -489,14 +1059,18 @@ window.AFM_DATA = {
    "sitting": "Dec 2024 Q3",
    "marks": 25,
    "topic": "M&A & valuation",
-   "note": "IPO valuation (DVM, FCFF), FCF vs dividends, reverse takeover vs IPO. Also in Mock 2.",
+   "note": "IPO valuation: DVM with non-constant growth, FCFF from profit with historical growth, IPO v reverse takeover.",
    "why": null,
-   "day": 7,
+   "day": 14,
    "where": "Drive: Past papers and relevant material > December 2024 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/13Uet8PA4tGeasfB_OCpWu5PUpGq-F8p7/view",
     "a": "https://drive.google.com/file/d/1E71aZqYJ4Y1L9bhOmQNbN3ppqqxQzKFw/view",
-    "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V"
+    "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V",
+    "local": {
+     "q": "papers/Dec 2024 - Question paper.pdf",
+     "a": "papers/Dec 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -516,7 +1090,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1aqZ_KAuRuvn3zHifESd0NHlqQMGaZjGy/view",
     "a": "https://drive.google.com/file/d/1_3F9lStuSx0ccAl_CIwOwq8pZc7egISY/view",
     "paperFolder": "https://drive.google.com/drive/folders/172iQtg-7CgyDyNYQ9WjFkfFvI2DXLyd4",
-    "folder": "https://drive.google.com/drive/folders/18JlQYsSyhrOBj8nXirdoHJW7GTXqoBiu"
+    "folder": "https://drive.google.com/drive/folders/18JlQYsSyhrOBj8nXirdoHJW7GTXqoBiu",
+    "local": {
+     "q": "papers/Jun 2023 - Question paper.pdf",
+     "a": "papers/Jun 2023 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -548,7 +1126,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/13Uet8PA4tGeasfB_OCpWu5PUpGq-F8p7/view",
     "a": "https://drive.google.com/file/d/1E71aZqYJ4Y1L9bhOmQNbN3ppqqxQzKFw/view",
-    "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V"
+    "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V",
+    "local": {
+     "q": "papers/Dec 2024 - Question paper.pdf",
+     "a": "papers/Dec 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -567,9 +1149,9 @@ window.AFM_DATA = {
    "sitting": "Jun 2019 Q3",
    "marks": 25,
    "topic": "Reconstruction & unbundling",
-   "note": "",
+   "note": "Demerger: change in WACC, FCF valuation of the demerged company, stakeholder communication.",
    "why": "Reconstruction appears in 4 of the last 8 sittings, but no 2023-2025 paper on the list has a reconstruction question (Jun 2026 stays unseen). Newimber is the newest on the list.",
-   "day": 9,
+   "day": 14,
    "where": "Drive: Past papers and relevant material > Jun 2019 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/16D5eDFDzs27NFe_8cSn9Cwarqaa427ml/view",
@@ -578,7 +1160,11 @@ window.AFM_DATA = {
     "notes": "https://drive.google.com/file/d/1skXUWUc6w_dsgvbO2AwRKrNB8s9TYYDT/view",
     "notesKind": "summary",
     "xlsx": "https://drive.google.com/file/d/1VnIQDGcSqFkAWtsMmRH9jVeI0g_iCOvn/view",
-    "folder": "https://drive.google.com/drive/folders/1j_0UH6sSWZKAse3Ciy91wPh85DQKzHVP"
+    "folder": "https://drive.google.com/drive/folders/1j_0UH6sSWZKAse3Ciy91wPh85DQKzHVP",
+    "local": {
+     "q": "papers/Jun 2019 - Question paper.pdf",
+     "a": "papers/Jun 2019 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -605,14 +1191,18 @@ window.AFM_DATA = {
    "sitting": "Jun 2025 Q3",
    "marks": 25,
    "topic": "Performance / ratio analysis",
-   "note": "Ratio and trend analysis, omissions. Also in Mock 3.",
+   "note": "Ratio and trend analysis v a competitor, investor and company view, omissions. 10 marks calculations.",
    "why": null,
-   "day": 9,
+   "day": 15,
    "where": "Drive: Past papers and relevant material > June 2025 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1-nDU2qeq_gTI_iQYnZ6ish0EV__12eyA/view",
     "a": "https://drive.google.com/file/d/1xOQ_38AcY60C05ha01rRrBDZuslq8kyN/view",
-    "paperFolder": "https://drive.google.com/drive/folders/17M9tdGWHYuocvS470L-WNZfjxwKyHEK3"
+    "paperFolder": "https://drive.google.com/drive/folders/17M9tdGWHYuocvS470L-WNZfjxwKyHEK3",
+    "local": {
+     "q": "papers/Jun 2025 - Question paper.pdf",
+     "a": "papers/Jun 2025 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -633,7 +1223,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1dVmmg3OUd1CHOt0IUUw0lYR7nxF1Gaft/view",
     "paperFolder": "https://drive.google.com/drive/folders/17kD5IVxm-DvswKoZno0QS3XsGzT6AZgP",
     "notes": "https://drive.google.com/file/d/1iJ8Hik7FnpJdGygnl5vb89nF9YlaOIH0/view",
-    "xlsx": "https://drive.google.com/file/d/1LtI7qFP7KZszUB7Lor6Us_9waPU55cYC/view"
+    "xlsx": "https://drive.google.com/file/d/1LtI7qFP7KZszUB7Lor6Us_9waPU55cYC/view",
+    "local": {
+     "q": "papers/Jun 2024 - Question paper.pdf",
+     "a": "papers/Jun 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": [
@@ -652,7 +1246,7 @@ window.AFM_DATA = {
    "sitting": "Dec 2021 Q1",
    "marks": 50,
    "topic": "Cost of capital & APV",
-   "note": "",
+   "note": "APV 50-marker (subsidised loan, tax shield, issue costs) + securitisation. Only if Amberle scores under 60%.",
    "why": "APV has not been examined since this paper (Dec 2021), and no 2023-2025 question on the list covers it. Zhichi is the newest APV question and has an examiner report in the project.",
    "day": 11,
    "where": "Drive: Past papers and relevant material > Dec 2021 past paper and relevant material",
@@ -662,7 +1256,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1XSt07MdBHglZf0XHLXEQmD51_qjBeC8P",
     "notes": "https://drive.google.com/file/d/1EbD38RU9glSVAZ84CeIhbPUXKMRp4Zm7/view",
     "xlsx": "https://drive.google.com/file/d/1wVzfC2KTjXQdSrM7CHF2zWNcFLLOSLhV/view",
-    "folder": "https://drive.google.com/drive/folders/1FlfcC498A0Ektrdp1cVNbqLicdRHDQew"
+    "folder": "https://drive.google.com/drive/folders/1FlfcC498A0Ektrdp1cVNbqLicdRHDQew",
+    "local": {
+     "q": "papers/Dec 2021 - Question paper.pdf",
+     "a": "papers/Dec 2021 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -673,16 +1271,20 @@ window.AFM_DATA = {
    "name": "Pault Co",
    "sitting": "Dec 2016 Q4",
    "marks": 25,
-   "topic": "Bonds, yield curve & credit spreads",
-   "note": "",
+   "topic": "Interest rate hedging & netting",
+   "note": "Forward rates from the spot yield curve, swap payments and swap value. Do (a)(i) and (b) as a drill.",
    "why": "Bonds, yield curve and credit spreads: no 2023-2025 question on the list. Pault is the newest one (the tutor solved it live in Jun 2026).",
-   "day": 11,
+   "day": 12,
    "where": "Drive: Past papers and relevant material > Dec 2016 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/187_VoKgEtOTzVrA4IBe-ruj3XRflp9ns/view",
     "a": "https://drive.google.com/file/d/1FDB8say1NAwaAdyko8opupS29j2ks5kg/view",
     "paperFolder": "https://drive.google.com/drive/folders/1Km9AifthDqBqcvMYcY9bEuGutK8iJJ3c",
-    "xlsx": "https://drive.google.com/file/d/1AwbHw5GmGTp9lTuc3XvtPF80RFXiKFY5/view"
+    "xlsx": "https://drive.google.com/file/d/1AwbHw5GmGTp9lTuc3XvtPF80RFXiKFY5/view",
+    "local": {
+     "q": "papers/Dec 2016 - Question paper.pdf",
+     "a": "papers/Dec 2016 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -694,27 +1296,31 @@ window.AFM_DATA = {
    "sitting": "Dec 2024 Q1",
    "marks": 50,
    "topic": "FX hedging",
-   "note": "Treasury relocation, netting, currency futures, IR collar for a deposit. Also in Mock 2.",
+   "note": "Section A: treasury relocation, multilateral netting, currency futures, IR collar for a deposit. Your Section A hedging rehearsal.",
    "why": null,
-   "day": 12,
+   "day": 15,
    "where": "Drive: Past papers and relevant material > December 2024 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/13Uet8PA4tGeasfB_OCpWu5PUpGq-F8p7/view",
     "a": "https://drive.google.com/file/d/1E71aZqYJ4Y1L9bhOmQNbN3ppqqxQzKFw/view",
     "paperFolder": "https://drive.google.com/drive/folders/1glg5tejEQcyNOVslsy0W188r2LshpK0V",
-    "xlsx": "https://drive.google.com/file/d/1dnjX7VBWT6Rh616QaSZ373UujFYg_dZK/view"
+    "xlsx": "https://drive.google.com/file/d/1dnjX7VBWT6Rh616QaSZ373UujFYg_dZK/view",
+    "local": {
+     "q": "papers/Dec 2024 - Question paper.pdf",
+     "a": "papers/Dec 2024 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
   },
   {
    "id": "Q21",
-   "tier": 2,
+   "tier": 1,
    "name": "Fitzharis Co",
    "sitting": "Dec 2020 Q3",
    "marks": 25,
    "topic": "Interest rate hedging & netting",
-   "note": "",
+   "note": "Interest rate swap v traded collar on a $48m loan, payments between counterparties, option value drivers. You have never done a swap or a collar.",
    "why": "Interest rate swaps: none of the 2023-2025 papers has a swap calculation, and Fitzharis is the only swap question on the list.",
    "day": 12,
    "where": "Drive: Past papers and relevant material > Dec 2020 past paper and relevant material",
@@ -724,7 +1330,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1eOfD38CbLQWhRtlDNXcurIFTfxk2GF4B",
     "notes": "https://drive.google.com/file/d/1kIGE5lZGvM-s3qw2rzMK-ypsp3e9dcUo/view",
     "xlsx": "https://drive.google.com/file/d/1ZGQg-5HRb-cu-CP-NWuxa4Wp2wGOc1Uv/view",
-    "folder": "https://drive.google.com/drive/folders/1EGm0z6jnJe9vmzxRhEm6vEvQFq69fovl"
+    "folder": "https://drive.google.com/drive/folders/1EGm0z6jnJe9vmzxRhEm6vEvQFq69fovl",
+    "local": {
+     "q": "papers/Dec 2020 - Question paper.pdf",
+     "a": "papers/Dec 2020 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -738,13 +1348,17 @@ window.AFM_DATA = {
    "topic": "M&A & valuation",
    "note": "All-report Section A: P/E + FCF valuation, gains, financing, ethics. Also in Mock 3.",
    "why": null,
-   "day": 13,
+   "day": 17,
    "where": "Drive: Past papers and relevant material > June 2025 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1-nDU2qeq_gTI_iQYnZ6ish0EV__12eyA/view",
     "a": "https://drive.google.com/file/d/1xOQ_38AcY60C05ha01rRrBDZuslq8kyN/view",
     "paperFolder": "https://drive.google.com/drive/folders/17M9tdGWHYuocvS470L-WNZfjxwKyHEK3",
-    "xlsx": "https://drive.google.com/file/d/1z3KGJEoa4pclQnugMSesMtWTB8VUhkdD/view"
+    "xlsx": "https://drive.google.com/file/d/1z3KGJEoa4pclQnugMSesMtWTB8VUhkdD/view",
+    "local": {
+     "q": "papers/Jun 2025 - Question paper.pdf",
+     "a": "papers/Jun 2025 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -758,7 +1372,7 @@ window.AFM_DATA = {
    "topic": "M&A & valuation",
    "note": "FCF valuation, synergies, % gain. Also in Mock 4.",
    "why": null,
-   "day": 13,
+   "day": 21,
    "where": "Drive: Past papers and relevant material > September December 2025 past paper",
    "links": {
     "q": "https://drive.google.com/file/d/1UlZLuQkLcLKrlp4PR5le69TKdKEZXAzQ/view",
@@ -779,7 +1393,7 @@ window.AFM_DATA = {
    "topic": "Investment appraisal (NPV / international)",
    "note": "Overseas NPV (20 marks), assumptions, ESG. Also in Mock 4.",
    "why": null,
-   "day": 14,
+   "day": 21,
    "where": "Drive: Past papers and relevant material > September December 2025 past paper",
    "links": {
     "q": "https://drive.google.com/file/d/1UlZLuQkLcLKrlp4PR5le69TKdKEZXAzQ/view",
@@ -798,15 +1412,19 @@ window.AFM_DATA = {
    "sitting": "Dec 2017 Q2",
    "marks": 25,
    "topic": "Reconstruction & unbundling",
-   "note": "",
+   "note": "Unbundling: sale price of a division and its effect on the statement of financial position, EPS and WACC.",
    "why": "Second reconstruction question: it covers a financial reconstruction scheme, which Newimber and the NPP handout do not. No recent alternative on the list.",
-   "day": 14,
+   "day": 15,
    "where": "Drive: Past papers and relevant material > Dec 2017 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1QmCfY_e-BUghGaL_ZmWwsarwjeA7DXEI/view",
     "a": "https://drive.google.com/file/d/115iwn71UoAvzr0vKyoVG9cM0z9XVqlqQ/view",
     "paperFolder": "https://drive.google.com/drive/folders/14zsxIp0dyS3URCqa_mjHqZOTdRuKcPcK",
-    "xlsx": "https://drive.google.com/file/d/1x_FrTsG3Y2VRIXJsx4UlyzqMgctaBGxQ/view"
+    "xlsx": "https://drive.google.com/file/d/1x_FrTsG3Y2VRIXJsx4UlyzqMgctaBGxQ/view",
+    "local": {
+     "q": "papers/Dec 2017 - Question paper.pdf",
+     "a": "papers/Dec 2017 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -826,7 +1444,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
     "bundle": true,
-    "folder": "https://drive.google.com/drive/folders/123a0bLgHa7q4pfKVcHlSsqUVS-bwccoZ"
+    "folder": "https://drive.google.com/drive/folders/123a0bLgHa7q4pfKVcHlSsqUVS-bwccoZ",
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": true,
    "attempts": []
@@ -845,27 +1467,35 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": true,
    "attempts": []
   },
   {
    "id": "Q28",
-   "tier": 3,
+   "tier": 2,
    "name": "Hathway Co",
    "sitting": "Mar 2020 Q3",
    "marks": 25,
    "topic": "Investment appraisal (NPV / international)",
-   "note": "",
-   "why": null,
-   "day": null,
+   "note": "Expected NPV, decision tree, sell-the-concept alternative. Do (a)(i)-(iii).",
+   "why": "The only question in the library that drills expected NPV and a decision tree, which recent papers use inside investment appraisal.",
+   "day": 17,
    "where": "Drive: Past papers and relevant material > March 2020",
    "links": {
     "q": "https://drive.google.com/file/d/17XKO0SuIWBaA_R9OniP7VxmUREV6j8Nv/view",
     "a": "https://drive.google.com/file/d/1KWW_C3r5kLXfSyMrJ-xX9DHFcfaMR0pI/view",
     "paperFolder": "https://drive.google.com/drive/folders/1oIUej65n4DP-1jtplSVrR8j-vxaGuRQF",
-    "folder": "https://drive.google.com/drive/folders/1crRB_nFger-sxQyTIgPaVHqyJQ-0TI8C"
+    "folder": "https://drive.google.com/drive/folders/1crRB_nFger-sxQyTIgPaVHqyJQ-0TI8C",
+    "local": {
+     "q": "papers/Mar 2020 - Question paper.pdf",
+     "a": "papers/Mar 2020 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -884,7 +1514,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -903,21 +1537,25 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1YmqF3EnEtkfssuKD5xaWX_cDIlk19WG8/view",
     "a": "https://drive.google.com/file/d/1q46tHdx0Y3HZ0wmUTH_43iP41vDHclL5/view",
-    "paperFolder": "https://drive.google.com/drive/folders/10I6gWZhxdcbgKdS5rXxLV9RwsZC2T7Hy"
+    "paperFolder": "https://drive.google.com/drive/folders/10I6gWZhxdcbgKdS5rXxLV9RwsZC2T7Hy",
+    "local": {
+     "q": "papers/Jun 2016 - Question paper.pdf",
+     "a": "papers/Jun 2016 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
   },
   {
    "id": "Q31",
-   "tier": 3,
+   "tier": 1,
    "name": "Amberle Co",
    "sitting": "Dec 2018 Q3",
    "marks": 25,
    "topic": "Cost of capital & APV",
-   "note": "First extra to add if you want a second APV question.",
-   "why": null,
-   "day": null,
+   "note": "APV: base-case NPV at ungeared Ke, issue costs, tax shield, subsidised loan. Text answer, fast to self-check.",
+   "why": "Fastest full APV question with a clean model answer; APV came up in 3 of the last 8 sittings and you have never done one.",
+   "day": 13,
    "where": "Drive: Past papers and relevant material > Dec 2018 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1DIxkHYOdtvpoZkrnB7rIDjVUK4-I4XZs/view",
@@ -925,7 +1563,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1VMKmEu0XeoXPQNTijfFzqfgikeFCxUCX",
     "notes": "https://drive.google.com/file/d/1f6heIkfMoYwcW3R5xhL7z3TTS-otuakQ/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1QT9HGp3_j41gx0ceeiqObr2F5oruN_vB"
+    "folder": "https://drive.google.com/drive/folders/1QT9HGp3_j41gx0ceeiqObr2F5oruN_vB",
+    "local": {
+     "q": "papers/Dec 2018 - Question paper.pdf",
+     "a": "papers/Dec 2018 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -945,7 +1587,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
     "bundle": true,
-    "xlsx": "https://drive.google.com/file/d/19YtrlpnZGfLidvHI6TG5H9l57hDI-_nB/view"
+    "xlsx": "https://drive.google.com/file/d/19YtrlpnZGfLidvHI6TG5H9l57hDI-_nB/view",
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -966,7 +1612,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
     "bundle": true,
     "notes": "https://drive.google.com/file/d/1uIH613BEnh7elA3cWvDBj1E47Ria_oRm/view",
-    "folder": "https://drive.google.com/drive/folders/1se65PXbUG396uX0pmSjG0xmwS1pSWJ1M"
+    "folder": "https://drive.google.com/drive/folders/1se65PXbUG396uX0pmSjG0xmwS1pSWJ1M",
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -985,7 +1635,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1006,7 +1660,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1KNMfIxR_YU68GMw9Lxj_AizfVjcVLq3r/view",
     "paperFolder": "https://drive.google.com/drive/folders/1OPAGWGTAzmIX60gMZNbmKb6crWkFUqrR",
     "locked": true,
-    "folder": "https://drive.google.com/drive/folders/1heYi1fh_BBM_qqqgbcervJNzIcdZYibU"
+    "folder": "https://drive.google.com/drive/folders/1heYi1fh_BBM_qqqgbcervJNzIcdZYibU",
+    "local": {
+     "q": "papers/Jun 2022 - Question paper.pdf",
+     "a": "papers/Jun 2022 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1026,7 +1684,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/17XKO0SuIWBaA_R9OniP7VxmUREV6j8Nv/view",
     "a": "https://drive.google.com/file/d/1KWW_C3r5kLXfSyMrJ-xX9DHFcfaMR0pI/view",
     "paperFolder": "https://drive.google.com/drive/folders/1oIUej65n4DP-1jtplSVrR8j-vxaGuRQF",
-    "folder": "https://drive.google.com/drive/folders/1-v06kRwb4eux-bQjXvlGUJtmed19txCV"
+    "folder": "https://drive.google.com/drive/folders/1-v06kRwb4eux-bQjXvlGUJtmed19txCV",
+    "local": {
+     "q": "papers/Mar 2020 - Question paper.pdf",
+     "a": "papers/Mar 2020 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1049,7 +1711,11 @@ window.AFM_DATA = {
     "notes": "https://drive.google.com/file/d/1Mk0EJBYBNcAio-x_urxYEPhJSu0RX-xJ/view",
     "notesKind": "summary",
     "xlsx": "https://drive.google.com/file/d/11dIUpM1nbwiTJS_Rm4nxLd83q7L8Hflh/view",
-    "folder": "https://drive.google.com/drive/folders/16G1cgiC3AoS8PX6EnmYbyxgZ1JUHPnNR"
+    "folder": "https://drive.google.com/drive/folders/16G1cgiC3AoS8PX6EnmYbyxgZ1JUHPnNR",
+    "local": {
+     "q": "papers/Dec 2019 - Question paper.pdf",
+     "a": "papers/Dec 2019 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1068,7 +1734,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1090,7 +1760,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1oYAYca_VprwNZM93LeH4ji47jygRoF93",
     "notes": "https://drive.google.com/file/d/1fYiciduTFys5jaGttqUzPG4cX-EfL7GB/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1d9fD0vv6bERBUjC-hKJ60y5CWPr5XWVV"
+    "folder": "https://drive.google.com/drive/folders/1d9fD0vv6bERBUjC-hKJ60y5CWPr5XWVV",
+    "local": {
+     "q": "papers/Jun 2018 - Question paper.pdf",
+     "a": "papers/Jun 2018 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1112,7 +1786,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1oYAYca_VprwNZM93LeH4ji47jygRoF93",
     "notes": "https://drive.google.com/file/d/1fYiciduTFys5jaGttqUzPG4cX-EfL7GB/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1a3pc8lQMG-8eYjNRSrYCowdpXmmLS1-F"
+    "folder": "https://drive.google.com/drive/folders/1a3pc8lQMG-8eYjNRSrYCowdpXmmLS1-F",
+    "local": {
+     "q": "papers/Jun 2018 - Question paper.pdf",
+     "a": "papers/Jun 2018 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1132,27 +1810,35 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/187_VoKgEtOTzVrA4IBe-ruj3XRflp9ns/view",
     "a": "https://drive.google.com/file/d/1FDB8say1NAwaAdyko8opupS29j2ks5kg/view",
     "paperFolder": "https://drive.google.com/drive/folders/1Km9AifthDqBqcvMYcY9bEuGutK8iJJ3c",
-    "notes": "https://drive.google.com/file/d/1K6pLbib1aqIHs5pTkjoHQbFEK0fkDflK/view"
+    "notes": "https://drive.google.com/file/d/1K6pLbib1aqIHs5pTkjoHQbFEK0fkDflK/view",
+    "local": {
+     "q": "papers/Dec 2016 - Question paper.pdf",
+     "a": "papers/Dec 2016 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
   },
   {
    "id": "Q42",
-   "tier": 3,
+   "tier": 2,
    "name": "Fernhurst Co",
    "sitting": "Dec 2016 Q2",
    "marks": 25,
    "topic": "Investment appraisal (NPV / international)",
-   "note": "",
-   "why": null,
-   "day": null,
+   "note": "Project duration and the % change in selling price for zero NPV (sensitivity). Do (a) and (b).",
+   "why": "Project duration and sensitivity are examinable investment-appraisal methods you have not done; this is the cleanest drill.",
+   "day": 18,
    "where": "Drive: Past papers and relevant material > Dec 2016 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/187_VoKgEtOTzVrA4IBe-ruj3XRflp9ns/view",
     "a": "https://drive.google.com/file/d/1FDB8say1NAwaAdyko8opupS29j2ks5kg/view",
     "paperFolder": "https://drive.google.com/drive/folders/1Km9AifthDqBqcvMYcY9bEuGutK8iJJ3c",
-    "xlsx": "https://drive.google.com/file/d/1r9NZoiQwoaSZL1zVelC4h68QDs_ypAcN/view"
+    "xlsx": "https://drive.google.com/file/d/1r9NZoiQwoaSZL1zVelC4h68QDs_ypAcN/view",
+    "local": {
+     "q": "papers/Dec 2016 - Question paper.pdf",
+     "a": "papers/Dec 2016 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1171,7 +1857,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1191,7 +1881,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
     "bundle": true,
-    "folder": "https://drive.google.com/drive/folders/1YAGXB0931k9vX9fqwZ-_L-AEqT_00mCy"
+    "folder": "https://drive.google.com/drive/folders/1YAGXB0931k9vX9fqwZ-_L-AEqT_00mCy",
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1210,7 +1904,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1232,21 +1930,25 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1VMKmEu0XeoXPQNTijfFzqfgikeFCxUCX",
     "notes": "https://drive.google.com/file/d/1f6heIkfMoYwcW3R5xhL7z3TTS-otuakQ/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1zfLGISxEzt3_flp-2aqsDhH1qmCF43eR"
+    "folder": "https://drive.google.com/drive/folders/1zfLGISxEzt3_flp-2aqsDhH1qmCF43eR",
+    "local": {
+     "q": "papers/Dec 2018 - Question paper.pdf",
+     "a": "papers/Dec 2018 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
   },
   {
    "id": "Q47",
-   "tier": 3,
+   "tier": 2,
    "name": "Adverane Co",
    "sitting": "Jun 2018 Q4",
    "marks": 25,
    "topic": "FX hedging",
-   "note": "",
-   "why": null,
-   "day": null,
+   "note": "Money market hedge + currency futures on a CHF payment. Do (a) only, money market lines first.",
+   "why": "The cleanest money market hedge layout in the library; you have not done one.",
+   "day": 15,
    "where": "Drive: Past papers and relevant material > Jun 2018 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1qO0gDRuj5MML2fEZ_xW_iBuJQjrQ9aGF/view",
@@ -1254,7 +1956,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1oYAYca_VprwNZM93LeH4ji47jygRoF93",
     "notes": "https://drive.google.com/file/d/1fYiciduTFys5jaGttqUzPG4cX-EfL7GB/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1DWZhy7oIQkRQ2dmFgHtWJ-Q5oyXcLtkp"
+    "folder": "https://drive.google.com/drive/folders/1DWZhy7oIQkRQ2dmFgHtWJ-Q5oyXcLtkp",
+    "local": {
+     "q": "papers/Jun 2018 - Question paper.pdf",
+     "a": "papers/Jun 2018 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1273,7 +1979,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1295,7 +2005,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1eOfD38CbLQWhRtlDNXcurIFTfxk2GF4B",
     "notes": "https://drive.google.com/file/d/1kkNPxogY-GpInRgxxjlgFGzJtxxVPDJm/view",
     "xlsx": "https://drive.google.com/file/d/1gaiz4uS7MCfS4vIbqEsMJimpX1W6op1s/view",
-    "folder": "https://drive.google.com/drive/folders/1tnNXb9TtfWRNZXMMQ10YNvbQ9xxt5O8B"
+    "folder": "https://drive.google.com/drive/folders/1tnNXb9TtfWRNZXMMQ10YNvbQ9xxt5O8B",
+    "local": {
+     "q": "papers/Dec 2020 - Question paper.pdf",
+     "a": "papers/Dec 2020 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1315,7 +2029,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1QmCfY_e-BUghGaL_ZmWwsarwjeA7DXEI/view",
     "a": "https://drive.google.com/file/d/115iwn71UoAvzr0vKyoVG9cM0z9XVqlqQ/view",
     "paperFolder": "https://drive.google.com/drive/folders/14zsxIp0dyS3URCqa_mjHqZOTdRuKcPcK",
-    "xlsx": "https://drive.google.com/file/d/1kkcONTIfg0kOj7KCYCzYEph3katobMXq/view"
+    "xlsx": "https://drive.google.com/file/d/1kkcONTIfg0kOj7KCYCzYEph3katobMXq/view",
+    "local": {
+     "q": "papers/Dec 2017 - Question paper.pdf",
+     "a": "papers/Dec 2017 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1334,7 +2052,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1353,7 +2075,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
     "a": "https://drive.google.com/file/d/15iU-RdSBhjTmej5X5LL3DBQKy245RXj7/view",
-    "bundle": true
+    "bundle": true,
+    "local": {
+     "q": "papers/Old P4 bundle - Question paper.pdf",
+     "a": "papers/Old P4 bundle - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1372,7 +2098,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1uxCWePIiWJgyaBhMR6sTVG3ESzuJJml8/view",
     "a": "https://drive.google.com/file/d/1GpmcBv4W__0d2isYJLkHkGZ8MEkVjvDp/view",
-    "paperFolder": "https://drive.google.com/drive/folders/16f3zNbXmXWFaJe9Q989PKD2kpKRuRuPj"
+    "paperFolder": "https://drive.google.com/drive/folders/16f3zNbXmXWFaJe9Q989PKD2kpKRuRuPj",
+    "local": {
+     "q": "papers/Sep 2022 - Question paper.pdf",
+     "a": "papers/Sep 2022 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1391,7 +2121,11 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1uxCWePIiWJgyaBhMR6sTVG3ESzuJJml8/view",
     "a": "https://drive.google.com/file/d/1GpmcBv4W__0d2isYJLkHkGZ8MEkVjvDp/view",
-    "paperFolder": "https://drive.google.com/drive/folders/16f3zNbXmXWFaJe9Q989PKD2kpKRuRuPj"
+    "paperFolder": "https://drive.google.com/drive/folders/16f3zNbXmXWFaJe9Q989PKD2kpKRuRuPj",
+    "local": {
+     "q": "papers/Sep 2022 - Question paper.pdf",
+     "a": "papers/Sep 2022 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1411,7 +2145,11 @@ window.AFM_DATA = {
     "q": "https://drive.google.com/file/d/1VWWfwWwUvNW-d5mfFdpPtuGgSusxxUfo/view",
     "a": "https://drive.google.com/file/d/1WzFyazR7MTTUGBJuObEIIb890TVVXgYw/view",
     "paperFolder": "https://drive.google.com/drive/folders/1nqk4zxOyjraiNYALCt9Sw9-kT9n02oLc",
-    "locked": true
+    "locked": true,
+    "local": {
+     "q": "papers/Dec 2022 - Question paper.pdf",
+     "a": "papers/Dec 2022 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1433,7 +2171,11 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1XSt07MdBHglZf0XHLXEQmD51_qjBeC8P",
     "notes": "https://drive.google.com/file/d/1RZETJohocI47JxCx7wKcHHMyPldX5k2N/view",
     "xlsx": "https://drive.google.com/file/d/1d1r-ej_sdJc6Un5Fxk3U7XWA4bFlpJ-n/view",
-    "folder": "https://drive.google.com/drive/folders/14PrPWyhQwo1Ux9DFakX1kAJBEhPRs6O0"
+    "folder": "https://drive.google.com/drive/folders/14PrPWyhQwo1Ux9DFakX1kAJBEhPRs6O0",
+    "local": {
+     "q": "papers/Dec 2021 - Question paper.pdf",
+     "a": "papers/Dec 2021 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1454,7 +2196,11 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1KNMfIxR_YU68GMw9Lxj_AizfVjcVLq3r/view",
     "paperFolder": "https://drive.google.com/drive/folders/1OPAGWGTAzmIX60gMZNbmKb6crWkFUqrR",
     "locked": true,
-    "folder": "https://drive.google.com/drive/folders/1PaRTQScY5DbDKgA7rHFMA6OIH23XDr3w"
+    "folder": "https://drive.google.com/drive/folders/1PaRTQScY5DbDKgA7rHFMA6OIH23XDr3w",
+    "local": {
+     "q": "papers/Jun 2022 - Question paper.pdf",
+     "a": "papers/Jun 2022 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1473,21 +2219,25 @@ window.AFM_DATA = {
    "links": {
     "q": "https://drive.google.com/file/d/1YmqF3EnEtkfssuKD5xaWX_cDIlk19WG8/view",
     "a": "https://drive.google.com/file/d/1q46tHdx0Y3HZ0wmUTH_43iP41vDHclL5/view",
-    "paperFolder": "https://drive.google.com/drive/folders/10I6gWZhxdcbgKdS5rXxLV9RwsZC2T7Hy"
+    "paperFolder": "https://drive.google.com/drive/folders/10I6gWZhxdcbgKdS5rXxLV9RwsZC2T7Hy",
+    "local": {
+     "q": "papers/Jun 2016 - Question paper.pdf",
+     "a": "papers/Jun 2016 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
   },
   {
    "id": "Q59",
-   "tier": 3,
+   "tier": 2,
    "name": "Talam Co",
    "sitting": "Jun 2019 Q1",
    "marks": 50,
    "topic": "Real options / Black-Scholes",
-   "note": "",
-   "why": null,
-   "day": null,
+   "note": "Real option valued with BSOP inside a 50-marker. Drill (b)(ii) only: identify the option type and the five inputs.",
+   "why": "The cleanest real-option-to-abandon/delay layout in the library; Littlebredy only covered the follow-on call.",
+   "day": 20,
    "where": "Drive: Past papers and relevant material > Jun 2019 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/16D5eDFDzs27NFe_8cSn9Cwarqaa427ml/view",
@@ -1495,7 +2245,34 @@ window.AFM_DATA = {
     "paperFolder": "https://drive.google.com/drive/folders/1tNvTuOETglEzEFuPP1pWf5wCcu2oMo7j",
     "notes": "https://drive.google.com/file/d/1skXUWUc6w_dsgvbO2AwRKrNB8s9TYYDT/view",
     "notesKind": "summary",
-    "folder": "https://drive.google.com/drive/folders/1F0i2ssRiKO7F_xS5462Q9aykhgMHetGF"
+    "folder": "https://drive.google.com/drive/folders/1F0i2ssRiKO7F_xS5462Q9aykhgMHetGF",
+    "local": {
+     "q": "papers/Jun 2019 - Question paper.pdf",
+     "a": "papers/Jun 2019 - Answers.pdf"
+    }
+   },
+   "video": false,
+   "attempts": []
+  },
+  {
+   "id": "Q60",
+   "tier": 1,
+   "name": "Kingtim Co",
+   "sitting": "Dec 2020 Q1",
+   "marks": 50,
+   "topic": "Bonds, yield curve & credit spreads",
+   "note": "Cost of capital, new bond value and yield to maturity from the yield curve + credit spread, revised Ke and WACC. Drill (b)(i)-(iii).",
+   "why": "The cleanest bond-valuation and yield-to-maturity drill with a text model answer; bonds and credit spreads sit inside most Section A cost of capital workings.",
+   "day": 13,
+   "where": "Drive: Past papers and relevant material > December 2020 past paper and relevant material",
+   "links": {
+    "q": "https://drive.google.com/file/d/1RrvxbNn41XGF0DkMT9we5xI3t87sFszC/view",
+    "a": "https://drive.google.com/file/d/1mskeXaWKgXoVvuFKPOVx3A46Uodv0-FO/view",
+    "paperFolder": "https://drive.google.com/drive/folders/1eOfD38CbLQWhRtlDNXcurIFTfxk2GF4B",
+    "local": {
+     "q": "papers/Dec 2020 - Question paper.pdf",
+     "a": "papers/Dec 2020 - Answers.pdf"
+    }
    },
    "video": false,
    "attempts": []
@@ -1504,21 +2281,8 @@ window.AFM_DATA = {
  "mocks": [
   {
    "id": "M1",
-   "paper": "ACCA Mar/Jun 2024",
-   "questions": "Mahoney / Littlebredy / Garnod",
-   "day": 15,
-   "target": 0.45,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "prof": null,
-   "date": null,
-   "lessons": ""
-  },
-  {
-   "id": "M2",
-   "paper": "ACCA Sep/Dec 2024",
-   "questions": "Northney / Mortexa / Zulla",
+   "paper": "ACCA Mar/Jun 2026 (unseen)",
+   "questions": "Practice Platform past exam",
    "day": 16,
    "target": 0.5,
    "q1": null,
@@ -1529,22 +2293,9 @@ window.AFM_DATA = {
    "lessons": ""
   },
   {
-   "id": "M3",
-   "paper": "ACCA Mar/Jun 2025",
-   "questions": "Kampai / Sohbet / GCR",
-   "day": 17,
-   "target": 0.5,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "prof": null,
-   "date": null,
-   "lessons": ""
-  },
-  {
-   "id": "M4",
-   "paper": "ACCA Sep/Dec 2025",
-   "questions": "Drimpton / Halstock / Passmore",
+   "id": "M2",
+   "paper": "Practice Platform mock (Sep/Dec 2026)",
+   "questions": "ACCA mock exam",
    "day": 19,
    "target": 0.55,
    "q1": null,
@@ -1555,22 +2306,9 @@ window.AFM_DATA = {
    "lessons": ""
   },
   {
-   "id": "M5",
-   "paper": "Pre-December 2026 mock",
-   "questions": "Tutor / ACCA-approved provider",
-   "day": 20,
-   "target": 0.55,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "prof": null,
-   "date": null,
-   "lessons": ""
-  },
-  {
-   "id": "M6",
-   "paper": "ACCA Mar/Jun 2026 (most recent)",
-   "questions": "Pittu / Colmcille / Trimpley",
+   "id": "M3",
+   "paper": "ACCA Sep/Dec 2025",
+   "questions": "Drimpton / Halstock / Passmore",
    "day": 21,
    "target": 0.6,
    "q1": null,
@@ -1605,6 +2343,46 @@ window.AFM_DATA = {
    "analysis": 3,
    "scepticism": 1,
    "commercial": 2
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Abertafol Co",
+   "communication": null,
+   "analysis": 2,
+   "scepticism": 1,
+   "commercial": 1
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Littlebredy Co",
+   "communication": null,
+   "analysis": 2,
+   "scepticism": 2,
+   "commercial": 2
+  },
+  {
+   "date": "2026-11-30",
+   "source": "McKeever Co",
+   "communication": 0,
+   "analysis": 1,
+   "scepticism": 0,
+   "commercial": 0
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Joshua Co",
+   "communication": 0,
+   "analysis": 1,
+   "scepticism": 0,
+   "commercial": 0
+  },
+  {
+   "date": "2026-11-30",
+   "source": "Joshua Co (reattempt)",
+   "communication": 0,
+   "analysis": 1,
+   "scepticism": 0,
+   "commercial": 0
   }
  ],
  "errors": [
@@ -1695,7 +2473,383 @@ window.AFM_DATA = {
    "mistake": "Called the Sept-June futures spread 'basis' and hedged the R2m leftover at 70.80 (wrong side) when it is immaterial",
    "rule": "Basis = spot - futures. Lock-in = futures + unexpired basis. Ignore the fraction of a contract unless told otherwise",
    "lost": 0
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Abertafol Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Left part (b), the three directors' queries, completely blank",
+   "rule": "Never leave a requirement blank. Ten minutes of 2-3 applied sentences per point beats a perfect spreadsheet",
+   "lost": 7
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Abertafol Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Called the option's lower deposit return a 'higher cost' and gave no recommendation for the investment hedge",
+   "rule": "For a deposit compare returns (4.60% v 5.05%). Recommend one instrument for EACH exposure, with the reason",
+   "lost": 1
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Abertafol Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Missed counterparty risk on the FRA against exchange-traded futures and options",
+   "rule": "OTC (FRA, forward, swap) = counterparty risk, tailor-made. Exchange-traded = margin, basis risk, standard sizes. Say it every time",
+   "lost": 0
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Littlebredy Co",
+   "topic": "Real options / Black-Scholes",
+   "mistake": "Listed the BSOP inputs but never stated the call value ($35.42m) or the expanded NPV (+$22.92m)",
+   "rule": "Real-option answer = static NPV + option value = expanded NPV. All three numbers on the page, then the decision",
+   "lost": 1
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Littlebredy Co",
+   "topic": "Real options / Black-Scholes",
+   "mistake": "Part (c): suggested publishing forecasts; missed transparency v commercial sensitivity and integrated reporting",
+   "rule": "Investor communication = explain strategy and value drivers (integrated reporting). Never publish forecasts or commercially sensitive detail",
+   "lost": 2
+  },
+  {
+   "date": "2026-11-30",
+   "question": "McKeever Co",
+   "topic": "Investment appraisal (NPV / international)",
+   "mistake": "No report at all: (iii) evaluation, (iv), (v) and (vi) blank. 20 technical + 8 professional marks thrown away with perfect numbers",
+   "rule": "Section A: stop Excel at 45 minutes, then write. Header, intro, one heading per requirement, conclusion",
+   "lost": 20
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Joshua Co",
+   "topic": "M&A & valuation",
+   "mistake": "(b)(iii) comment only said 37% beats 35%; ignored Joshua's +0.43% gain and Fraser's 34% dividend cut",
+   "rule": "Interpret every number for BOTH sides of the deal: who gains, who loses, will each group vote yes?",
+   "lost": 1
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Joshua Co",
+   "topic": "M&A & valuation",
+   "mistake": "(a) agency, (b)(iv) concerns and assumptions, (b)(v) buyback left blank on BOTH attempts (18-20 marks)",
+   "rule": "Discussion marks are the cheap marks. Five applied points for five marks. Write them before polishing any formula",
+   "lost": 18
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Joshua Co",
+   "topic": "M&A & valuation",
+   "mistake": "Terminal value discounted with /(1/1+12%)^4: right answer by luck of Excel operator order",
+   "rule": "Discount as /(1+r)^n or *(1+r)^-n. Never rely on operator order",
+   "lost": 0
+  },
+  {
+   "date": "2026-11-30",
+   "question": "Mahoney Co",
+   "topic": "FX hedging",
+   "mistake": "Final discussion and conclusion (8 marks) left as placeholders",
+   "rule": "Draft the conclusion first in rough (recommendation + 3 reasons). Placeholders score zero",
+   "lost": 8
   }
  ],
- "journal": []
+ "journal": [],
+ "methods": [
+  {
+   "area": "Treasury & risk (E)",
+   "method": "FX forward contracts",
+   "status": "done",
+   "evidence": "Gogarth 21.5/25, Passmore 20.5/25, Mahoney",
+   "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Currency futures: buy/sell, month, contracts, lock-in rate",
+   "status": "done",
+   "evidence": "Gogarth, Passmore, Mahoney 5/6 hedging",
+   "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Exchange-traded currency options",
+   "status": "done",
+   "evidence": "Passmore (a) 11.5/12",
+   "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Multilateral netting",
+   "status": "done",
+   "evidence": "Mahoney 7/7",
+   "plan": "Again inside Northney, day 15"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Money market hedge",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Adverane (a), day 15"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Currency swap",
+   "status": "weak",
+   "evidence": "Discussed in Mahoney, never calculated",
+   "plan": "Read the currency swaps article if you have time"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "FRA and IR futures (loan)",
+   "status": "done",
+   "evidence": "Abertafol 9/9 on calcs",
+   "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Options on IR futures (deposit)",
+   "status": "done",
+   "evidence": "Abertafol, Sohbet 16/25",
+   "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "IR collar (loan and deposit)",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Fitzharis day 12, Northney day 15"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Interest rate swap: payments and net cost",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Fitzharis, day 12"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Swap valuation from the spot yield curve",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Pault, day 12"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Option value drivers (time, volatility, rates)",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Fitzharis (c), day 12"
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "NPV with inflation, tax, TAD, working capital",
+   "status": "done",
+   "evidence": "Littlebredy 7/7, McKeever 8/8",
+   "plan": null
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "International NPV: PPP rates, extra home tax, remittances",
+   "status": "done",
+   "evidence": "McKeever 9/9 + 3/3",
+   "plan": "Blackbosca day 18 to lock it in"
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "Tax losses carried forward, double tax relief",
+   "status": "done",
+   "evidence": "Littlebredy",
+   "plan": "Blackbosca day 18"
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "Real option with BSOP (expand / follow-on call)",
+   "status": "weak",
+   "evidence": "Littlebredy: inputs right, value never stated",
+   "plan": "Talam (b)(ii), day 20"
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "Expected NPV and decision trees",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Hathaway, day 17"
+  },
+  {
+   "area": "Investment appraisal (B)",
+   "method": "Project duration and sensitivity analysis",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Fernhurst, day 18"
+  },
+  {
+   "area": "Cost of capital (B)",
+   "method": "Re-gearing betas, CAPM, WACC",
+   "status": "done",
+   "evidence": "Joshua 5/5 twice",
+   "plan": null
+  },
+  {
+   "area": "Cost of capital (B)",
+   "method": "APV: base case, issue costs, tax shield, subsidy",
+   "status": "todo",
+   "evidence": "Never done (3 of last 8 sittings)",
+   "plan": "Amberle, day 13"
+  },
+  {
+   "area": "Cost of capital (B)",
+   "method": "Bond value, YTM, Kd from yield curve + credit spread",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Kingtim, day 13"
+  },
+  {
+   "area": "Cost of capital (B)",
+   "method": "Modigliani and Miller rearranged formula",
+   "status": "todo",
+   "evidence": "Never used",
+   "plan": "Video, day 13"
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "FCF to firm valuation with growth + synergies",
+   "status": "done",
+   "evidence": "Joshua 11/11 twice, Oxwick 20/25",
+   "plan": null
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "P/E valuation, share-for-share terms, EPS impact",
+   "status": "done",
+   "evidence": "Mortexa 23/25",
+   "plan": null
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "Shareholder wealth and dividend impact of a bid",
+   "status": "done",
+   "evidence": "Joshua 4/4 calcs (comment weak)",
+   "plan": null
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "Dividend valuation model with non-constant growth",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Zulla, day 14"
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "FCFE valuation, minimum price, split of gains",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Garnod, day 14"
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "IPO v reverse takeover, listing methods",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Zulla (c), day 14"
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "Takeover defences",
+   "status": "weak",
+   "evidence": "Joshua (b)(v) left blank twice",
+   "plan": "Garnod (c), day 14"
+  },
+  {
+   "area": "M&A and valuation (C)",
+   "method": "Competition authority, regulation",
+   "status": "done",
+   "evidence": "Mortexa (b)",
+   "plan": null
+  },
+  {
+   "area": "Reorganisation (D)",
+   "method": "Demerger: change in WACC, value of the new company",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Newimber, day 14"
+  },
+  {
+   "area": "Reorganisation (D)",
+   "method": "Unbundling / sell-off: price, EPS, SFP, WACC",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Eview (a), day 15"
+  },
+  {
+   "area": "Reorganisation (D)",
+   "method": "MBO / MBI, financial reconstruction schemes",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Corporate restructuring video, day 14"
+  },
+  {
+   "area": "Financial strategy (A)",
+   "method": "Dividend capacity (FCFE) and dividend policy",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "Cadnam, day 13"
+  },
+  {
+   "area": "Financial strategy (A)",
+   "method": "Ratio and trend analysis v a competitor",
+   "status": "todo",
+   "evidence": "Never done",
+   "plan": "GCR, day 15"
+  },
+  {
+   "area": "Financial strategy (A)",
+   "method": "Agency theory, stakeholders, ethics, ESG",
+   "status": "weak",
+   "evidence": "Joshua (a) blank twice",
+   "plan": "Discussion bank, day 18"
+  },
+  {
+   "area": "Financial strategy (A)",
+   "method": "Securitisation, Islamic finance, green finance",
+   "status": "todo",
+   "evidence": "Never read",
+   "plan": "Articles, day 17"
+  },
+  {
+   "area": "Exam technique",
+   "method": "Section A report: header, intro, headings, conclusion",
+   "status": "weak",
+   "evidence": "McKeever and Joshua: no report written",
+   "plan": "Northney day 15, Kampai day 17"
+  },
+  {
+   "area": "Exam technique",
+   "method": "Discussion parts never left blank",
+   "status": "weak",
+   "evidence": "73 technical marks left blank across 5 scripts",
+   "plan": "Every question from day 12"
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Capital rationing",
+   "status": "skip",
+   "evidence": "Not in the last 8 sittings",
+   "plan": "Skip"
+  }
+ ],
+ "slaps": [
+  "Your numbers are pass standard. Your blank word processor is a fail standard. Fix the second one.",
+  "73 technical marks left blank across five scripts. Read that again. SEVENTY-THREE.",
+  "Nobody fails AFM because a formula was hard. They fail because they ran out of time on the words. That's you right now.",
+  "Feeling ready is worth nothing. A 50 on an unseen mock is worth something.",
+  "Eleven days. That's 11 more chances to do it properly or 11 more excuses. Pick.",
+  "The examiner doesn't care that you 'knew it'. If it's not on the page, it's zero.",
+  "Stop rereading notes. Reading feels like studying. It isn't. Attempt, mark, log.",
+  "Every 'I'll do it tomorrow' is a question you'll meet for the first time in the exam hall. Good luck with that.",
+  "Professional marks: you scored 2 out of 10 on McKeever and on both Joshua attempts. That's a free 6 marks you're refusing to take.",
+  "Fail this and you pay the fee, lose three months and do it all again. Or do the damn work this week.",
+  "Swaps, collars, APV, bonds, DVM, demergers: never done. The examiner has done all of them. Catch up.",
+  "Your phone will still be there after the 45 minutes. Your exam won't wait for you."
+ ]
 };

@@ -210,6 +210,70 @@ section.chapter{padding:150px 0}
 @media (max-width:1400px) and (min-width:768px){ .plan-body{grid-template-columns:minmax(0,1fr) 330px} .pdetail{padding:22px} .pd-chip{max-width:170px} .pd-date{font-size:11px} .plabel.one span{display:none} }
 @media (max-width:1100px) and (min-width:768px){ .plan-body{grid-template-columns:minmax(0,1fr) 320px} .pd-chips{display:none} .prow{grid-template-columns:30px 84px 80px minmax(0,1fr) 26px} }
 
+/* today: the first thing on the page */
+.today{padding:104px 0 56px}
+.td-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.td-eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink)}
+.td-counts{display:flex;gap:8px;flex-wrap:wrap}
+.td-count{font-family:var(--mono);font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--card)}
+.td-count b{font-weight:600}
+.td-count.hot{background:var(--ink);color:#fafaf8;border-color:var(--ink)}
+.td-count.hot b{color:#ffb79c}
+.td-focus{font-size:clamp(2.2rem,4.4vw,4rem);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin-top:18px;max-width:22ch}
+.td-reality{margin-top:22px;padding:18px 22px;border-radius:var(--r-sm);background:var(--ink);color:#f4f4f1;font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.45;letter-spacing:-.01em;max-width:80ch;border-left:5px solid var(--accent)}
+.td-reality b{color:#ffb79c;font-weight:600}
+.td-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin-top:28px;align-items:start}
+.td-steps{list-style:none;display:flex;flex-direction:column;gap:8px}
+.td-step{display:grid;grid-template-columns:28px 76px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .3s,opacity .3s}
+.td-step.on{opacity:.55}
+.td-step.on .td-do{text-decoration:line-through;text-decoration-color:var(--line-2)}
+.td-ck{width:26px;height:26px;border-radius:999px;border:1.5px solid var(--line-2);display:grid;place-items:center;font-size:14px;color:transparent;transition:all .25s}
+.td-ck:hover{border-color:var(--ink)}
+.td-step.on .td-ck{background:var(--accent);border-color:var(--accent);color:#fff}
+.td-t{font-family:var(--mono);font-size:12.5px;color:var(--mute);padding-top:4px;white-space:nowrap}
+.td-do{font-size:15px;line-height:1.45;padding-top:2px}
+.td-q{margin-top:10px;display:flex;flex-direction:column;gap:8px;padding:10px 12px;border-radius:10px;background:var(--paper-2)}
+.td-qh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.td-qh button{font-weight:600;font-size:14.5px;text-align:left}
+.td-qh button:hover{text-decoration:underline;text-underline-offset:3px}
+.td-qh small{font-family:var(--mono);font-size:11.5px;color:var(--mute);white-space:nowrap}
+.td-qnote{font-size:13px;color:var(--ink-2)}
+.td-side{display:flex;flex-direction:column;gap:16px}
+.td-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.td-card.dark{background:var(--ink);color:#f4f4f1;border-color:var(--ink)}
+.td-card h3{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--mute);display:flex;gap:8px;align-items:center}
+.td-card.dark h3{color:#a9a9a3}
+.td-notes{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.td-notes li{font-size:14px;line-height:1.5;padding-left:16px;position:relative;color:#e6e6e1}
+.td-notes li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--accent)}
+.td-media{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.td-m{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;transition:border-color .25s,transform .25s var(--ease)}
+.td-m:hover{border-color:var(--ink);transform:translateY(-1px)}
+.td-m i{font-size:20px;color:var(--accent);padding-top:1px}
+.td-m b{font-size:14px;font-weight:600;letter-spacing:-.01em;display:block}
+.td-m span{font-size:12.5px;color:var(--ink-2);display:block;margin-top:2px}
+.td-slap{margin-top:28px;font-size:clamp(1.3rem,2.4vw,2rem);font-weight:600;letter-spacing:-.03em;line-height:1.2;max-width:40ch}
+.td-slap i{font-style:normal;color:var(--accent)}
+.td-slap-btn{margin-top:10px;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+
+/* methods map */
+.mt-sum{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.mt-sum span{font-family:var(--mono);font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--card)}
+.mt-areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px;margin-top:28px}
+.mt-area{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.mt-area h4{font-size:16px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.mt-row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.mt-st{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:4px 0;border-radius:999px;text-align:center;align-self:start;border:1px solid var(--line-2);color:var(--ink-2)}
+.mt-st.done{background:var(--ink);color:#fafaf8;border-color:var(--ink)}
+.mt-st.weak{background:var(--accent-soft);color:var(--accent-ink);border-color:#f3c7b3}
+.mt-st.todo{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mt-st.skip{border-style:dashed;color:var(--mute)}
+.mt-m{font-size:14.5px;font-weight:500;line-height:1.35}
+.mt-e{font-size:12.5px;color:var(--mute);margin-top:3px}
+.mt-p{font-size:12.5px;color:var(--accent-ink);margin-top:2px}
+@media (max-width:1024px){ .td-grid{grid-template-columns:1fr} .mt-areas{grid-template-columns:1fr} }
+@media (max-width:767px){ .today{padding-top:88px} .td-step{grid-template-columns:26px minmax(0,1fr)} .td-t{grid-column:2;padding-top:0} .td-do{grid-column:2} }
+
 /* topics */
 .topics{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:56px}
 .radar svg{width:100%;max-width:560px;display:block;margin:0 auto;overflow:visible}
@@ -379,7 +443,9 @@ section.chapter{padding:150px 0}
 
 <nav class="nav" aria-label="Sections">
   <span class="brand">AFM<b>.</b>26</span>
-  <a class="link" href="#overview">Overview</a>
+  <a class="link" href="#today">Today</a>
+  <a class="link" href="#methods">Methods</a>
+  <a class="link hide-md" href="#overview">Overview</a>
   <a class="link" href="#plan">Plan</a>
   <a class="link hide-md" href="#topics">Topics</a>
   <a class="link" href="#library">Questions</a>
@@ -389,6 +455,36 @@ section.chapter{padding:150px 0}
 </nav>
 
 <main>
+  <!-- Today: what to do right now -->
+  <section id="today" class="today">
+    <div class="wrap">
+      <div class="td-top">
+        <div class="td-eyebrow" id="tdEyebrow">Today</div>
+        <div class="td-counts" id="tdCounts"></div>
+      </div>
+      <h1 class="td-focus" id="tdFocus"></h1>
+      <div class="td-reality" id="tdReality"></div>
+      <div class="td-grid">
+        <ol class="td-steps" id="tdSteps"></ol>
+        <aside class="td-side">
+          <div class="td-card dark" id="tdNotesCard"><h3><i class="ph ph-lightbulb"></i>Method notes for today</h3><ul class="td-notes" id="tdNotes"></ul></div>
+          <div class="td-card" id="tdMediaCard"><h3><i class="ph ph-play-circle"></i>Watch and read today</h3><div class="td-media" id="tdMedia"></div></div>
+        </aside>
+      </div>
+      <div class="td-slap" id="tdSlap"></div>
+      <button class="td-slap-btn" id="tdSlapBtn">Another reality check</button>
+    </div>
+  </section>
+
+  <section class="chapter" id="methods" style="padding-top:40px;padding-bottom:80px">
+    <div class="wrap">
+      <h2 class="h2 rv">Every method: done or not done</h2>
+      <p class="lede rv">Each calculation type the AFM examiner can set, with the evidence from your marked scripts and the day it gets fixed. Red means you'd be seeing it for the first time in the exam.</p>
+      <div class="mt-sum" id="mtSum"></div>
+      <div class="mt-areas" id="mtAreas"></div>
+    </div>
+  </section>
+
   <!-- Attention -->
   <header class="wrap hero">
     <div>
@@ -458,8 +554,8 @@ section.chapter{padding:150px 0}
     <div class="wrap plan-shell">
       <header class="plan-top">
         <div>
-          <h2 class="plan-h">Twenty-two days, four phases</h2>
-          <p class="plan-sub">Watch, then attempt. Then attempt unseen. Then sit full papers. The bars are the hours, rising as the exam gets closer. Pick a day to see exactly what to do.</p>
+          <h2 class="plan-h">Twenty-two days, every method before Mock 1</h2>
+          <p class="plan-sub">Days 12-15 cover every method you have never done. Mock 1 on 4 Dec is unseen and timed. Then repair, two more mocks, rest. Pick a day to see exactly what to do.</p>
         </div>
         <div class="pm">
           <div class="pm-num mono" id="pmNum">0<small>/22</small></div>
@@ -508,7 +604,7 @@ section.chapter{padding:150px 0}
 
   <section class="chapter" id="mocks">
     <div class="wrap">
-      <h2 class="h2 rv">Six full papers in the last week</h2>
+      <h2 class="h2 rv">Three unseen papers, timed</h2>
       <div class="mock-grid">
         <article class="card mock-chart rv">
           <h3><i class="ph ph-exam"></i>Mock scores against the climb</h3>
@@ -605,7 +701,7 @@ const hoursDone = D.days.reduce((s,d)=>s+(d.actualHours || (dayDone(d) ? d.hours
 /* ---------- nav + hero ---------- */
 const words = ["Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty","Twenty-one","Twenty-two","Twenty-three"];
 $("#navCount").innerHTML = daysLeft === 0 ? "<span>Exam day</span>" : `<span>${daysLeft}</span> days`;
-if (daysLeft > 0 && daysLeft < words.length) { $("#heroDays").textContent = words[daysLeft] + (daysLeft===1?" day":" days"); $("h1").setAttribute("aria-label", words[daysLeft] + " days to a clean AFM pass."); }
+if (daysLeft > 0 && daysLeft < words.length) { $("#heroDays").textContent = words[daysLeft] + (daysLeft===1?" day":" days"); $(".hero h1").setAttribute("aria-label", words[daysLeft] + " days to a clean AFM pass."); }
 if (daysLeft === 0) $("#heroDays").textContent = "Exam day.";
 $("#dialNum").textContent = daysLeft;
 $("#dialCap").innerHTML = `day${daysLeft===1?"":"s"} until <b>${fmt(exam)}</b>`;
@@ -694,11 +790,15 @@ $("#updated").textContent = "Last updated " + fmt(parse(D.meta.updated));
 
 /* ---------- PDF buttons: question paper, ACCA answer, tutor notes, tutor workings (open in a new tab) ---------- */
 const qNo = q => { const m = String(q.sitting||"").match(/Q(\d)/); return m ? "Q"+m[1] : ""; };
+/* Offline PDFs live in papers/ (gitignored). Use them when the page runs from this folder or the local server; the live site keeps the Drive links. */
+const LOCAL = location.protocol === "file:" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const localUrl = p => (location.protocol === "file:" ? "../" : "/") + p.split("/").map(encodeURIComponent).join("/");
 function linkBtns(q, compact){
-  const L = q.links || {}, out = [];
+  const L = q.links || {}, out = [], off = (LOCAL && L.local) || {};
   const a = (url, icon, label, extra, cls) => `<a class="qlink ${cls||""}" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(label)}${extra?" ("+esc(extra)+")":""}"><i class="ph ${icon}"></i>${esc(label)}${extra&&!compact?` <small>${esc(extra)}</small>`:""}</a>`;
-  if (L.q) out.push(a(L.q, "ph-file-text", "Question", L.bundle ? "P4 bundle, find "+q.sitting : (qNo(q) ? qNo(q)+" in paper" : ""), "primary"));
-  if (L.a) out.push(a(L.a, "ph-seal-check", "Model answer", L.bundle ? "P4 bundle" : ""));
+  const where = (base, k) => off[k] ? [base, "offline PDF"].filter(Boolean).join(", ") : base;
+  if (L.q) out.push(a(off.q ? localUrl(off.q) : L.q, "ph-file-text", "Question", where(L.bundle ? "P4 bundle, find "+q.sitting : (qNo(q) ? qNo(q)+" in paper" : ""), "q"), "primary"));
+  if (L.a) out.push(a(off.a ? localUrl(off.a) : L.a, "ph-seal-check", "Model answer", where(L.bundle ? "P4 bundle" : "", "a")));
   if (L.notes) out.push(a(L.notes, "ph-notebook", L.notesKind==="summary" ? "Tutor summary" : "Tutor notes", L.notesKind==="summary" ? "whole paper" : ""));
   if (L.xlsx) out.push(a(L.xlsx, "ph-table", "Workings", "xlsx"));
   if (L.folder) out.push(a(L.folder, "ph-folder-open", "Tutor folder", ""));
@@ -706,10 +806,52 @@ function linkBtns(q, compact){
   return `<div class="qlinks">${out.join("")}</div>` + (L.locked ? `<div class="qhint"><i class="ph ph-lock-key"></i>These PDFs are password-protected; the password note is in the same Drive folder.</div>` : "");
 }
 
+/* ---------- today (top of the page) ---------- */
+const stepsOf = d => d.steps && d.steps.length ? d.steps : d.tasks.split(/\.\s+(?=[A-Z])/).map(s=>({t:"", do:s.replace(/\.$/,"")})).filter(s=>s.do);
+(function todayView(){
+  const d = D.days[dayIdx-1];
+  const m1 = D.meta.mock1 ? Math.round((parse(D.meta.mock1) - today)/DAY) : null;
+  const plural = (n, w) => `${n} ${w}${n===1?"":"s"}`;
+  $("#tdEyebrow").textContent = daysLeft===0 ? "Exam day" : `Today · Day ${d.day} · ${fmt(dateOf(d.day))} · ${d.hours} h`;
+  $("#tdCounts").innerHTML = (m1!=null && m1>0 ? `<span class="td-count hot"><b>${plural(m1,"day")}</b> to Mock 1</span>` : m1===0 ? `<span class="td-count hot"><b>Mock 1</b> is today</span>` : "")
+    + `<span class="td-count"><b>${plural(daysLeft,"day")}</b> to the exam</span>`
+    + `<span class="td-count"><b>${(D.methods||[]).filter(x=>x.status==="todo").length}</b> methods never done</span>`;
+  $("#tdFocus").textContent = d.focus;
+  $("#tdReality").innerHTML = d.reality ? esc(d.reality) : "Do today's list in order. Mark each question, then send the marks here.";
+  const key = i => `s${d.day}_${i}`;
+  $("#tdSteps").innerHTML = stepsOf(d).map((s,i) => { const q = s.q && D.questions.find(x=>x.id===s.q);
+    return `<li class="td-step ${local[key(i)]?"on":""}" data-i="${i}"><button class="td-ck" aria-pressed="${!!local[key(i)]}" aria-label="Tick step ${i+1}"><i class="ph ph-check"></i></button>
+      <span class="td-t">${esc(s.t||"")}</span>
+      <div><div class="td-do">${esc(s.do)}</div>${q ? `<div class="td-q"><div class="td-qh"><button data-q="${q.id}">${esc(q.name)}</button><small>${esc(q.sitting)}${q.marks?" · "+q.marks+" marks":""}</small></div>${q.note?`<div class="td-qnote">${esc(q.note)}</div>`:""}${linkBtns(q,false)}</div>` : ""}</div></li>`; }).join("");
+  $("#tdSteps").addEventListener("click", e => { const b=e.target.closest(".td-ck"); if (b){ const li=b.closest(".td-step"), k=key(+li.dataset.i);
+      local[k] = !local[k]; saveLocal(); li.classList.toggle("on", !!local[k]); b.setAttribute("aria-pressed", !!local[k]); return; }
+    const q=e.target.closest("[data-q]"); if (q) openQ(q.dataset.q); });
+  const notes = d.notes || [];
+  $("#tdNotesCard").style.display = notes.length ? "" : "none";
+  $("#tdNotes").innerHTML = notes.map(n=>`<li>${esc(n)}</li>`).join("");
+  const media = d.media || [];
+  $("#tdMediaCard").style.display = media.length ? "" : "none";
+  $("#tdMedia").innerHTML = media.map(m=>`<a class="td-m" href="${esc(m.url)}" target="_blank" rel="noopener"><i class="ph ${m.kind==="video"?"ph-youtube-logo":"ph-article"}"></i><div><b>${esc(m.title)}</b><span>${esc(m.why)}</span></div></a>`).join("");
+  const slaps = D.slaps || []; let k = Math.floor(Math.random()*slaps.length);
+  const slap = () => { if (!slaps.length) return; $("#tdSlap").innerHTML = `<i>/</i> ${esc(slaps[k % slaps.length])}`; k++; };
+  slap(); $("#tdSlapBtn").addEventListener("click", slap);
+  if (!slaps.length) $("#tdSlapBtn").style.display = "none";
+})();
+
+/* ---------- methods map ---------- */
+(function methods(){
+  const M = D.methods || [];
+  const n = s => M.filter(x=>x.status===s).length;
+  $("#mtSum").innerHTML = `<span>${n("done")} done</span><span>${n("weak")} weak</span><span style="background:var(--accent);color:#fff;border-color:var(--accent)">${n("todo")} never done</span><span>${n("skip")} skipped on purpose</span>`;
+  const areas = [...new Set(M.map(x=>x.area))];
+  const lab = {done:"Done",weak:"Weak",todo:"Never",skip:"Skip"};
+  $("#mtAreas").innerHTML = areas.map(a => `<div class="mt-area rv"><h4>${esc(a)}</h4>${M.filter(x=>x.area===a).map(x=>`<div class="mt-row"><span class="mt-st ${x.status}">${lab[x.status]}</span><div><div class="mt-m">${esc(x.method)}</div><div class="mt-e">${esc(x.evidence)}</div>${x.plan?`<div class="mt-p">${esc(x.plan)}</div>`:""}</div></div>`).join("")}</div>`).join("");
+})();
+
 /* ---------- plan: vertical one-screen timeline ---------- */
 let selectDay = () => {};
 (function plan(){
-  const PH = {"1":{name:"Foundations",c:"#d3d2cc"},"2":{name:"Build speed",c:"#9a9a94"},"3":{name:"Mocks",c:"#111110"},"4":{name:"Exam prep",c:"#df5426"}};
+  const PH = {"1":{name:"Foundations",c:"#d3d2cc"},"2":{name:"Fill the gaps",c:"#9a9a94"},"3":{name:"Mocks + repair",c:"#111110"},"4":{name:"Exam prep",c:"#df5426"}};
   const short = n => n.replace(/ (Co|Group|plc)\b/g,"");
   /* "Jun 2014 Q3" -> "Jun 2014"; anything flagged "(check)" gets a "?" */
   const yr = s => { const m = String(s||"").match(/(Mar\/Jun|Sep\/Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s*(\d{4})/);
@@ -751,7 +893,7 @@ let selectDay = () => {};
 
   let sel = dayIdx;
   const detail = n => { const d=D.days[n-1], m=mockOf(d), qs=qsOf(d), done=dayDone(d), ph=PH[d.phase.charAt(0)];
-    const steps = d.tasks.split(/\.\s+(?=[A-Z])/).map(s=>s.replace(/\.$/,"")).filter(Boolean);
+    const steps = stepsOf(d).map(s => (s.t ? s.t + ": " : "") + s.do);
     const p = $("#pdetail"); p.classList.toggle("dark", !!m);
     const tag = d.day===dayIdx ? `<span class="dt-tag today">Today</span>` : dayDone(d) ? `<span class="dt-tag">Done</span>` : `<span class="dt-tag">${ph.name}</span>`;
     const qRow = (name, sit, right, id) => `<${id?`button data-q="${id}"`:"div"} class="dt-q"><span class="dt-qn"><b>${esc(name)}</b><small>${esc(sit)}</small></span><span>${right}</span></${id?"button":"div"}>`;

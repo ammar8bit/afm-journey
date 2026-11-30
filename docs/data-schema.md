@@ -14,6 +14,10 @@ Everything the site shows comes from one file, `data/journey-data.js`. It sets `
 | `skills` | array | Professional-skills placements after each marking |
 | `errors` | array | The mistake ledger |
 | `journal` | array | Free notes (reserved) |
+| `methods` | array | Every examinable calculation method with `status` (`done`, `weak`, `todo`, `skip`), `evidence` and `plan`. Drives the methods map. |
+| `slaps` | array | Reality-check lines shown under today's plan, one at random per load |
+
+`meta.mock1` (`YYYY-MM-DD`) drives the "days to Mock 1" counter at the top of the page.
 
 ## `days[]`
 
@@ -24,6 +28,17 @@ Everything the site shows comes from one file, `data/journey-data.js`. It sets `
 ```
 
 `tasks` is split into numbered steps at each full stop, so write one instruction per sentence.
+
+Planned days can also carry the richer fields that fill the Today section at the top of the page:
+
+```js
+{ steps: [ { t: "45 min", do: "Attempt Fitzharis, timed.", q: "Q21" } ],  // q links the question card
+  notes: [ "Method reminder, one per line" ],
+  media: [ { kind: "video" | "article", title: "...", url: "https://...", why: "what to take from it" } ],
+  reality: "One blunt line about why today matters" }
+```
+
+When `steps` is present it replaces the `tasks` split in both the Today section and the plan detail.
 
 ## `questions[]`
 
@@ -42,7 +57,10 @@ Everything the site shows comes from one file, `data/journey-data.js`. It sets `
     xlsx: "<Drive file URL>",             // tutor workings
     folder: "<Drive folder URL>",         // tutor folder for the question
     bundle: true,                         // optional: q/a are the merged old-P4 PDFs
-    locked: true                          // optional: PDFs are password-protected
+    locked: true,                         // optional: PDFs are password-protected
+    local: { q: "papers/Dec 2020 - Question paper.pdf", a: "papers/Dec 2020 - Answers.pdf" }
+                                          // optional: offline copies in papers/ (gitignored); used when the
+                                          // page runs from this folder or the local server, Drive otherwise
   },
   video: false,
   attempts: [ { date: "2026-11-20", marks: 20, by: "Claude", notes: "short" } ] }
