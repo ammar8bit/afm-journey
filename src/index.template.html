@@ -800,8 +800,8 @@ function linkBtns(q, compact){
   const L = q.links || {}, out = [], off = (LOCAL && L.local) || {};
   const a = (url, icon, label, extra, cls) => `<a class="qlink ${cls||""}" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(label)}${extra?" ("+esc(extra)+")":""}"><i class="ph ${icon}"></i>${esc(label)}${extra&&!compact?` <small>${esc(extra)}</small>`:""}</a>`;
   const where = (base, k) => off[k] ? [base, "offline PDF"].filter(Boolean).join(", ") : base;
-  if (L.q) out.push(a(off.q ? localUrl(off.q) : L.q, "ph-file-text", "Question", where(L.bundle ? "P4 bundle, find "+q.sitting : (qNo(q) ? qNo(q)+" in paper" : ""), "q"), "primary"));
-  if (L.a) out.push(a(off.a ? localUrl(off.a) : L.a, "ph-seal-check", "Model answer", where(L.bundle ? "P4 bundle" : "", "a")));
+  if (L.q) out.push(a(off.q ? localUrl(off.q) + (off.qPage ? "#page="+off.qPage : "") : L.q, "ph-file-text", "Question", where(L.bundle ? "P4 bundle, find "+q.sitting : (qNo(q) ? qNo(q)+" in paper" : ""), "q"), "primary"));
+  if (L.a) out.push(a(off.a ? localUrl(off.a) + (off.aPage ? "#page="+off.aPage : "") : L.a, "ph-seal-check", "Model answer", where(L.bundle ? "P4 bundle" : "", "a")));
   if (L.notes) out.push(a(L.notes, "ph-notebook", L.notesKind==="summary" ? "Tutor summary" : "Tutor notes", L.notesKind==="summary" ? "whole paper" : ""));
   if (L.xlsx) out.push(a(L.xlsx, "ph-table", "Workings", "xlsx"));
   if (L.folder) out.push(a(L.folder, "ph-folder-open", "Tutor folder", ""));

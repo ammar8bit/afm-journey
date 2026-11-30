@@ -127,25 +127,30 @@ window.AFM_DATA = {
    "day": 12,
    "phase": "2 Plug the gaps",
    "hours": 3.5,
-   "focus": "Swaps and collars: learn them, then do Fitzharis",
-   "tasks": "Learn interest rate swaps and collars from Fitzharis's tutor material and model answer. Attempt Fitzharis yourself. Mark it.",
+   "focus": "Swaps and collars: learn them on OpenTuition, then Lurgshall and Daikon",
+   "tasks": "Watch OpenTuition's swap and collar lectures. Attempt Lurgshall's swap and options. Do Daikon's collar. Fitzharis moves to day 15 as the unseen test.",
    "steps": [
     {
-     "t": "2 h",
-     "do": "LEARN. Open Fitzharis's tutor folder, notes and workings, plus the model answer. Work through (a) line by line: how each swap leg is paid, why the collar uses a bought put and a sold call, how each % result is built. Write the method in your own words as you go. Read the ACCA interest rate article if your tutor material does not cover collars.",
-     "q": "Q21"
+     "t": "1.5 h",
+     "do": "LEARN. OpenTuition chapter 21, section 3 (interest rate swaps): watch the lecture and work both examples (comparative advantage, splitting the gain). Then chapter 20, sections 7 and 8 (options and collars): watch and work the Agne example."
     },
     {
      "t": "45 min",
-     "do": "Close the answer. Attempt Fitzharis yourself, timed, with only your own method notes. This is a SEEN attempt: the point is to reproduce the method, not to be surprised by it."
+     "do": "Lurgshall Co (a): the swap and the options. Same swap calculation as Fitzharis. Notes allowed, answer closed.",
+     "q": "Q61"
     },
     {
      "t": "20 min",
-     "do": "Mark it in Gemini (afm-examiner) and send the result here. Anything you could not reproduce goes in the ledger."
+     "do": "Check against the model answer line by line (swap table, gain split, bank fee, net rates), then mark in Gemini and log it here."
+    },
+    {
+     "t": "35 min",
+     "do": "Daikon Co: the collar calculation only (buy put, sell call, premiums, exercise or not, net cost). Then check the answer. Skip its under/over-hedge lines: the current examiner ignores them.",
+     "q": "Q45"
     },
     {
      "t": "15 min",
-     "do": "Watch the ACCA video on numerical and narrative questions: it is aimed at your blank-discussion habit."
+     "do": "Watch the ACCA video on numerical and narrative questions: it targets your blank-discussion habit."
     }
    ],
    "notes": [
@@ -153,14 +158,20 @@ window.AFM_DATA = {
     "Swap: net cost = your own borrowing + swap leg you pay - swap leg you receive. Fitzharis asks for the rates paid between counterparties, so show every leg.",
     "Collar on a LOAN: buy a put (cap) and sell a call (floor) on IR futures. Collar on a DEPOSIT: buy a call, sell a put. Net premium = paid - received.",
     "Options on IR futures: a put pays off when the futures price falls (rates rise). Exercise only if it is in the money at the expected closing futures price.",
-    "Option value rises with time to expiry and volatility (calls and puts). A higher risk-free rate raises call value and lowers put value: Fitzharis (c)."
+    "Swap with comparative advantage: total gain = difference in fixed differentials minus difference in floating differentials, less the bank fee, then split as the question says."
    ],
    "media": [
     {
-     "kind": "article",
-     "title": "How to answer an interest rate risk management question",
-     "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/technical-articles/hedging.html",
-     "why": "Read during the learn block if the tutor notes are thin on collars."
+     "kind": "video",
+     "title": "OpenTuition AFM ch. 21: Interest rate risk management (2), swaps",
+     "url": "https://opentuition.com/acca/afm/notes/afm-21-interest-rate-risk-management-2/",
+     "why": "Section 3: plain vanilla swaps, comparative advantage, splitting the gain. Free lecture + two worked examples."
+    },
+    {
+     "kind": "video",
+     "title": "OpenTuition AFM ch. 20: Interest rate risk management (1), options and collars",
+     "url": "https://opentuition.com/acca/afm/notes/afm-20-interest-rate-risk-management-1/",
+     "why": "Sections 7 and 8: options on IR futures and the collar (bought put + sold call). Free lectures + worked examples."
     },
     {
      "kind": "video",
@@ -169,7 +180,7 @@ window.AFM_DATA = {
      "why": "Your scripts lose 20+ marks a time on blank narrative."
     }
    ],
-   "reality": "You've never calculated a swap or a collar, so tonight you LEARN them properly, then prove it on Fitzharis. Interest rate risk was in 5 of the last 8 sittings. Two hours of learning now beats sitting frozen on Friday."
+   "reality": "No Fitzharis video? Fine. OpenTuition teaches the exact same two calculations for free, and Lurgshall and Daikon have full worked answers. Excuse gone. Learn it tonight; Fitzharis on Thursday is your unseen test."
   },
   {
    "status": null,
@@ -338,9 +349,9 @@ window.AFM_DATA = {
    "actualHours": null,
    "day": 15,
    "phase": "2 Plug the gaps",
-   "hours": 7,
-   "focus": "Second exposures, unseen: Northney, Eview; learn ratios, then GCR",
-   "tasks": "Northney unseen as a full Section A report. Learn ratio analysis from the High K Co answer, then attempt GCR. Learn the money market hedge, then redo it. Eview (a) unseen. Mock set-up and an early night.",
+   "hours": 7.5,
+   "focus": "Unseen tests: Northney and Fitzharis; learn ratios, then GCR",
+   "tasks": "Northney unseen as a full Section A report. Fitzharis unseen. Learn ratio analysis from the High K Co answer, then attempt GCR. Learn the money market hedge, then redo it. Mock set-up and an early night.",
    "steps": [
     {
      "t": "90 min",
@@ -350,6 +361,15 @@ window.AFM_DATA = {
     {
      "t": "30 min",
      "do": "Mark it in Gemini; log the report and professional marks separately."
+    },
+    {
+     "t": "45 min",
+     "do": "UNSEEN: Fitzharis, timed (swap v collar on a loan). This is your test of day 12's learning.",
+     "q": "Q21"
+    },
+    {
+     "t": "20 min",
+     "do": "Mark it in Gemini and log it here."
     },
     {
      "t": "30 min",
@@ -368,11 +388,6 @@ window.AFM_DATA = {
      "t": "30 min",
      "do": "LEARN the money market hedge from Adverane's model answer (a), then close it and redo the money market lines from a blank sheet.",
      "q": "Q47"
-    },
-    {
-     "t": "30 min",
-     "do": "UNSEEN: Eview (a) calculation only (second restructuring exposure after Newimber), then read the model answer for (b).",
-     "q": "Q25"
     },
     {
      "t": "30 min",
@@ -528,6 +543,11 @@ window.AFM_DATA = {
      "t": "30 min",
      "do": "Close it and do Fernhurst (a) and (b) yourself.",
      "q": "Q42"
+    },
+    {
+     "t": "30 min",
+     "do": "UNSEEN: Eview (a) calculation only (second restructuring exposure after Newimber), then read the model answer for (b).",
+     "q": "Q25"
     },
     {
      "t": "45 min",
@@ -1269,9 +1289,9 @@ window.AFM_DATA = {
    "sitting": "Dec 2020 Q3",
    "marks": 25,
    "topic": "Interest rate hedging & netting",
-   "note": "Interest rate swap v traded collar on a $48m loan, payments between counterparties, option value drivers. You have never done a swap or a collar.",
+   "note": "UNSEEN test after Lurgshall and Daikon: swap v traded collar on a $48m loan, payments between counterparties, option value drivers.",
    "why": "Interest rate swaps: none of the 2023-2025 papers has a swap calculation, and Fitzharis is the only swap question on the list.",
-   "day": 12,
+   "day": 15,
    "where": "Drive: Past papers and relevant material > Dec 2020 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1RrvxbNn41XGF0DkMT9we5xI3t87sFszC/view",
@@ -1363,7 +1383,7 @@ window.AFM_DATA = {
    "topic": "Reconstruction & unbundling",
    "note": "Unbundling: sale price of a division and its effect on the statement of financial position, EPS and WACC.",
    "why": "Second reconstruction question: it covers a financial reconstruction scheme, which Newimber and the NPP handout do not. No recent alternative on the list.",
-   "day": 15,
+   "day": 18,
    "where": "Drive: Past papers and relevant material > Dec 2017 past paper and relevant material",
    "links": {
     "q": "https://drive.google.com/file/d/1QmCfY_e-BUghGaL_ZmWwsarwjeA7DXEI/view",
@@ -1841,14 +1861,14 @@ window.AFM_DATA = {
   },
   {
    "id": "Q45",
-   "tier": 3,
+   "tier": 2,
    "name": "Daikon Co",
    "sitting": "Jun 2015 Q4",
    "marks": 25,
    "topic": "Interest rate hedging & netting",
-   "note": "Old answer uses under/over-hedge and lock-in; the 2024-2026 reports say ignore those.",
-   "why": null,
-   "day": null,
+   "note": "Futures, options and a COLLAR on a loan, with a full text model answer. Do the collar calculation; ignore the old answer's under/over-hedge lines. Question p.207, answer pp.183-184 of the bundle.",
+   "why": "Old P4 question, but the cleanest collar-on-a-loan calculation with a worked answer.",
+   "day": 12,
    "where": "Drive: tutor's merged P4 question and answer PDFs (old exam format)",
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
@@ -1856,7 +1876,9 @@ window.AFM_DATA = {
     "bundle": true,
     "local": {
      "q": "papers/Old P4 bundle - Question paper.pdf",
-     "a": "papers/Old P4 bundle - Answers.pdf"
+     "a": "papers/Old P4 bundle - Answers.pdf",
+     "qPage": 207,
+     "aPage": 183
     }
    },
    "video": false,
@@ -2225,6 +2247,31 @@ window.AFM_DATA = {
    },
    "video": false,
    "attempts": []
+  },
+  {
+   "id": "Q61",
+   "tier": 1,
+   "name": "Lurgshall Co",
+   "sitting": "Jun 2019 Q2",
+   "marks": 25,
+   "topic": "Interest rate hedging & netting",
+   "note": "Same swap calculation as Fitzharis (comparative advantage, gain split, bank fee, net rate each party pays) plus IR options v FRA and futures.",
+   "why": "The closest match to Fitzharis's swap calculation, with a text model answer, for learning swaps before Fitzharis.",
+   "day": 12,
+   "where": "Drive: Past papers and relevant material > June 2019 past paper and relevant material",
+   "links": {
+    "q": "https://drive.google.com/file/d/16D5eDFDzs27NFe_8cSn9Cwarqaa427ml/view",
+    "a": "https://drive.google.com/file/d/1fmV2lXDu7NBi01iIR5RDdXIX0Gy7DxKS/view",
+    "paperFolder": "https://drive.google.com/drive/folders/1tNvTuOETglEzEFuPP1pWf5wCcu2oMo7j",
+    "local": {
+     "q": "papers/Jun 2019 - Question paper.pdf",
+     "a": "papers/Jun 2019 - Answers.pdf",
+     "qPage": 4,
+     "aPage": 5
+    }
+   },
+   "video": false,
+   "attempts": []
   }
  ],
  "mocks": [
@@ -2567,14 +2614,14 @@ window.AFM_DATA = {
    "method": "IR collar (loan and deposit)",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Learn: Fitzharis day 12. Unseen: Northney day 15"
+   "plan": "Learn: OpenTuition + Daikon day 12. Unseen: Fitzharis + Northney day 15"
   },
   {
    "area": "Treasury & risk (E)",
    "method": "Interest rate swap: payments and net cost",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Learn + attempt: Fitzharis, day 12"
+   "plan": "Learn: OpenTuition + Lurgshall day 12. Unseen: Fitzharis day 15"
   },
   {
    "area": "Treasury & risk (E)",
@@ -2588,7 +2635,7 @@ window.AFM_DATA = {
    "method": "Option value drivers (time, volatility, rates)",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Learn: Fitzharis (c), day 12"
+   "plan": "Fitzharis (c), day 15"
   },
   {
    "area": "Investment appraisal (B)",
@@ -2728,7 +2775,7 @@ window.AFM_DATA = {
    "method": "Unbundling / sell-off: price, EPS, SFP, WACC",
    "status": "todo",
    "evidence": "Never done",
-   "plan": "Unseen after Newimber: Eview (a), day 15"
+   "plan": "Unseen after Newimber: Eview (a), day 18"
   },
   {
    "area": "Reorganisation (D)",
