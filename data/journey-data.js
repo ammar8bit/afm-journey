@@ -4,7 +4,7 @@ window.AFM_DATA = {
   "candidate": "AFM candidate",
   "start": "2026-11-19",
   "exam": "2026-12-11",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "planRule": "Every calculation method in the syllabus learned and attempted before Mock 1 on 4 Dec. New topic: learn it first, attempt that question, then a second one unseen. Mar/Jun 2026 and Sep/Dec 2025 papers kept unseen for the mocks.",
   "mock1": "2026-12-04"
  },
@@ -1539,7 +1539,14 @@ window.AFM_DATA = {
     }
    },
    "video": false,
-   "attempts": []
+   "attempts": [
+    {
+     "date": "2026-12-01",
+     "marks": 12.5,
+     "by": "Claude",
+     "notes": "First attempt, 35 of 49 minutes. (a) 8/15: base case, Ke and subsidy right; bank loan treated as interest-only (tax shield 5.56m vs 3.74m), issue costs and subsidised-loan tax shield missing, Y1 working capital inflation skipped, no sensitivity comment. APV 9.55m vs model 7.73m. (b) 4.5/10: refinancing and gearing points, no pecking order, matching or economic environment. Gemini afm-examiner: 12/25 ((a) 8, (b) 4); Claude 13/25; agreed 12.5. Under 60%, so Zhichi's APV part on day 18 is a must. Marking script: notes/marking/Amberle-Co-Dec2018-Q3-Marking.pdf"
+    }
+   ]
   },
   {
    "id": "Q32",
@@ -2379,6 +2386,14 @@ window.AFM_DATA = {
    "analysis": 1,
    "scepticism": 0,
    "commercial": 0
+  },
+  {
+   "date": "2026-12-01",
+   "source": "Amberle Co",
+   "communication": null,
+   "analysis": 2,
+   "scepticism": 0,
+   "commercial": 1
   }
  ],
  "errors": [
@@ -2549,6 +2564,54 @@ window.AFM_DATA = {
    "mistake": "Final discussion and conclusion (8 marks) left as placeholders",
    "rule": "Draft the conclusion first in rough (recommendation + 3 reasons). Placeholders score zero",
    "lost": 8
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "Bank loan 'repayable in equal annual instalments' treated as interest-only: 70m x 8% x 30% x 3.312 = 5.56m tax shield (model 3.74m)",
+   "rule": "Equal instalments = annuity (loan / AF), loan schedule, interest on the falling balance, tax at t, discount at Kd",
+   "lost": 3
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "Issue costs on the subsidised loan omitted (80 / 0.97 x 3% = 2.47m)",
+   "rule": "APV checklist every time: base case, issue costs (gross up), tax shield on EACH loan, subsidy",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "No tax shield on the subsidised loan's 3.1% interest (2.46m)",
+   "rule": "Every interest-bearing loan gets a tax shield, cheap ones too",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "Working capital inflation shifted a year: Year 1 rise used 6% instead of 8%",
+   "rule": "Inflation index row: Year 1 rate applies to the Year 0 -> Year 1 increase",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "APV conclusion accepted the 45m realisable value and 4-year horizon without comment or sensitivity",
+   "rule": "After an APV, one sentence doubting the inputs (realisable value, horizon) and recommend sensitivity",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-01",
+   "question": "Amberle Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "Finance policy discussion repeated one refinancing point; no pecking order, matching, economic environment or divestment",
+   "rule": "Finance policy: optimal gearing, pecking order, matching, then change triggers: scope, cheap sources, economy, divestment",
+   "lost": 4
   }
  ],
  "journal": [],
@@ -2689,9 +2752,9 @@ window.AFM_DATA = {
   {
    "area": "Cost of capital (B)",
    "method": "APV: base case, issue costs, tax shield, subsidy",
-   "status": "todo",
-   "evidence": "Never done (3 of last 8 sittings)",
-   "plan": "Learn: Amberle day 13. Unseen: Zhichi day 18"
+   "status": "weak",
+   "evidence": "Amberle (a) 8/15: bank loan as interest-only, issue costs and sub-loan shield missing",
+   "plan": "Redo Amberle W3-W5 from blank; unseen: Zhichi day 18 (must, Amberle under 60%)"
   },
   {
    "area": "Cost of capital (B)",
