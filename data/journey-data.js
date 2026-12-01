@@ -1542,9 +1542,9 @@ window.AFM_DATA = {
    "attempts": [
     {
      "date": "2026-12-01",
-     "marks": 12.5,
+     "marks": 13,
      "by": "Claude",
-     "notes": "First attempt, 35 of 49 minutes. (a) 8/15: base case, Ke and subsidy right; bank loan treated as interest-only (tax shield 5.56m vs 3.74m), issue costs and subsidised-loan tax shield missing, Y1 working capital inflation skipped, no sensitivity comment. APV 9.55m vs model 7.73m. (b) 4.5/10: refinancing and gearing points, no pecking order, matching or economic environment. Gemini afm-examiner: 12/25 ((a) 8, (b) 4); Claude 13/25; agreed 12.5. Under 60%, so Zhichi's APV part on day 18 is a must. Marking script: notes/marking/Amberle-Co-Dec2018-Q3-Marking.pdf"
+     "notes": "First attempt, 35 of 49 minutes. Scored in today's format: technical 12.5/25 scaled to 10/20, plus professional skills 3/5 = 13/25. (a) 8/15: base case, Ke and subsidy right; bank loan treated as interest-only (tax shield 5.56m vs 3.74m), issue costs and subsidised-loan tax shield missing, Y1 working capital inflation skipped, no sensitivity comment. APV 9.55m vs model 7.73m. (b) 4.5/10: refinancing and gearing points, no pecking order, matching or economic environment. Prof 3/5: analysis 2/2, scepticism 0/1, commercial 1/2. Claude 13.4, Gemini afm-examiner 12.6 (technical 12/25 + 3/5). Under 60%, so Zhichi's APV part on day 18 is a must. Marking script: notes/marking/Amberle-Co-Dec2018-Q3-Marking.pdf"
     }
    ]
   },
