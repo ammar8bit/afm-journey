@@ -188,8 +188,8 @@ window.AFM_DATA = {
    "day": 13,
    "phase": "2 Plug the gaps",
    "hours": 8,
-   "focus": "Learn APV and bonds, then prove it unseen on Pault",
-   "tasks": "Learn APV, then attempt Amberle. Learn bond valuation and the yield curve, then attempt Kingtim (b)(i)-(iii). Then Pault (a)(i) and (b) unseen.",
+   "focus": "Learn APV and bonds: Amberle, Levante with the tutor, then Kingtim unseen",
+   "tasks": "Learn APV, then attempt Amberle. Watch the tutor solve Levante (bonds), then do it yourself. Kingtim (b)(i)-(iii) unseen. Pault if time is left.",
    "steps": [
     {
      "t": "2 h",
@@ -206,16 +206,21 @@ window.AFM_DATA = {
     },
     {
      "t": "1.5 h",
-     "do": "LEARN bonds. Read the ACCA bond valuation and yield article and the swap valuation article. Then work through Kingtim's model answer for (b)(i)-(iii): Kd from the yield curve + credit spread, bond value, yield to maturity, revised Ke and WACC. VIFHE: Course Content > Chapter # 12 - Credit Risk and Bond valuation, both lectures (14 + 36 min).",
-     "q": "Q60"
+     "do": "WATCH the tutor solve Levante Co (Dec 2011 Q3): VIFHE > Course Content > June 2023 past paper > 'Live session(02-Sep-2023) Super details about yield curve, question practice for bonds, mergers and acquisitions (D11Q3 and J23Q1)'. Watch only the Levante part. Pause and copy his layout: yield curve + spread, discount each cash flow, bond value.",
+     "q": "Q51"
+    },
+    {
+     "t": "25 min",
+     "do": "Close the video and do Levante (a) and (b) yourself from a blank sheet: value of the existing bond at AA and at A, the % fall, then the issue price at a 5% coupon and the coupon that gives a $100 price. Check against the model answer (P4 bundle answers, page 105)."
     },
     {
      "t": "40 min",
-     "do": "Close the answer and redo Kingtim (b)(i)-(iii) yourself. Check line by line."
+     "do": "UNSEEN: Kingtim (b)(i)-(iii). Same method as Levante: Kd from the yield curve + credit spread, bond value, yield to maturity, revised Ke and WACC. Check line by line, then mark it in Gemini.",
+     "q": "Q60"
     },
     {
      "t": "30 min",
-     "do": "UNSEEN: Pault (a)(i) and (b). Forward rates from the spot yield curve and the swap's value use what you learned this afternoon, so this is your second exposure. Check against the model answer.",
+     "do": "If time is left: Pault (a)(i) and (b) unseen (forward rates from the spot yield curve and the swap value). Otherwise move it to tomorrow morning.",
      "q": "Q19"
     }
    ],
@@ -2442,14 +2447,14 @@ window.AFM_DATA = {
   },
   {
    "id": "Q51",
-   "tier": 3,
+   "tier": 2,
    "name": "Levante Co",
    "sitting": "Dec 2011 Q3",
    "marks": 18,
    "topic": "Bonds, yield curve & credit spreads",
-   "note": "",
-   "why": null,
-   "day": null,
+   "note": "Watch the tutor solve it, then do (a) and (b) yourself: bond value from the yield curve + credit spread, % fall on a downgrade, coupon that issues at par. Same method as Kingtim (b).",
+   "why": "Only bond question with a tutor video in VIFHE that uses the yield curve + credit spread method; Kingtim has no video.",
+   "day": 13,
    "where": "Drive: tutor's merged P4 question and answer PDFs (old exam format)",
    "links": {
     "q": "https://drive.google.com/file/d/1Vip8bHpcIPy0VKEhYZ9BoJhB01P1q6Q-/view",
@@ -2457,11 +2462,29 @@ window.AFM_DATA = {
     "bundle": true,
     "local": {
      "q": "papers/Old P4 bundle - Question paper.pdf",
-     "a": "papers/Old P4 bundle - Answers.pdf"
+     "a": "papers/Old P4 bundle - Answers.pdf",
+     "qPage": 117,
+     "aPage": 105
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182222",
+     "title": "Live session(02-Sep-2023) Super details about yield curve, question practice for bonds, mergers and acquisitions (D11Q3 and J23Q1)",
+     "where": "Course Content > June 2023 past paper (video solution of all question)",
+     "min": 257,
+     "note": "Levante is the D11Q3 part (yield curve and bonds); stop when it moves to Joshua (J23Q1), which you have done."
+    },
+    {
+     "id": "2182176",
+     "title": "GNT Co June 2011 Q3 Bond Valuation - solved on excel and includes macaulays duration",
+     "where": "Course Content > Important live classes from previous sessions",
+     "min": 38,
+     "note": "Optional, 37 min: GNT Co (Jun 2011 Q3, P4 bundle page 106): bond yield to maturity and Macaulay duration solved in Excel."
+    }
+   ]
   },
   {
    "id": "Q52",
