@@ -63,8 +63,13 @@ When `steps` is present it replaces the `tasks` split in both the Today section 
                                           // page runs from this folder or the local server, Drive otherwise
   },
   video: false,
+  vifhe: [ { id: "2182168", title: "Live session (03- Sep- 2023) - D20Q3 fitzharis ...",
+             where: "Course Content > Live sessions - Sept. 2023 ...", min: 95,
+             note: "optional: what to watch for" } ],   // optional: VIFHE app lectures for this question
   attempts: [ { date: "2026-11-20", marks: 20, by: "Claude", notes: "short" } ] }
 ```
+
+`vifhe` entries come from `data/vifhe-lectures.json`, the full VIFHE course tree (readable list in `docs/vifhe-lectures.md`). VIFHE lectures have no web link, so the card shows the folder path to open in the VIFHE app.
 
 Link buttons open in a new tab. Mocks have no links (they are sat on the ACCA Practice Platform).
 

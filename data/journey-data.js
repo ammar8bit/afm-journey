@@ -206,7 +206,7 @@ window.AFM_DATA = {
     },
     {
      "t": "1.5 h",
-     "do": "LEARN bonds. Read the ACCA bond valuation and yield article and the swap valuation article. Then work through Kingtim's model answer for (b)(i)-(iii): Kd from the yield curve + credit spread, bond value, yield to maturity, revised Ke and WACC.",
+     "do": "LEARN bonds. Read the ACCA bond valuation and yield article and the swap valuation article. Then work through Kingtim's model answer for (b)(i)-(iii): Kd from the yield curve + credit spread, bond value, yield to maturity, revised Ke and WACC. VIFHE: Course Content > Chapter # 12 - Credit Risk and Bond valuation, both lectures (14 + 36 min).",
      "q": "Q60"
     },
     {
@@ -273,7 +273,7 @@ window.AFM_DATA = {
    "steps": [
     {
      "t": "2 h",
-     "do": "LEARN valuations. Watch the ACCA valuations explainer, read the reverse takeovers article, then work through Zulla's model answer line by line: dividend model with changing growth, historical growth rate, FCFF from profit.",
+     "do": "LEARN valuations. Watch the ACCA valuations explainer, read the reverse takeovers article, then work through Zulla's model answer line by line: dividend model with changing growth, historical growth rate, FCFF from profit. VIFHE: Recent Game changer and Grand revisions > 'AFM | Day 2 | Dec'24 Q#2 & 3 - Mergers and Acquisitions, Dividend Valuation Model' (132 min) solves Zulla.",
      "q": "Q11"
     },
     {
@@ -295,7 +295,7 @@ window.AFM_DATA = {
     },
     {
      "t": "1.5 h",
-     "do": "LEARN demergers. Watch the ACCA corporate restructuring explainer, then work through Newimber's tutor notes and model answer: how the WACC changes when a division leaves, then the FCF value of the new company.",
+     "do": "LEARN demergers. Watch the ACCA corporate restructuring explainer, then work through Newimber's tutor notes and model answer: how the WACC changes when a division leaves, then the FCF value of the new company. VIFHE: Past Paper Bank > 'AFM LIVE CLASS 2 - JANUARY-2026 - JUNE 2019 Q3 NEWIMBER' (189 min) solves Newimber.",
      "q": "Q14"
     },
     {
@@ -364,7 +364,7 @@ window.AFM_DATA = {
     },
     {
      "t": "45 min",
-     "do": "UNSEEN: Fitzharis, timed (swap v collar on a loan). This is your test of day 12's learning.",
+     "do": "UNSEEN: Fitzharis, timed (swap v collar on a loan). This is your test of day 12's learning. After marking, VIFHE has the solution: Live sessions - Sept. 2023 > 'Live session (03- Sep- 2023) - D20Q3 fitzharis - swap and interest rate hedging' (95 min).",
      "q": "Q21"
     },
     {
@@ -386,7 +386,7 @@ window.AFM_DATA = {
     },
     {
      "t": "30 min",
-     "do": "LEARN the money market hedge from Adverane's model answer (a), then close it and redo the money market lines from a blank sheet.",
+     "do": "LEARN the money market hedge from Adverane's model answer (a), then close it and redo the money market lines from a blank sheet. VIFHE: June 2018 Past paper > 'Adverane Company (June 2018 Q4 ACCA) - Multinetting, Hedging Part 1' (36 min) and Part 2 (6 min).",
      "q": "Q47"
     },
     {
@@ -466,7 +466,7 @@ window.AFM_DATA = {
     },
     {
      "t": "1.5 h",
-     "do": "LEARN dividend capacity: watch the ACCA dividend policy explainer, then work through Cadnam's tutor notes and model answer line by line.",
+     "do": "LEARN dividend capacity: watch the ACCA dividend policy explainer, then work through Cadnam's tutor notes and model answer line by line. VIFHE: Chapter # 7 - Corporate dividend policy (24 min), then Practice Yourself #4 and #5 > 'D10Q4 Lamri and D19Q2 Cadnam - dividend policy' (141 min).",
      "q": "Q10"
     },
     {
@@ -528,7 +528,7 @@ window.AFM_DATA = {
     },
     {
      "t": "20 min",
-     "do": "LEARN: read Hathaway's model answer for (a)(i)-(iii): expected NPV and the decision tree."
+     "do": "LEARN: read Hathaway's model answer for (a)(i)-(iii): expected NPV and the decision tree. VIFHE: March 2020 past paper > 'March 2020 Question # 3 - Hathway company' (86 min)."
     },
     {
      "t": "30 min",
@@ -537,7 +537,7 @@ window.AFM_DATA = {
     },
     {
      "t": "20 min",
-     "do": "LEARN: read Fernhurst's model answer for duration and the selling-price sensitivity."
+     "do": "LEARN: read Fernhurst's model answer for duration and the selling-price sensitivity. VIFHE: Weekly Assignment > Assignment - 01 > 'Fernhurst Co' (96 min)."
     },
     {
      "t": "30 min",
@@ -551,7 +551,7 @@ window.AFM_DATA = {
     },
     {
      "t": "45 min",
-     "do": "UNSEEN: Zhichi, the APV appendix only (second APV exposure after Amberle). Check against the model answer.",
+     "do": "UNSEEN: Zhichi, the APV appendix only (second APV exposure after Amberle). Check against the model answer. After checking, VIFHE: December 2021 past paper > 'Live session 5 ... zhichi company - adjusted present value' (126 min).",
      "q": "Q18"
     },
     {
@@ -634,7 +634,7 @@ window.AFM_DATA = {
     },
     {
      "t": "1 h",
-     "do": "LEARN: watch the ACCA explainer on option pricing in investment decisions, then work through Talam's tutor notes and model answer for (b)(ii).",
+     "do": "LEARN: watch the ACCA explainer on option pricing in investment decisions, then work through Talam's tutor notes and model answer for (b)(ii). VIFHE: Chapter # 14 - BSOP (parts 1 and 2, 23 + 50 min) and Recent Game changer > 'Grand Revision March 23 - June 2019 Question # 1 - Talam co' (91 min).",
      "q": "Q59"
     },
     {
@@ -754,6 +754,14 @@ window.AFM_DATA = {
      "by": "Claude",
      "notes": "Re-attempt after watching tutor videos (not unseen). (a) 4/5, (b) 8/10, (c) 5/5, prof 3/5. Method right; lost marks on FCF row SUM bug, no 15% conclusion, directors vs shareholders diversification."
     }
+   ],
+   "vifhe": [
+    {
+     "id": "2436830",
+     "title": "Grand Revision September 23 - June 2023 Question # 3 - Blackbosca and June 2023 Question # 2 - Oxwick",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 163
+    }
    ]
   },
   {
@@ -778,8 +786,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2024 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436837",
+     "title": "ACCA AFM Day 1 | Past Paper Question Jun'24 Q# 2 & Q# 3 | SEP\"24 - littlebrid and garnod",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 163
+    }
+   ]
   },
   {
    "id": "Q03",
@@ -812,6 +828,14 @@ window.AFM_DATA = {
      "by": "Claude",
      "notes": "Seen attempt: after the 2023 webinar, a lock-in rate lecture and reading the model answer. (a) 14/15, (b) 4.5/5, (c) 3/5. Calculations match the ACCA answer; lost marks on the set-up line, options discussion, option styles and the economic risk definition."
     }
+   ],
+   "vifhe": [
+    {
+     "id": "2436826",
+     "title": "June 2023 webinar day 2 - june 2021 question 3 - gogarth company - currency hedgingWebinar Day 2",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 113
+    }
    ]
   },
   {
@@ -830,13 +854,22 @@ window.AFM_DATA = {
     "a": "https://drive.google.com/file/d/1UimKd767R6bfTX8xV7Xd2uNeoVoA68qE/view",
     "paperFolder": "https://drive.google.com/drive/folders/19FKtKvnf3-cM3Mpp8JvMGTNteJXMkMBq"
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-22",
      "marks": 20.5,
      "by": "Claude",
      "notes": "First attempt (no Passmore solution seen). (a) 11.5/12, (b) 5.5/8, prof 3.5/5. All hedge figures correct; lost marks on the missing set-up line again, undeveloped treasury points (no tax), and scepticism. Gemini second opinion (afm-examiner skill): also 20.5/25."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2526824",
+     "title": "Game Changer Webinar Series Day 1 - Dec 25 Past Paper, Investment Appraisal and Risk Management| March'26 Attempt",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 182,
+     "note": "Covers a paper you keep for a mock: watch only after sitting it."
     }
    ]
   },
@@ -862,13 +895,21 @@ window.AFM_DATA = {
      "a": "papers/Dec 2023 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 21.2,
      "by": "Gemini",
      "notes": "Gemini afm-examiner: 17/25 raw. (a) 13/13 (calcs 9/9, discussion 3/4: no clear investment recommendation, missed FRA counterparty risk). (b) directors' queries left blank: credited at 60% (4.2/7) by your rule. Prof 4/5. Total 21.2 = 17 + 4.2."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2436833",
+     "title": "March 24 Day 2 - December 23 Question 3 - Abertafol co. - hedging",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 113
     }
    ]
   },
@@ -894,13 +935,22 @@ window.AFM_DATA = {
      "a": "papers/Jun 2025 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 16,
      "by": "Gemini",
      "notes": "Marked by Gemini in the AFM Script Marking Report chat (date logged, not sat). Breakdown not recorded."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2536537",
+     "title": "September 2025 game changer day # 1 - June 2025 past paper - mergers and acquisitions I interest rate hedging I ratios",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 253,
+     "note": "Jun 2025 past paper walk-through; Sohbet is the interest rate hedging part."
     }
    ]
   },
@@ -927,8 +977,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2023 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436830",
+     "title": "Grand Revision September 23 - June 2023 Question # 3 - Blackbosca and June 2023 Question # 2 - Oxwick",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 163
+    }
+   ]
   },
   {
    "id": "Q08",
@@ -952,13 +1010,21 @@ window.AFM_DATA = {
      "a": "papers/Jun 2024 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 21,
      "by": "Gemini",
      "notes": "Gemini afm-examiner: 21/25. (a)(i) 7/7 NPV exact; (a)(ii) 3/4, BSOP call value (35.42m) and combined NPV (+22.92m) never stated; (b) 5/5; (c) 2/4, missed transparency vs commercial sensitivity and integrated reporting, avoid publishing forecasts. Prof 4/5. Nothing left blank."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2436837",
+     "title": "ACCA AFM Day 1 | Past Paper Question Jun'24 Q# 2 & Q# 3 | SEP\"24 - littlebrid and garnod",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 163
     }
    ]
   },
@@ -984,13 +1050,21 @@ window.AFM_DATA = {
      "a": "papers/Dec 2023 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 34,
      "by": "Gemini",
      "notes": "Gemini afm-examiner: 22/50 raw. Calcs 20/20 ((i) 8/8, (ii) 9/9 NPV $1.08m, (iii) calcs 3/3 NPV -$0.51m). Left blank: (iii) evaluation 3, (iv) 8, (v) 5, (vi) 4 = 20 marks, credited at 60% (12) by your rule. Prof 2/10. Total 34 = 22 + 12."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2436832",
+     "title": "March 24 Day 1 - December 23 Question 1 - Mckeever co. - International investment appraisal",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 116
     }
    ]
   },
@@ -1018,8 +1092,23 @@ window.AFM_DATA = {
      "a": "papers/Dec 2019 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182084",
+     "title": "D10Q4 Lamri and D19Q2 Cadnam - dividend policy",
+     "where": "Course Content > Practice Yourself #4 and #5",
+     "min": 142
+    },
+    {
+     "id": "2182080",
+     "title": "Corporate Dividend Policy (24 minutes)",
+     "where": "Course Content > Chapter # 7 - Corporate dividend policy",
+     "min": 24,
+     "note": "Chapter lecture on dividend policy."
+    }
+   ]
   },
   {
    "id": "Q11",
@@ -1041,8 +1130,24 @@ window.AFM_DATA = {
      "a": "papers/Dec 2024 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436850",
+     "title": "AFM | Day 2 | Dec'24 Q#2 & 3 - Mergers and Acquisitions, Dividend Valuation Model | Mar'25",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 132,
+     "note": "Dec 2024 Q2 and Q3 walk-through; Zulla is Q3 (dividend valuation model)."
+    },
+    {
+     "id": "2502914",
+     "title": "ACCA AFM Live class 1st Feb 2026 - December 24 Q3 dividend valuation method and December 2018 Q3 Adjusted present value method",
+     "where": "Course Content > Past Paper Bank",
+     "min": 205,
+     "note": "Live class: Dec 2024 Q3 then Dec 2018 Q3."
+    }
+   ]
   },
   {
    "id": "Q12",
@@ -1065,7 +1170,7 @@ window.AFM_DATA = {
      "a": "papers/Jun 2023 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
@@ -1078,6 +1183,15 @@ window.AFM_DATA = {
      "marks": 34,
      "by": "Gemini",
      "notes": "Reattempt sheet. Gemini afm-examiner: 22/50 raw. Calcs 20/20 ((b)(i) WACC 5/5, (b)(ii) value 11/11, (b)(iii) 4/4). Left blank: (a) 5, (b)(iii) discussion 2, (b)(iv) 8, (b)(v) 5 = 20 marks, credited at 60% (12) by your rule. Prof 2/10. Total 34 = 22 + 12. Fix TV syntax /(1/1+12%)^4."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2182222",
+     "title": "Live session(02-Sep-2023) Super details about yield curve, question practice for bonds, mergers and acquisitions (D11Q3 and J23Q1)",
+     "where": "Course Content > June 2023 past paper (video solution of all question)",
+     "min": 257,
+     "note": "Covers D11Q3 bonds and J23Q1 Joshua."
     }
    ]
   },
@@ -1101,13 +1215,22 @@ window.AFM_DATA = {
      "a": "papers/Dec 2024 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 23,
      "by": "Gemini",
      "notes": "Marked by Gemini (date logged, not sat). Section B; technical/professional split not recorded. Workings in june 25 afm.xlsx."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2436850",
+     "title": "AFM | Day 2 | Dec'24 Q#2 & 3 - Mergers and Acquisitions, Dividend Valuation Model | Mar'25",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 132,
+     "note": "Dec 2024 Q2 and Q3 walk-through; Mortexa is Q2."
     }
    ]
   },
@@ -1135,8 +1258,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2019 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2494056",
+     "title": "AFM LIVE CLASS 2 - JANUARY-2026 - JUNE 2019 Q3 NEWIMBER",
+     "where": "Course Content > Past Paper Bank",
+     "min": 190
+    }
+   ]
   },
   {
    "id": "Q15",
@@ -1150,8 +1281,17 @@ window.AFM_DATA = {
    "day": 9,
    "where": "Tutor portal: June 2024 webinar handout",
    "links": {},
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436835",
+     "title": "June 24 Day 1 - June 24 webinar handout - share for share ratio and demerger",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 195,
+     "note": "June 2024 webinar handout: share-for-share ratio and demerger."
+    }
+   ]
   },
   {
    "id": "Q16",
@@ -1173,8 +1313,17 @@ window.AFM_DATA = {
      "a": "papers/Jun 2025 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2536537",
+     "title": "September 2025 game changer day # 1 - June 2025 past paper - mergers and acquisitions I interest rate hedging I ratios",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 253,
+     "note": "Jun 2025 past paper walk-through; GCR is the ratios part."
+    }
+   ]
   },
   {
    "id": "Q17",
@@ -1198,13 +1347,21 @@ window.AFM_DATA = {
      "a": "papers/Jun 2024 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-11-30",
      "marks": 40.8,
      "by": "Gemini",
      "notes": "Marked by Gemini (date logged, not sat). Raw 36/50. Technical 30/40: protectionism 6/7, multilateral netting 7/7, hedging 5/6, discussion 5/5, project NPV 7/7, final discussion/conclusion 0/8 (left blank, credited at 60% = 4.8 by your rule). Professional 6/10. Total 40.8 = 36 + 4.8. Workings in june 25 afm.xlsx."
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2436838",
+     "title": "ACCA AFM Day 2 | Past Paper Question Jun'24 Q# 1 | SEP\"24 - mahoney company",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 129
     }
    ]
   },
@@ -1231,8 +1388,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2021 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182201",
+     "title": "Live session 5 (16- July - 2023)-Eng - december 2021 Question # 1 - zhichi company - adjusted present value",
+     "where": "Course Content > December 2021 past paper",
+     "min": 126
+    }
+   ]
   },
   {
    "id": "Q19",
@@ -1255,8 +1420,23 @@ window.AFM_DATA = {
      "a": "papers/Dec 2016 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182107",
+     "title": "Credit risk, credit migration and return rate (14 minutes)",
+     "where": "Course Content > Chapter # 12 - Credit Risk and Bond valuation",
+     "min": 14,
+     "note": "No Pault video. Chapter lectures on credit risk and bonds."
+    },
+    {
+     "id": "2182108",
+     "title": "Credit risk table and valuation of bonds (36 minutes)",
+     "where": "Course Content > Chapter # 12 - Credit Risk and Bond valuation",
+     "min": 36
+    }
+   ]
   },
   {
    "id": "Q20",
@@ -1279,8 +1459,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2024 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436849",
+     "title": "AFM | Day 1 | Dec'24 Q#1 - Hedging | List of top 50 questions to do for Mar'25 attempt | Mar'25",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 170
+    }
+   ]
   },
   {
    "id": "Q21",
@@ -1305,8 +1493,17 @@ window.AFM_DATA = {
      "a": "papers/Dec 2020 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182168",
+     "title": "Live session (03- Sep- 2023) - D20Q3 fitzharis - swap and interest rate hedging",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 96,
+     "note": "Watch after your unseen attempt."
+    }
+   ]
   },
   {
    "id": "Q22",
@@ -1329,8 +1526,17 @@ window.AFM_DATA = {
      "a": "papers/Jun 2025 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2536537",
+     "title": "September 2025 game changer day # 1 - June 2025 past paper - mergers and acquisitions I interest rate hedging I ratios",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 253,
+     "note": "Jun 2025 past paper walk-through; Kampai is the M&A part."
+    }
+   ]
   },
   {
    "id": "Q23",
@@ -1350,8 +1556,17 @@ window.AFM_DATA = {
     "notes": "https://drive.google.com/file/d/1F_4qePxOO6ZCqd1QEKlIp32CsTAGkGRm/view",
     "xlsx": "https://drive.google.com/file/d/1pcHWKxu6KcBwRBlg28q4-8rNlNvurQQb/view"
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2526824",
+     "title": "Game Changer Webinar Series Day 1 - Dec 25 Past Paper, Investment Appraisal and Risk Management| March'26 Attempt",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 182,
+     "note": "Covers a paper you keep for a mock: watch only after sitting it."
+    }
+   ]
   },
   {
    "id": "Q24",
@@ -1371,8 +1586,17 @@ window.AFM_DATA = {
     "notes": "https://drive.google.com/file/d/1kOeANN1rGACif-ELscqeb7oeulhvcbA6/view",
     "xlsx": "https://drive.google.com/file/d/1AjVuz20oWSRY0uE8qu0k112JqKyhpndR/view"
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2526824",
+     "title": "Game Changer Webinar Series Day 1 - Dec 25 Past Paper, Investment Appraisal and Risk Management| March'26 Attempt",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 182,
+     "note": "Covers a paper you keep for a mock: watch only after sitting it."
+    }
+   ]
   },
   {
    "id": "Q25",
@@ -1395,8 +1619,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2017 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182147",
+     "title": "Live Class 3-April 09 2023 - December 2017 Question # 2 Eview cinemas",
+     "where": "Course Content > Live Sessions - June 2023",
+     "min": 85
+    }
+   ]
   },
   {
    "id": "Q26",
@@ -1420,7 +1652,15 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": []
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182073",
+     "title": "Vogel Company - complete question solved on excel, for excel file whatsapp me)",
+     "where": "Course Content > Practice Yourself #2",
+     "min": 76
+    }
+   ]
   },
   {
    "id": "Q27",
@@ -1443,7 +1683,15 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": []
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182077",
+     "title": "02. Makonis Company - complete question solved on excel, for excel file whatsapp me)",
+     "where": "Course Content > Practice Yourself #3",
+     "min": 79
+    }
+   ]
   },
   {
    "id": "Q28",
@@ -1466,8 +1714,16 @@ window.AFM_DATA = {
      "a": "papers/Mar 2020 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182194",
+     "title": "March 2020 Question # 3 - Hathway company advanced investment appraisal (1 hour 26mins)",
+     "where": "Course Content > March 2020 past paper",
+     "min": 86
+    }
+   ]
   },
   {
    "id": "Q29",
@@ -1489,8 +1745,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182145",
+     "title": "Live Class 1-26 March 2023 - December 2011 Question # 4 Proteus Limited practice question",
+     "where": "Course Content > Live Sessions - June 2023",
+     "min": 96
+    }
+   ]
   },
   {
    "id": "Q30",
@@ -1512,8 +1776,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2016 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182146",
+     "title": "Live Class 2-02 April 2023 - June 2016 Question # 3 Staple group practice question",
+     "where": "Course Content > Live Sessions - June 2023",
+     "min": 88
+    }
+   ]
   },
   {
    "id": "Q31",
@@ -1538,13 +1810,29 @@ window.AFM_DATA = {
      "a": "papers/Dec 2018 - Answers.pdf"
     }
    },
-   "video": false,
+   "video": true,
    "attempts": [
     {
      "date": "2026-12-01",
      "marks": 13,
      "by": "Claude",
      "notes": "First attempt, 35 of 49 minutes. Scored in today's format: technical 12.5/25 scaled to 10/20, plus professional skills 3/5 = 13/25. (a) 8/15: base case, Ke and subsidy right; bank loan treated as interest-only (tax shield 5.56m vs 3.74m), issue costs and subsidised-loan tax shield missing, Y1 working capital inflation skipped, no sensitivity comment. APV 9.55m vs model 7.73m. (b) 4.5/10: refinancing and gearing points, no pecking order, matching or economic environment. Prof 3/5: analysis 2/2, scepticism 0/1, commercial 1/2. Claude 13.4, Gemini afm-examiner 12.6 (technical 12/25 + 3/5). Under 60%, so Zhichi's APV part on day 18 is a must. Marking script: notes/marking/Amberle-Co-Dec2018-Q3-Marking.pdf"
+    }
+   ],
+   "vifhe": [
+    {
+     "id": "2502914",
+     "title": "ACCA AFM Live class 1st Feb 2026 - December 24 Q3 dividend valuation method and December 2018 Q3 Adjusted present value method",
+     "where": "Course Content > Past Paper Bank",
+     "min": 205,
+     "note": "Live class: Dec 2024 Q3 then Dec 2018 Q3 (Amberle)."
+    },
+    {
+     "id": "2579481",
+     "title": "Adjusted Present Value - Financing Side Effects - Treatment Of Subsidised Loan",
+     "where": "Course Content > Chapter # 11 - Risk adjusted WACC and Adjusted present value",
+     "min": 21,
+     "note": "Chapter 11 short lecture on the subsidised loan."
     }
    ]
   },
@@ -1569,8 +1857,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2526575",
+     "title": "Practice Session 2 - AFM December 2012 Question 3 - Sigra and Dentro",
+     "where": "Course Content > Past Paper Bank",
+     "min": 64
+    }
+   ]
   },
   {
    "id": "Q33",
@@ -1594,8 +1890,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182104",
+     "title": "Burung Co - June 2014 Question # 2 - APV practice",
+     "where": "Course Content > Practice Yourself #6",
+     "min": 136
+    }
+   ]
   },
   {
    "id": "Q34",
@@ -1617,8 +1921,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182084",
+     "title": "D10Q4 Lamri and D19Q2 Cadnam - dividend policy",
+     "where": "Course Content > Practice Yourself #4 and #5",
+     "min": 142
+    }
+   ]
   },
   {
    "id": "Q35",
@@ -1642,8 +1954,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2022 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182208",
+     "title": "Live Session( 29 January 2023) - J22 Q1 Prysor",
+     "where": "Course Content > June 2022 past paper",
+     "min": 189
+    }
+   ]
   },
   {
    "id": "Q36",
@@ -1666,8 +1986,16 @@ window.AFM_DATA = {
      "a": "papers/Mar 2020 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182191",
+     "title": "Live session 2 (2 - july - 2023)-Eng - march 2020 question # 1 - westparley",
+     "where": "Course Content > March 2020 past paper",
+     "min": 98
+    }
+   ]
   },
   {
    "id": "Q37",
@@ -1693,8 +2021,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2019 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182156",
+     "title": "Live session 3 (9- july - 2023)-Eng - D19Q3 - KERRING AND DENTRO",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 132
+    }
+   ]
   },
   {
    "id": "Q38",
@@ -1716,8 +2052,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2528043",
+     "title": "Practice Session 4 - Past Paper Question December 2013 Nubo company",
+     "where": "Course Content > Past Paper Bank",
+     "min": 51
+    }
+   ]
   },
   {
    "id": "Q39",
@@ -1742,8 +2086,17 @@ window.AFM_DATA = {
      "a": "papers/Jun 2018 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182251",
+     "title": "02. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 1",
+     "where": "Course Content > June 2018 Past paper",
+     "min": 19,
+     "note": "Part 1 of 5 (all in the June 2018 Past paper folder, about 3 h)."
+    }
+   ]
   },
   {
    "id": "Q40",
@@ -1768,8 +2121,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2018 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182256",
+     "title": "02. Video Solution Arutho Company (June 2018 Q3 ACCA) Dividend Capacity",
+     "where": "Course Content > June 2018 Past paper",
+     "min": 75
+    }
+   ]
   },
   {
    "id": "Q41",
@@ -1816,8 +2177,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2016 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2621729",
+     "title": "Fernhurst Co",
+     "where": "Weekly Assignment > Assignment - 01",
+     "min": 97
+    }
+   ]
   },
   {
    "id": "Q43",
@@ -1839,8 +2208,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2399669",
+     "title": "02. Video Solution - Amstrong Group (Dec 2015 Q2 ACCA)",
+     "where": "Course Content > Practice Yourself - 17 (Amstrong Co Dec 2015 Q2 ACCA) Time: 30 minutes",
+     "min": 54
+    }
+   ]
   },
   {
    "id": "Q44",
@@ -1888,8 +2265,17 @@ window.AFM_DATA = {
      "aPage": 183
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436848",
+     "title": "ACCA AFM | Day 2 | Interest Rate Swaps & Collars | Dec'24",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 90,
+     "note": "No Daikon video. Dec 2024 webinar on interest rate swaps and collars."
+    }
+   ]
   },
   {
    "id": "Q46",
@@ -1940,8 +2326,22 @@ window.AFM_DATA = {
      "a": "papers/Jun 2018 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182257",
+     "title": "02. Video Solution - Adverane Company (June 2018 Q4 ACCA) - Multinetting, Hedging Part 1",
+     "where": "Course Content > June 2018 Past paper",
+     "min": 36
+    },
+    {
+     "id": "2182258",
+     "title": "03. Video Solution - Adverane Company (June 2018 Q4 ACCA) - Multinetting, Hedging Part 2",
+     "where": "Course Content > June 2018 Past paper",
+     "min": 6
+    }
+   ]
   },
   {
    "id": "Q48",
@@ -1963,8 +2363,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182263",
+     "title": "02. Video Solution - Digunder (Dec 2007 Q3 ACCA) Option to Delay",
+     "where": "Course Content > Digunder Company - December 2007 Q3 ACCA",
+     "min": 23
+    }
+   ]
   },
   {
    "id": "Q49",
@@ -1989,8 +2397,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2020 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182152",
+     "title": "Live session 1 (25 - June - 2023)-Eng - D20Q2 colvin - NPV",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 161
+    }
+   ]
   },
   {
    "id": "Q50",
@@ -2013,8 +2429,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2017 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182164",
+     "title": "Live session 8 (06- Aug- 2023) - D17Q4 WARDEGUL - INTEREST RATE HEDGING",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 121
+    }
+   ]
   },
   {
    "id": "Q51",
@@ -2059,8 +2483,16 @@ window.AFM_DATA = {
      "a": "papers/Old P4 bundle - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182169",
+     "title": "Live session (04- Sep- 2023) - D12Q4 Arbore company - capital rationing with linear programming",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 66
+    }
+   ]
   },
   {
    "id": "Q53",
@@ -2082,8 +2514,16 @@ window.AFM_DATA = {
      "a": "papers/Sep 2022 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436828",
+     "title": "September 23 Day 1 - September 2022 Question # 1 - Para fuels",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 136
+    }
+   ]
   },
   {
    "id": "Q54",
@@ -2105,8 +2545,16 @@ window.AFM_DATA = {
      "a": "papers/Sep 2022 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436829",
+     "title": "September 23 Day 2 - September 2022 Question # 2 - Lough co.",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 75
+    }
+   ]
   },
   {
    "id": "Q55",
@@ -2129,8 +2577,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2022 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436822",
+     "title": "March 23 Day 1 - December 2022 Question # 1 - Fonder company",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 142
+    }
+   ]
   },
   {
    "id": "Q56",
@@ -2155,8 +2611,16 @@ window.AFM_DATA = {
      "a": "papers/Dec 2021 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182202",
+     "title": "Live session 9 (19- Aug- 2023) - december 2021 Question # 2 - brandon company - forex",
+     "where": "Course Content > December 2021 past paper",
+     "min": 114
+    }
+   ]
   },
   {
    "id": "Q57",
@@ -2180,8 +2644,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2022 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182209",
+     "title": "Live Session( 5 February 2023) - J22Q2 frongoch company - foreign exchange risk management",
+     "where": "Course Content > June 2022 past paper",
+     "min": 67
+    }
+   ]
   },
   {
    "id": "Q58",
@@ -2229,8 +2701,16 @@ window.AFM_DATA = {
      "a": "papers/Jun 2019 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436824",
+     "title": "Grand Revision March 23 - June 2019 Question # 1 - Talam co",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 91
+    }
+   ]
   },
   {
    "id": "Q60",
@@ -2252,8 +2732,24 @@ window.AFM_DATA = {
      "a": "papers/Dec 2020 - Answers.pdf"
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2182108",
+     "title": "Credit risk table and valuation of bonds (36 minutes)",
+     "where": "Course Content > Chapter # 12 - Credit Risk and Bond valuation",
+     "min": 36,
+     "note": "No Kingtim video. Chapter 12 lecture on credit risk tables and bond valuation."
+    },
+    {
+     "id": "2182167",
+     "title": "Live session (02- Sep- 2023) - IMPORTANT, bonds and bond past paper and mergers and acqusisitions past paper - d11q3 and j23q1",
+     "where": "Course Content > Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "min": 257,
+     "note": "Live session on yield curves and bonds (long)."
+    }
+   ]
   },
   {
    "id": "Q61",
@@ -2277,8 +2773,17 @@ window.AFM_DATA = {
      "aPage": 5
     }
    },
-   "video": false,
-   "attempts": []
+   "video": true,
+   "attempts": [],
+   "vifhe": [
+    {
+     "id": "2436848",
+     "title": "ACCA AFM | Day 2 | Interest Rate Swaps & Collars | Dec'24",
+     "where": "Course Content > Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "min": 90,
+     "note": "No Lurgshall video. Dec 2024 webinar on interest rate swaps and collars."
+    }
+   ]
   }
  ],
  "mocks": [

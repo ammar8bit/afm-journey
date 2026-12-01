@@ -335,6 +335,14 @@ section.chapter{padding:150px 0}
 .qlinks-empty{font-size:12.5px;color:var(--mute)}
 .qhint{font-size:12px;color:var(--mute);margin-top:6px;display:flex;gap:6px;align-items:flex-start}
 .qhint i{font-size:13px;margin-top:1px}
+.qvx{margin-top:8px;display:grid;gap:6px}
+.qvx-i{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;font-size:12.5px;line-height:1.35;padding:8px 10px;border-radius:10px;border:1px dashed var(--line-2)}
+.qvx-i i{font-size:15px;grid-row:span 3;color:var(--accent);margin-top:1px}
+.qvx-i b{font-weight:550;color:var(--ink)}
+.qvx-i span{font-size:11.5px;color:var(--mute)}
+.qvx-i em{font-style:normal;font-size:11.5px;color:var(--ink-2,var(--ink))}
+.pdetail.dark .qvx-i{border-color:rgba(255,255,255,.22)}
+.pdetail.dark .qvx-i b{color:#f4f4f1}
 .why{margin-top:18px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);color:var(--accent-ink);font-size:13.5px;line-height:1.45;display:flex;gap:8px}
 .why i{font-size:16px;flex:none;margin-top:1px}
 .dlinks{margin-top:18px}
@@ -805,8 +813,10 @@ function linkBtns(q, compact){
   if (L.notes) out.push(a(L.notes, "ph-notebook", L.notesKind==="summary" ? "Tutor summary" : "Tutor notes", L.notesKind==="summary" ? "whole paper" : ""));
   if (L.xlsx) out.push(a(L.xlsx, "ph-table", "Workings", "xlsx"));
   if (L.folder) out.push(a(L.folder, "ph-folder-open", "Tutor folder", ""));
-  if (!out.length) return `<span class="qlinks-empty">${q.sitting.includes("handout") ? "Open it from the tutor portal (June 2024 webinar)." : "No files found in the Drive for this one."}</span>`;
-  return `<div class="qlinks">${out.join("")}</div>` + (L.locked ? `<div class="qhint"><i class="ph ph-lock-key"></i>These PDFs are password-protected; the password note is in the same Drive folder.</div>` : "");
+  /* VIFHE lectures have no web link: show where to find them in the VIFHE app */
+  const vx = (q.vifhe||[]).length ? `<div class="qvx">${q.vifhe.map(v=>`<div class="qvx-i" title="VIFHE lecture id ${esc(v.id)}"><i class="ph ph-play-circle"></i><b>VIFHE · ${esc(v.title)} · ${v.min} min</b><span>${esc(v.where)}</span>${v.note?`<em>${esc(v.note)}</em>`:""}</div>`).join("")}</div>` : "";
+  if (!out.length) return `<span class="qlinks-empty">${q.sitting.includes("handout") ? "Open it from the tutor portal (June 2024 webinar)." : "No files found in the Drive for this one."}</span>` + vx;
+  return `<div class="qlinks">${out.join("")}</div>` + vx + (L.locked ? `<div class="qhint"><i class="ph ph-lock-key"></i>These PDFs are password-protected; the password note is in the same Drive folder.</div>` : "");
 }
 
 /* ---------- today (top of the page) ---------- */

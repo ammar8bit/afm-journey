@@ -1,0 +1,2455 @@
+{
+ "source": "VIFHE app, course \"Strategic Professionals - Dec'26 - AFM (Urdu/Hindi)\", tutor Taha Popatia, product variant 19113",
+ "extracted": "2026-12-01",
+ "how": "Open VIFHE > My Courses > the AFM card > Table of Contents tab > top tab (Key Guidance / Course Content / ...) > folder > lecture. Lecture ids are VIFHE contentIds.",
+ "tree": [
+  {
+   "id": "2591421",
+   "title": "Key Guidance",
+   "type": "Directory",
+   "items": [
+    {
+     "id": "2591422",
+     "title": "Orientation Session - Must Watch",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2591659",
+       "title": "AFM Eng & Urdu/Hindi Orientation Session",
+       "type": "RecordedVideos",
+       "min": 62
+      },
+      {
+       "id": "2592218",
+       "title": "ACCA AFM Orientation Session - PPT",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2624211",
+       "title": "AFM Eng & Urdu/Hindi Resit Orientation Session",
+       "type": "RecordedVideos",
+       "min": 42
+      },
+      {
+       "id": "2624229",
+       "title": "POST RESULT REVIEW SESSION SEP 26",
+       "type": "RecordedVideos",
+       "min": 89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2181959",
+   "title": "Course Content",
+   "type": "Directory",
+   "items": [
+    {
+     "id": "2181960",
+     "title": "Watch Free Demo",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2508881",
+       "title": "How we teach AFM",
+       "type": "RecordedVideos"
+      },
+      {
+       "id": "2181961",
+       "title": "AFM Urdu Corporate Restructuring Organization",
+       "type": "RecordedVideos",
+       "min": 28
+      },
+      {
+       "id": "2339566",
+       "title": "Introduction to Advanced Financial Management (20 minutes)",
+       "type": "RecordedVideos",
+       "min": 19
+      },
+      {
+       "id": "2339567",
+       "title": "Capital Rationing part # 1 (23 minutes)",
+       "type": "RecordedVideos",
+       "min": 23
+      },
+      {
+       "id": "2339568",
+       "title": "Acquisition & Mergers part 1 (32 minutes)",
+       "type": "RecordedVideos",
+       "min": 32
+      }
+     ]
+    },
+    {
+     "id": "2580439",
+     "title": "How to Join Paid Course WhatsApp Groups via Your VIFHE Student Account",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2580440",
+       "title": "How to Access the Course & Join the Paid WhatsApp Groups",
+       "type": "RecordedVideos",
+       "min": 1
+      },
+      {
+       "id": "2592229",
+       "title": "How to Access the Course & Join the Paid WhatsApp Groups Student Enrolment Journey VIFHE",
+       "type": "RecordedVideos",
+       "min": 1
+      }
+     ]
+    },
+    {
+     "id": "2483770",
+     "title": "Self-Paced Study Planner & Course Outline",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2591675",
+       "title": "AFM Urdu Self Paced Study Planner - Dec'26",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2624169",
+       "title": "AFM Urdu Self Paced Study Planner Resit Batch Dec'26",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2648734",
+       "title": "AFM U - Game Changer Webinar Plan Dec'26",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2623011",
+     "title": "Blank Workspace",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2623012",
+       "title": "Blank Workspace for CRQ Solving",
+       "type": "Exam"
+      }
+     ]
+    },
+    {
+     "id": "2181969",
+     "title": "AFM Technical Articles",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2181970",
+       "title": "01. Technical Article 01 - Pattern of Behavior",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181971",
+       "title": "02. Technical Article 02 - Conditional Probability",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181973",
+       "title": "03. Technical Article 03 - Using Real Options When Making Financial Strategy Decisions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181974",
+       "title": "04. Technical Article 04 - Investment Appraisals and Real Options",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181975",
+       "title": "05. Technical Article 05 - Securitization and Tranching",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181976",
+       "title": "06. Technical Article 06 - International Project Appraisal Part 1",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181977",
+       "title": "07. Technical Article 07 - International Project Appraisal Part 2",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181978",
+       "title": "08. Technical Article 08 - Aspects of Islamic Finance",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181979",
+       "title": "09. Technical Article 09 - Islamic Finance",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181980",
+       "title": "10. Technical Article 10 - Bond Valuation and Bond Yield",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181981",
+       "title": "11. Technical Article 11 - Reverse Takeover",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181982",
+       "title": "12. Technical Article 12 - Business Valuations",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181983",
+       "title": "13. Technical Article 13 - Answering Foreign Exchange Risk Management Question",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181984",
+       "title": "14. Technical Article 14 - Basis Risks",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181985",
+       "title": "15. Technical Article 15 - Answering Interest Rate Management Question",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181986",
+       "title": "16. Technical Article 16 - Currency Swaps",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181987",
+       "title": "17. Technical Article 17 - Exchange Traded Foreign Exchange Derivatives",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181988",
+       "title": "18. Technical Article 18 - Risk Management",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181989",
+       "title": "19. Technical Article 19 - Professional Skills Marks for AFM",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181990",
+       "title": "20. Technical Article 20 - Approaching AFM",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2181991",
+     "title": "AFM Examiner Reports",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2181992",
+       "title": "Not found",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181993",
+       "title": "02. Examiner Report - September December 2021",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181994",
+       "title": "03. Examiner Report - March June 2021",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181995",
+       "title": "04. Examiner Report - September December 2020",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181996",
+       "title": "05. Examiner Report - June 2020",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181997",
+       "title": "05. Examiner Report - March 2020",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181998",
+       "title": "06. Examiner Report - December 2019",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2181999",
+       "title": "07. Examiner Report - September 2019",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182000",
+       "title": "08. Examiner Report - June 2019",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182001",
+       "title": "09. Examiner Report - March 2019",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182002",
+       "title": "11. Examiner Report - December 2018",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182003",
+     "title": "Important Examination Tips",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182004",
+       "title": "01. Understanding Key Verbs and Objects used in Exams",
+       "type": "RecordedVideos",
+       "min": 10
+      },
+      {
+       "id": "2182005",
+       "title": "02. Key Examinable Verbs",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182006",
+       "title": "03. Spread Sheet Basic Skills",
+       "type": "RecordedVideos",
+       "min": 38
+      }
+     ]
+    },
+    {
+     "id": "2182007",
+     "title": "AFM Question Papers and Answers",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182008",
+       "title": "01. September/December 2021 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182009",
+       "title": "02. September/December 2021 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182010",
+       "title": "03. March/June 2021 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182013",
+       "title": "04. March/June 2021 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182014",
+       "title": "05. September/December 2020 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182015",
+       "title": "06. September/December 2020 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182016",
+       "title": "07. March/June 2020 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182017",
+       "title": "08. March/June 2020 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182018",
+       "title": "09. September/December 2019 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182019",
+       "title": "10. September/December 2019 Session Answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182020",
+       "title": "11. March/June 2019 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182021",
+       "title": "12. March/June 2019 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182022",
+       "title": "13. December 2018 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182023",
+       "title": "14. December 2018 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182025",
+       "title": "15. September 2018 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182026",
+       "title": "16. September 2018 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182027",
+       "title": "17. March/June 2018 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182028",
+       "title": "18. March/June 2018 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182029",
+       "title": "19. June 2017 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182030",
+       "title": "20. June 2017 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182031",
+       "title": "21 December 2016 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182032",
+       "title": "22. December 2016 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182033",
+       "title": "23. June 2016 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182034",
+       "title": "24. June 2016 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182036",
+       "title": "25. Question (2007 - 2015)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182038",
+       "title": "26. Answers (2007 - 2015)",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182039",
+     "title": "Chapter # 1 - Introduction to Advanced Financial Management",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2424757",
+       "title": "Introduction to Advanced Financial Management (20 minutes)",
+       "type": "RecordedVideos",
+       "min": 19
+      }
+     ]
+    },
+    {
+     "id": "2182041",
+     "title": "Chapter # 2 - Advanced investment Appraisal",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182042",
+       "title": "Introduction to different terms used in advanced investment appraisal (18 minutes)",
+       "type": "RecordedVideos",
+       "min": 18
+      },
+      {
+       "id": "2182043",
+       "title": "Introduction to cost of capital (18 minutes)",
+       "type": "RecordedVideos",
+       "min": 18
+      },
+      {
+       "id": "2182046",
+       "title": "Introduction to internal rate of return and net present value (24 minutes)",
+       "type": "RecordedVideos",
+       "min": 24
+      },
+      {
+       "id": "2182047",
+       "title": "Basic example of net present value and introduction to real and nominal rate (22 minutes)",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2182048",
+       "title": "Linkage between real rate and nominal rate and net present value example using each of these concepts (22 minutes)",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2182049",
+       "title": "Detailed example of net present value (33 minutes)",
+       "type": "RecordedVideos",
+       "min": 33
+      },
+      {
+       "id": "2182050",
+       "title": "Basic example of internal rate of return (20 minutes)",
+       "type": "RecordedVideos",
+       "min": 20
+      },
+      {
+       "id": "2182051",
+       "title": "Basic example of modified internal rate of return (23 minutes)",
+       "type": "RecordedVideos",
+       "min": 23
+      }
+     ]
+    },
+    {
+     "id": "2182052",
+     "title": "Chapter # 3 - Capital Rationing",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182053",
+       "title": "Capital Rationing part # 1 (23 minutes)",
+       "type": "RecordedVideos",
+       "min": 23
+      },
+      {
+       "id": "2182054",
+       "title": "Capital Rationing part # 2 (13 minutes)",
+       "type": "RecordedVideos",
+       "min": 13
+      },
+      {
+       "id": "2182055",
+       "title": "Capital Rationing part # 3 (10 minutes)",
+       "type": "RecordedVideos",
+       "min": 10
+      }
+     ]
+    },
+    {
+     "id": "2182056",
+     "title": "Practice Yourself #1",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182057",
+       "title": "Capital rationing Summer 2022 - Question",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182059",
+       "title": "Capital rationing Summer 2022 - Answer",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182060",
+     "title": "Chapter # 4 - Free cash flows",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182061",
+       "title": "Free Cash Flows Part 1 (19 minutes)",
+       "type": "RecordedVideos",
+       "min": 19
+      },
+      {
+       "id": "2347993",
+       "title": "Free Cash Flows Part 2 (35 minutes)",
+       "type": "RecordedVideos",
+       "min": 35
+      }
+     ]
+    },
+    {
+     "id": "2182063",
+     "title": "Chapter # 5 - Acquisitions and mergers",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182064",
+       "title": "Acquisition & Mergers part 1 (32 minutes)",
+       "type": "RecordedVideos",
+       "min": 32
+      },
+      {
+       "id": "2182065",
+       "title": "Acquisition & Mergers part 2 (28 minutes)",
+       "type": "RecordedVideos",
+       "min": 28
+      },
+      {
+       "id": "2182066",
+       "title": "Acquisition & Mergers part 3 (29 minutes)",
+       "type": "RecordedVideos",
+       "min": 29
+      },
+      {
+       "id": "2182067",
+       "title": "Acquisition & Mergers part 4 (29 minutes)",
+       "type": "RecordedVideos",
+       "min": 29
+      }
+     ]
+    },
+    {
+     "id": "2182068",
+     "title": "Chapter # 6 - Corporate restructuring",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182069",
+       "title": "Corporate restructuring and reorganisation (28 minutes)",
+       "type": "RecordedVideos",
+       "min": 28
+      }
+     ]
+    },
+    {
+     "id": "2182070",
+     "title": "Practice Yourself #2",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182071",
+       "title": "01. Vogel Company Question (June 2014 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182073",
+       "title": "Vogel Company - complete question solved on excel, for excel file whatsapp me)",
+       "type": "RecordedVideos",
+       "min": 76
+      },
+      {
+       "id": "2182074",
+       "title": "Vogel Company Answer (June 2014 ACCA)",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182075",
+     "title": "Practice Yourself #3",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182076",
+       "title": "01. Makonis Company Question (Dec 2013 Q3 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182077",
+       "title": "02. Makonis Company - complete question solved on excel, for excel file whatsapp me)",
+       "type": "RecordedVideos",
+       "min": 79
+      },
+      {
+       "id": "2182078",
+       "title": "Makonis Company Answer(Dec 2013 Q3 ACCA)",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182079",
+     "title": "Chapter # 7 - Corporate dividend policy",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182080",
+       "title": "Corporate Dividend Policy (24 minutes)",
+       "type": "RecordedVideos",
+       "min": 24
+      }
+     ]
+    },
+    {
+     "id": "2182081",
+     "title": "Practice Yourself #4 and #5",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182082",
+       "title": "01. Question - Lamri Company (Dec 2010 Q4 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182083",
+       "title": "01. Question - Cadnam Co (Dec 2019 Q2 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182084",
+       "title": "D10Q4 Lamri and D19Q2 Cadnam - dividend policy",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2182085",
+       "title": "Answer- Lamri Company (Dec 2010 Q4 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182086",
+       "title": "Answer- Cadnam Co (Dec 2019 Q2 ACCA)",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182087",
+     "title": "Chapter # 8 - Cost of capital",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182088",
+       "title": "Introduction to cost of capital and its components (15 minutes)",
+       "type": "RecordedVideos",
+       "min": 15
+      },
+      {
+       "id": "2182089",
+       "title": "Market value of equity and cost of equity (31 minutes)",
+       "type": "RecordedVideos",
+       "min": 32
+      },
+      {
+       "id": "2182090",
+       "title": "Capital asset pricing model (13 minutes)",
+       "type": "RecordedVideos",
+       "min": 13
+      },
+      {
+       "id": "2182091",
+       "title": "Cost of debt (34 minutes)",
+       "type": "RecordedVideos",
+       "min": 34
+      }
+     ]
+    },
+    {
+     "id": "2182092",
+     "title": "Chapter # 9 - International investment appraisal",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182093",
+       "title": "International Investment Appraisal (39 minutes)",
+       "type": "RecordedVideos",
+       "min": 39
+      }
+     ]
+    },
+    {
+     "id": "2182094",
+     "title": "Chapter # 10 - Risk and uncertainty",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182095",
+       "title": "Risk and Uncertainty (32 minutes)",
+       "type": "RecordedVideos",
+       "min": 32
+      }
+     ]
+    },
+    {
+     "id": "2182096",
+     "title": "Chapter # 11 - Risk adjusted WACC and Adjusted present value",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182097",
+       "title": "Introduction to risk adjusted wacc and adjusted present value (25 minutes)",
+       "type": "RecordedVideos",
+       "min": 25
+      },
+      {
+       "id": "2182098",
+       "title": "Risk adjusted weighted average cost of capital (39 minutes)",
+       "type": "RecordedVideos",
+       "min": 39
+      },
+      {
+       "id": "2182099",
+       "title": "Adjusted present value basic (10 minutes)",
+       "type": "RecordedVideos",
+       "min": 10
+      },
+      {
+       "id": "2182101",
+       "title": "Adjusted present value example (37 minutes)",
+       "type": "RecordedVideos",
+       "min": 37
+      },
+      {
+       "id": "2579481",
+       "title": "Adjusted Present Value - Financing Side Effects - Treatment Of Subsidised Loan",
+       "type": "RecordedVideos",
+       "min": 21
+      },
+      {
+       "id": "2579482",
+       "title": "Adjusted present value - Financing side effects - Treatment of subsidised loan",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182102",
+     "title": "Practice Yourself #6",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182103",
+       "title": "Burung Co - June 2014 Question",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182104",
+       "title": "Burung Co - June 2014 Question # 2 - APV practice",
+       "type": "RecordedVideos",
+       "min": 136
+      },
+      {
+       "id": "2182105",
+       "title": "Burung Co - June 2014 Answer",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182106",
+     "title": "Chapter # 12 - Credit Risk and Bond valuation",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182107",
+       "title": "Credit risk, credit migration and return rate (14 minutes)",
+       "type": "RecordedVideos",
+       "min": 14
+      },
+      {
+       "id": "2182108",
+       "title": "Credit risk table and valuation of bonds (36 minutes)",
+       "type": "RecordedVideos",
+       "min": 36
+      }
+     ]
+    },
+    {
+     "id": "2182109",
+     "title": "Chapter # 13 - Foreign exchange risk management",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182110",
+       "title": "Foreign exchange risk management part 1 (41 minutes)",
+       "type": "RecordedVideos",
+       "min": 41
+      },
+      {
+       "id": "2182111",
+       "title": "Foreign exchange risk management part 2 (21 minutes)",
+       "type": "RecordedVideos",
+       "min": 21
+      },
+      {
+       "id": "2182112",
+       "title": "Foreign exchange risk management part 3 (26 minutes)",
+       "type": "RecordedVideos",
+       "min": 26
+      },
+      {
+       "id": "2182113",
+       "title": "Foreign exchange risk management part 4 (33 minutes)",
+       "type": "RecordedVideos",
+       "min": 33
+      },
+      {
+       "id": "2182114",
+       "title": "Foreign exchange risk management part 5 (36 minutes)",
+       "type": "RecordedVideos",
+       "min": 36
+      },
+      {
+       "id": "2182115",
+       "title": "Foreign exchange risk management part 6 (31 minutes)",
+       "type": "RecordedVideos",
+       "min": 31
+      },
+      {
+       "id": "2182116",
+       "title": "Foreign exchange risk management part 7 (37 minutes)",
+       "type": "RecordedVideos",
+       "min": 37
+      }
+     ]
+    },
+    {
+     "id": "2182117",
+     "title": "Chapter # 14 - BSOP",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182118",
+       "title": "BSOP model , option pricing and real option part 1 (24 minutes)",
+       "type": "RecordedVideos",
+       "min": 24
+      },
+      {
+       "id": "2182119",
+       "title": "BSOP model, option pricing and real options part 2 (51 minutes)",
+       "type": "RecordedVideos",
+       "min": 51
+      },
+      {
+       "id": "2182120",
+       "title": "BSOP Calculations in the AFM exam",
+       "type": "RecordedVideos",
+       "min": 4
+      },
+      {
+       "id": "2182121",
+       "title": "02. Video Solution - Digunder (Dec 2007 Q3 ACCA) Option to Delay",
+       "type": "RecordedVideos",
+       "min": 23
+      }
+     ]
+    },
+    {
+     "id": "2182122",
+     "title": "Chapter # 15 - Interest rate hedging",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182123",
+       "title": "Interest rate hedging part 1 (20 minutes)",
+       "type": "RecordedVideos",
+       "min": 21
+      },
+      {
+       "id": "2182124",
+       "title": "Interest rate hedging part 2 (22 minutes)",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2182125",
+       "title": "Interest rate hedging part 3 (20 minutes)",
+       "type": "RecordedVideos",
+       "min": 20
+      }
+     ]
+    },
+    {
+     "id": "2182126",
+     "title": "Chapter #16 - Project duration",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182127",
+       "title": "Project duration",
+       "type": "RecordedVideos",
+       "min": 86
+      },
+      {
+       "id": "2595423",
+       "title": "ACCA AFM LIVE CLASS URDU 9JULY23 bond duration",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182128",
+     "title": "Professional skills for afm",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182129",
+       "title": "Professional marks",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182130",
+       "title": "Read-the-mind-of-AFM-marker-Q1",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182131",
+       "title": "Read-the-mind-of-AFM-marker-Q2",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182132",
+       "title": "September 2022 Live Session # 5 - read the mind of afm marker",
+       "type": "RecordedVideos",
+       "min": 81
+      },
+      {
+       "id": "2182133",
+       "title": "Communication",
+       "type": "RecordedVideos",
+       "min": 3
+      },
+      {
+       "id": "2182134",
+       "title": "Analysis and evaluation",
+       "type": "RecordedVideos",
+       "min": 4
+      },
+      {
+       "id": "2182135",
+       "title": "Scepticism",
+       "type": "RecordedVideos",
+       "min": 3
+      },
+      {
+       "id": "2182136",
+       "title": "Commercial acumen",
+       "type": "RecordedVideos",
+       "min": 3
+      }
+     ]
+    },
+    {
+     "id": "2182137",
+     "title": "Live Sessions - March 2023",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182138",
+       "title": "Live Session( 1 January 2023) - J14Q3 Vogel and D13Q3 Makonis - mergers and acquisitions",
+       "type": "RecordedVideos",
+       "min": 164
+      },
+      {
+       "id": "2182139",
+       "title": "Live Session( 8 January 2023) - J14Q2 burung and J08Q5 neptune - adjusted present value",
+       "type": "RecordedVideos",
+       "min": 241
+      },
+      {
+       "id": "2182140",
+       "title": "Live Session( 15 January 2023) - D10Q4 lamri and D19Q2 cadnam - dividend policy",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2182141",
+       "title": "Live Session( 22 January 2023) - opao company no working",
+       "type": "RecordedVideos",
+       "min": 44
+      },
+      {
+       "id": "2182142",
+       "title": "Live Session( 29 January 2023) - J22 Q1 Prysor",
+       "type": "RecordedVideos",
+       "min": 189
+      },
+      {
+       "id": "2182143",
+       "title": "Live Session( 5 February 2023) - J22Q2 frongoch company - foreign exchange risk management",
+       "type": "RecordedVideos",
+       "min": 67
+      }
+     ]
+    },
+    {
+     "id": "2182144",
+     "title": "Live Sessions - June 2023",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182145",
+       "title": "Live Class 1-26 March 2023 - December 2011 Question # 4 Proteus Limited practice question",
+       "type": "RecordedVideos",
+       "min": 96
+      },
+      {
+       "id": "2182146",
+       "title": "Live Class 2-02 April 2023 - June 2016 Question # 3 Staple group practice question",
+       "type": "RecordedVideos",
+       "min": 88
+      },
+      {
+       "id": "2182147",
+       "title": "Live Class 3-April 09 2023 - December 2017 Question # 2 Eview cinemas",
+       "type": "RecordedVideos",
+       "min": 85
+      },
+      {
+       "id": "2182148",
+       "title": "Live Class 4-April 16 2023 - Foreign Exchange Risk Management revision session part 1",
+       "type": "RecordedVideos",
+       "min": 184
+      },
+      {
+       "id": "2182149",
+       "title": "Live Class 5-April 23 2023 - Foreign Exchange Risk Management revision session part 2",
+       "type": "RecordedVideos",
+       "min": 171
+      },
+      {
+       "id": "2182150",
+       "title": "Live Class 6-April 30 2023 - Lock in rate",
+       "type": "RecordedVideos",
+       "min": 99
+      },
+      {
+       "id": "2416139",
+       "title": "ACCA AFM LIVE CLASS 1 26TH MARCH 2023 - DECEMBER 2011 QUESTION 4",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2416140",
+       "title": "ACCA AFM LIVE CLASS 2 2ND APRIL 2023 - June 2016 Question 3 - Staple group - Corporate reconstruction",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2416141",
+       "title": "ACCA AFM LIVE CLASS 3 9TH April 2023 - December 2017 Question 2 - Eview cinema",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2416142",
+       "title": "ACCA AFM LIVE CLASS 4 16TH April 2023 - Foreign currency hedging live discussion",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2416143",
+       "title": "ACCA AFM LIVE CLASS 5 23TH APRIL 2023 - Foreign currency hedging live discussion",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2416144",
+       "title": "ACCA AFM LIVE CLASS 6 30th April 2023 - lock in rate",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182151",
+     "title": "Live sessions - Sept. 2023 (cover later once you have completed pre-recorded content as per planner)",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182152",
+       "title": "Live session 1 (25 - June - 2023)-Eng - D20Q2 colvin - NPV",
+       "type": "RecordedVideos",
+       "min": 161
+      },
+      {
+       "id": "2182153",
+       "title": "Live session 1 (25 - June - 2023)-Urdu - M20Q3 hathway - NPV",
+       "type": "RecordedVideos",
+       "min": 94
+      },
+      {
+       "id": "2182154",
+       "title": "Live session 2 (2 - july - 2023)-Eng - march 2020 question # 1 - westparley",
+       "type": "RecordedVideos",
+       "min": 98
+      },
+      {
+       "id": "2182156",
+       "title": "Live session 3 (9- july - 2023)-Eng - D19Q3 - KERRING AND DENTRO",
+       "type": "RecordedVideos",
+       "min": 132
+      },
+      {
+       "id": "2182157",
+       "title": "Live session 3 (9- july - 2023)-Urdu - bond valuation",
+       "type": "RecordedVideos",
+       "min": 86
+      },
+      {
+       "id": "2182158",
+       "title": "Live session 4 (14- July - 2023) - maximum consideration, maximum premium and weighted average beta",
+       "type": "RecordedVideos",
+       "min": 49
+      },
+      {
+       "id": "2182159",
+       "title": "Live session 5 (16- July - 2023)-Eng - december 2021 Question # 1 - zhichi company - adjusted present value",
+       "type": "RecordedVideos",
+       "min": 126
+      },
+      {
+       "id": "2182161",
+       "title": "Live session 5 (16- July - 2023)-Urdu - D21Q3 Hanwood",
+       "type": "RecordedVideos",
+       "min": 59
+      },
+      {
+       "id": "2182162",
+       "title": "Live session 6 (23- July- 2023) - resit orientation",
+       "type": "RecordedVideos"
+      },
+      {
+       "id": "2182163",
+       "title": "Live session 7(30- July- 2023) - guidance in 12minutes",
+       "type": "RecordedVideos",
+       "min": 12
+      },
+      {
+       "id": "2182164",
+       "title": "Live session 8 (06- Aug- 2023) - D17Q4 WARDEGUL - INTEREST RATE HEDGING",
+       "type": "RecordedVideos",
+       "min": 121
+      },
+      {
+       "id": "2182165",
+       "title": "Live session 9 (19- Aug- 2023) - december 2021 Question # 2 - brandon company - forex",
+       "type": "RecordedVideos",
+       "min": 114
+      },
+      {
+       "id": "2182166",
+       "title": "grand revision (01- sept- 2023) - J23Q3 international investment appraisal and j23q2 mergers and acquisitions",
+       "type": "RecordedVideos",
+       "min": 163
+      },
+      {
+       "id": "2182167",
+       "title": "Live session (02- Sep- 2023) - IMPORTANT, bonds and bond past paper and mergers and acqusisitions past paper - d11q3 and j23q1",
+       "type": "RecordedVideos",
+       "min": 257
+      },
+      {
+       "id": "2182168",
+       "title": "Live session (03- Sep- 2023) - D20Q3 fitzharis - swap and interest rate hedging",
+       "type": "RecordedVideos",
+       "min": 96
+      },
+      {
+       "id": "2182169",
+       "title": "Live session (04- Sep- 2023) - D12Q4 Arbore company - capital rationing with linear programming",
+       "type": "RecordedVideos",
+       "min": 66
+      },
+      {
+       "id": "2373928",
+       "title": "September 23 Day 1 - September 2022 Question # 1 - Para fuels",
+       "type": "RecordedVideos",
+       "min": 136
+      }
+     ]
+    },
+    {
+     "id": "2182170",
+     "title": "Important live classes from previous sessions",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182171",
+       "title": "September 2022 Live class # 2 - Sensitivity Analysis and professional marks",
+       "type": "RecordedVideos",
+       "min": 96
+      },
+      {
+       "id": "2182172",
+       "title": "September 2022 Live Session # 5 - read the mind of afm marker",
+       "type": "RecordedVideos",
+       "min": 81
+      },
+      {
+       "id": "2182174",
+       "title": "March 2022 Live Session # 3 - Summer 2018 ICAP Q1 TTL Merger and Acquisitions Practice",
+       "type": "RecordedVideos",
+       "min": 84
+      },
+      {
+       "id": "2182175",
+       "title": "Discussion on Islamic finance",
+       "type": "RecordedVideos",
+       "min": 39
+      },
+      {
+       "id": "2182176",
+       "title": "GNT Co June 2011 Q3 Bond Valuation - solved on excel and includes macaulays duration",
+       "type": "RecordedVideos",
+       "min": 38
+      },
+      {
+       "id": "2182177",
+       "title": "Grand Revision 04-12-2022(bonds, sigra and dentro, tisa company, project value at risk and standard deviation table)",
+       "type": "RecordedVideos",
+       "min": 293
+      },
+      {
+       "id": "2182178",
+       "title": "June 2022 Day 01 (very important practice video for foreign currency and interest rate hedging 4hr 41 mins)",
+       "type": "RecordedVideos",
+       "min": 281
+      },
+      {
+       "id": "2182179",
+       "title": "June 2022 Day 02 (very important practice video for foreign currency and interest rate hedging 4hr 33mins)",
+       "type": "RecordedVideos",
+       "min": 273
+      },
+      {
+       "id": "2182180",
+       "title": "March 2020 Question # 3 - Hathway company advanced investment appraisal",
+       "type": "RecordedVideos",
+       "min": 86
+      },
+      {
+       "id": "2182181",
+       "title": "December 2021 Question # 3 - Hanwood shoes mergers and acquisitions",
+       "type": "RecordedVideos",
+       "min": 80
+      },
+      {
+       "id": "2500653",
+       "title": "Revision of interest rate hedging from slides and a short question from icap past papers",
+       "type": "RecordedVideos",
+       "min": 111
+      },
+      {
+       "id": "2182183",
+       "title": "Some general discussion and interest rate swap detailed discussion",
+       "type": "RecordedVideos",
+       "min": 52
+      },
+      {
+       "id": "2182184",
+       "title": "02. Day 2 March 2020 Question # 2 – Foreign currency hedging (discussion of margin)",
+       "type": "RecordedVideos",
+       "min": 118
+      },
+      {
+       "id": "2182185",
+       "title": "Live Class 4-April 16 2023 - Foreign Exchange Risk Management revision session part 1",
+       "type": "RecordedVideos",
+       "min": 184
+      },
+      {
+       "id": "2182186",
+       "title": "Live Class 5-April 23 2023 - Foreign Exchange Risk Management revision session part 2",
+       "type": "RecordedVideos",
+       "min": 171
+      },
+      {
+       "id": "2182187",
+       "title": "Live Class 6-April 30 2023 - Lock in rate",
+       "type": "RecordedVideos",
+       "min": 99
+      },
+      {
+       "id": "2182188",
+       "title": "June 2023 webinar d1- wardegul - D17Q1 - interest rate hedging-J2018Q4-Adverane",
+       "type": "RecordedVideos",
+       "min": 355
+      },
+      {
+       "id": "2182189",
+       "title": "June 2023 webinar day 2 - june 2021 question 3 - gogarth company - currency hedging",
+       "type": "RecordedVideos",
+       "min": 113
+      }
+     ]
+    },
+    {
+     "id": "2182190",
+     "title": "March 2020 past paper",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182191",
+       "title": "Live session 2 (2 - july - 2023)-Eng - march 2020 question # 1 - westparley",
+       "type": "RecordedVideos",
+       "min": 98
+      },
+      {
+       "id": "2282854",
+       "title": "March 2020 Question # 2 -Boullain Co foreign exchange risk management",
+       "type": "RecordedVideos",
+       "min": 76
+      },
+      {
+       "id": "2182193",
+       "title": "02. Day 2 March 2020 Question # 2 – Boullain Co Foreign currency hedging",
+       "type": "RecordedVideos",
+       "min": 118
+      },
+      {
+       "id": "2182195",
+       "title": "05. Examiner Report - March 2020",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182194",
+       "title": "March 2020 Question # 3 - Hathway company advanced investment appraisal (1 hour 26mins)",
+       "type": "RecordedVideos",
+       "min": 86
+      },
+      {
+       "id": "2182196",
+       "title": "March 2020 Past paper",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182197",
+       "title": "March 2020 Answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182198",
+       "title": "March 2020 past paper analysis",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182199",
+       "title": "Not found",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182200",
+     "title": "December 2021 past paper",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182204",
+       "title": "Not found",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182205",
+       "title": "December 2021 answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182206",
+       "title": "December 2021 past paper analysis",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182201",
+       "title": "Live session 5 (16- July - 2023)-Eng - december 2021 Question # 1 - zhichi company - adjusted present value",
+       "type": "RecordedVideos",
+       "min": 126
+      },
+      {
+       "id": "2182202",
+       "title": "Live session 9 (19- Aug- 2023) - december 2021 Question # 2 - brandon company - forex",
+       "type": "RecordedVideos",
+       "min": 114
+      },
+      {
+       "id": "2182203",
+       "title": "December 2021 Question # 3 - Hanwood shoes mergers and acquisitions",
+       "type": "RecordedVideos",
+       "min": 80
+      }
+     ]
+    },
+    {
+     "id": "2182207",
+     "title": "June 2022 past paper",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182211",
+       "title": "June 2022 Question paper",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182208",
+       "title": "Live Session( 29 January 2023) - J22 Q1 Prysor",
+       "type": "RecordedVideos",
+       "min": 189
+      },
+      {
+       "id": "2182212",
+       "title": "June 2022 Answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182209",
+       "title": "Live Session( 5 February 2023) - J22Q2 frongoch company - foreign exchange risk management",
+       "type": "RecordedVideos",
+       "min": 67
+      },
+      {
+       "id": "2182213",
+       "title": "Not found",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182210",
+       "title": "Grand Revision- 21 May 2023 - j22q3 and d22q2",
+       "type": "RecordedVideos",
+       "min": 142
+      }
+     ]
+    },
+    {
+     "id": "2182214",
+     "title": "December 2022 past paper (to be covered later)",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182215",
+       "title": "March 23 webinar Day 1 - December 2022 Question # 1 - Fonder company",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2182216",
+       "title": "Grand Revision- 21 May 2023 - j22q3 and d22q2",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2182217",
+       "title": "March 23 webinar Day 2 - December 2022 Question # 3 - propleis",
+       "type": "RecordedVideos",
+       "min": 109
+      },
+      {
+       "id": "2182218",
+       "title": "December 2022 Question paper",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182219",
+       "title": "December 2022 Answer paper",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182220",
+     "title": "June 2023 past paper (video solution of all question)",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182223",
+       "title": "June 2023 Question paper",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182224",
+       "title": "June 2023 Answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182225",
+       "title": "Not found",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182221",
+       "title": "grand revision(01-sept-2023) international investment appraisal and mergers and acquisitions (j23Q3 - Blackbosca and j23Q2 oxwick)",
+       "type": "RecordedVideos",
+       "min": 163
+      },
+      {
+       "id": "2182222",
+       "title": "Live session(02-Sep-2023) Super details about yield curve, question practice for bonds, mergers and acquisitions (D11Q3 and J23Q1)",
+       "type": "RecordedVideos",
+       "min": 257
+      }
+     ]
+    },
+    {
+     "id": "2182246",
+     "title": "June 2018 Past paper",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182247",
+       "title": "17. March/June 2018 Session Questions",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182248",
+       "title": "18. March/June 2018 Session Answers",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182249",
+       "title": "06. Live Session Class 5 (2-Feb-2022) June 2018 Q1 Merger and Acquisitions Practice",
+       "type": "RecordedVideos",
+       "min": 47
+      },
+      {
+       "id": "2182250",
+       "title": "03. Day 3 June 2018 Question # 1 – Mergers and Acquisitions – Free cash flows model-1",
+       "type": "RecordedVideos",
+       "min": 73
+      },
+      {
+       "id": "2182251",
+       "title": "02. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 1",
+       "type": "RecordedVideos",
+       "min": 19
+      },
+      {
+       "id": "2182252",
+       "title": "03. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 2",
+       "type": "RecordedVideos",
+       "min": 28
+      },
+      {
+       "id": "2182253",
+       "title": "04. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 3",
+       "type": "RecordedVideos",
+       "min": 12
+      },
+      {
+       "id": "2182254",
+       "title": "05. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 4",
+       "type": "RecordedVideos",
+       "min": 20
+      },
+      {
+       "id": "2182255",
+       "title": "06. Video Solution Tippletine (June 2018 Q2 ACCA) - APV Part 5",
+       "type": "RecordedVideos",
+       "min": 101
+      },
+      {
+       "id": "2182256",
+       "title": "02. Video Solution Arutho Company (June 2018 Q3 ACCA) Dividend Capacity",
+       "type": "RecordedVideos",
+       "min": 75
+      },
+      {
+       "id": "2182257",
+       "title": "02. Video Solution - Adverane Company (June 2018 Q4 ACCA) - Multinetting, Hedging Part 1",
+       "type": "RecordedVideos",
+       "min": 36
+      },
+      {
+       "id": "2182258",
+       "title": "03. Video Solution - Adverane Company (June 2018 Q4 ACCA) - Multinetting, Hedging Part 2",
+       "type": "RecordedVideos",
+       "min": 6
+      }
+     ]
+    },
+    {
+     "id": "2182259",
+     "title": "Mini concept (Important concepts)",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182260",
+       "title": "How To Calculated Discounted Cash Flow (deferred perpetuity, perpetuity and similar cases)",
+       "type": "RecordedVideos",
+       "min": 40
+      },
+      {
+       "id": "2368561",
+       "title": "How To Calculated Discounted Cash Flow (deferred perpetuity, perpetuity and similar cases)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182267",
+       "title": "AFM Script Capital Investment monitoring system",
+       "type": "RecordedVideos",
+       "min": 7
+      },
+      {
+       "id": "2182268",
+       "title": "Different type of options",
+       "type": "RecordedVideos",
+       "min": 31
+      },
+      {
+       "id": "2182269",
+       "title": "which options we go for - 4 cases",
+       "type": "RecordedVideos",
+       "min": 9
+      },
+      {
+       "id": "2368562",
+       "title": "which options we go for - 4 cases",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182270",
+       "title": "which exchange rate to select",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2368563",
+       "title": "which exchange rate to select",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182271",
+       "title": "Shortcuts for NPV, IRR and MIRR for Professional marks",
+       "type": "RecordedVideos",
+       "min": 19
+      },
+      {
+       "id": "2368564",
+       "title": "Shortcuts for NPV IRR and MIRR for Professional marks",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182272",
+       "title": "Tax depreciation treatment - 3 methods",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2368565",
+       "title": "Tax depreciation treatment - 3 methods",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182273",
+       "title": "tax allowable depreciaion equvalent to additional investment needed in capex example",
+       "type": "RecordedVideos",
+       "min": 8
+      },
+      {
+       "id": "2368566",
+       "title": "tax allowable depreciaion equvalent to additional investment needed in capex example",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182274",
+       "title": "modigliani and miller proposition 2",
+       "type": "RecordedVideos",
+       "min": 22
+      },
+      {
+       "id": "2368567",
+       "title": "modigliani and miller proposition 2",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2437153",
+       "title": "Birds eye view over entire AFM theory",
+       "type": "RecordedVideos",
+       "min": 167
+      },
+      {
+       "id": "2494767",
+       "title": "understanding buy put, sell put, buy call and sell call options-1",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2579465",
+       "title": "Fixed Three Possible Tax Loss Treatments In Investment Appraisal Questions Cr",
+       "type": "RecordedVideos",
+       "min": 33
+      },
+      {
+       "id": "2579466",
+       "title": "Three different treatments of tax losses in investment appraisal questions",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2182261",
+     "title": "Digunder Company - December 2007 Q3 ACCA",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2182262",
+       "title": "01. Question - Digunder (Dec 2007 Q3 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2182263",
+       "title": "02. Video Solution - Digunder (Dec 2007 Q3 ACCA) Option to Delay",
+       "type": "RecordedVideos",
+       "min": 23
+      }
+     ]
+    },
+    {
+     "id": "2348838",
+     "title": "Assignment 1",
+     "type": "Directory"
+    },
+    {
+     "id": "2399667",
+     "title": "Practice Yourself - 17 (Amstrong Co Dec 2015 Q2 ACCA) Time: 30 minutes",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2399668",
+       "title": "01. Question - Amstrong Goup (Dec 2015 Q2 ACCA)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2399669",
+       "title": "02. Video Solution - Amstrong Group (Dec 2015 Q2 ACCA)",
+       "type": "RecordedVideos",
+       "min": 54
+      }
+     ]
+    },
+    {
+     "id": "2436820",
+     "title": "Recent Game changer and Grand revisions (M23,J23,S23,D23,M24,J24,S24,D24,M25,J25, S25, D25, M26)",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2436821",
+       "title": "Recent Game Changer And Grand Revision",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436822",
+       "title": "March 23 Day 1 - December 2022 Question # 1 - Fonder company",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2436823",
+       "title": "March 23 Day 2 - December 2022 Question # 2 - Propelies company",
+       "type": "RecordedVideos",
+       "min": 109
+      },
+      {
+       "id": "2436824",
+       "title": "Grand Revision March 23 - June 2019 Question # 1 - Talam co",
+       "type": "RecordedVideos",
+       "min": 91
+      },
+      {
+       "id": "2436825",
+       "title": "June 23 Day 1 -December 2017 Question # 1 - Wardegul - interest rate hedging and June 2018 Question # 4 - Adverane co",
+       "type": "RecordedVideos",
+       "min": 355
+      },
+      {
+       "id": "2436844",
+       "title": "ACCA AFM GAME CHANGER DAY 1 13th May 2023 (d17q4, j18q4 and w22q5)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436826",
+       "title": "June 2023 webinar day 2 - june 2021 question 3 - gogarth company - currency hedgingWebinar Day 2",
+       "type": "RecordedVideos",
+       "min": 113
+      },
+      {
+       "id": "2436845",
+       "title": "ACCA AFM GAME CHANGER DAY 2 14th May 2023 (j21q3)",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436827",
+       "title": "Grand Revision June 23 - 21 May 2023 - June 2022 Question # 3 and December 2022 Question # 2",
+       "type": "RecordedVideos",
+       "min": 142
+      },
+      {
+       "id": "2436828",
+       "title": "September 23 Day 1 - September 2022 Question # 1 - Para fuels",
+       "type": "RecordedVideos",
+       "min": 136
+      },
+      {
+       "id": "2436846",
+       "title": "ACCA AFM GRAND REVISION SESSION 1 - 21 MAY 2023 j22q3, d22q2",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436829",
+       "title": "September 23 Day 2 - September 2022 Question # 2 - Lough co.",
+       "type": "RecordedVideos",
+       "min": 75
+      },
+      {
+       "id": "2436830",
+       "title": "Grand Revision September 23 - June 2023 Question # 3 - Blackbosca and June 2023 Question # 2 - Oxwick",
+       "type": "RecordedVideos",
+       "min": 163
+      },
+      {
+       "id": "2436854",
+       "title": "Day 1 December 23 - Useful tips to pass ACCA AFM by examining team",
+       "type": "RecordedVideos",
+       "min": 115
+      },
+      {
+       "id": "2436855",
+       "title": "Day 2 December 23 - June 2016 Question # 1 - Liroi company",
+       "type": "RecordedVideos",
+       "min": 148
+      },
+      {
+       "id": "2436831",
+       "title": "Grand Revision December 23 - September 2022 Question # 3 - Felinhen - Restructuring",
+       "type": "RecordedVideos",
+       "min": 70
+      },
+      {
+       "id": "2436832",
+       "title": "March 24 Day 1 - December 23 Question 1 - Mckeever co. - International investment appraisal",
+       "type": "RecordedVideos",
+       "min": 116
+      },
+      {
+       "id": "2436833",
+       "title": "March 24 Day 2 - December 23 Question 3 - Abertafol co. - hedging",
+       "type": "RecordedVideos",
+       "min": 113
+      },
+      {
+       "id": "2436834",
+       "title": "Grand Revision March 24",
+       "type": "RecordedVideos",
+       "min": 95
+      },
+      {
+       "id": "2436835",
+       "title": "June 24 Day 1 - June 24 webinar handout - share for share ratio and demerger",
+       "type": "RecordedVideos",
+       "min": 195
+      },
+      {
+       "id": "2436836",
+       "title": "June 24 Day 2 - June 24 webinar handout - implied pe ratio",
+       "type": "RecordedVideos",
+       "min": 108
+      },
+      {
+       "id": "2436837",
+       "title": "ACCA AFM Day 1 | Past Paper Question Jun'24 Q# 2 & Q# 3 | SEP\"24 - littlebrid and garnod",
+       "type": "RecordedVideos",
+       "min": 163
+      },
+      {
+       "id": "2436838",
+       "title": "ACCA AFM Day 2 | Past Paper Question Jun'24 Q# 1 | SEP\"24 - mahoney company",
+       "type": "RecordedVideos",
+       "min": 129
+      },
+      {
+       "id": "2436856",
+       "title": "AFM Grand Revision Sep 24",
+       "type": "RecordedVideos",
+       "min": 132
+      },
+      {
+       "id": "2436847",
+       "title": "ACCA AFM | Day 1 | M and M proposition application in spreadsheet | Tick Size and Tick Value |Dec'24",
+       "type": "RecordedVideos",
+       "min": 102
+      },
+      {
+       "id": "2436848",
+       "title": "ACCA AFM | Day 2 | Interest Rate Swaps & Collars | Dec'24",
+       "type": "RecordedVideos",
+       "min": 90
+      },
+      {
+       "id": "2436857",
+       "title": "Afm Grand Revision DEC 24",
+       "type": "RecordedVideos",
+       "min": 184
+      },
+      {
+       "id": "2436841",
+       "title": "acca afm webinar march25 day 1 8feb25 December 2024 question 1",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436839",
+       "title": "December 2024 Answer",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436840",
+       "title": "December 2024 Question Paper",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2436849",
+       "title": "AFM | Day 1 | Dec'24 Q#1 - Hedging | List of top 50 questions to do for Mar'25 attempt | Mar'25",
+       "type": "RecordedVideos",
+       "min": 170
+      },
+      {
+       "id": "2436850",
+       "title": "AFM | Day 2 | Dec'24 Q#2 & 3 - Mergers and Acquisitions, Dividend Valuation Model | Mar'25",
+       "type": "RecordedVideos",
+       "min": 132
+      },
+      {
+       "id": "2436842",
+       "title": "Grand Revision March 2025",
+       "type": "RecordedVideos",
+       "min": 125
+      },
+      {
+       "id": "2436851",
+       "title": "AFM | Day 1 | June'25 ACCA Official Mock Exam Solution | Sensitivity Analysis | June'25 Webinar",
+       "type": "RecordedVideos",
+       "min": 123
+      },
+      {
+       "id": "2436852",
+       "title": "AFM | day 2 | Interest Rate Swap | What to do in last three weeks to pass AFM | june'25 Webinar",
+       "type": "RecordedVideos",
+       "min": 214
+      },
+      {
+       "id": "2436843",
+       "title": "Afm Live Grand Revision Jun25",
+       "type": "RecordedVideos",
+       "min": 134
+      },
+      {
+       "id": "2536537",
+       "title": "September 2025 game changer day # 1 - June 2025 past paper - mergers and acquisitions I interest rate hedging I ratios",
+       "type": "RecordedVideos",
+       "min": 253
+      },
+      {
+       "id": "2536538",
+       "title": "September 2025 game changer Day # 2 - Interest rate swap I collars I lock in rate I margins I mark to market concept",
+       "type": "RecordedVideos",
+       "min": 203
+      },
+      {
+       "id": "2500663",
+       "title": "ACCA AFM Day 1 | Official Mock Discussion & Interest Rate Hedging | Dec'25 webinar",
+       "type": "RecordedVideos",
+       "min": 158
+      },
+      {
+       "id": "2500664",
+       "title": "ACCA AFM Day 2 | Margin, Mark to Market, Currency Hedging, Futures & Forwards | Dec'25 Webinar",
+       "type": "RecordedVideos",
+       "min": 175
+      },
+      {
+       "id": "2526824",
+       "title": "Game Changer Webinar Series Day 1 - Dec 25 Past Paper, Investment Appraisal and Risk Management| March'26 Attempt",
+       "type": "RecordedVideos",
+       "min": 182
+      },
+      {
+       "id": "2526825",
+       "title": "Game Changer Webinar Series Day 2 - Interest Rate Hedging and Derivatives | March'26 Attempt",
+       "type": "RecordedVideos",
+       "min": 230
+      },
+      {
+       "id": "2649702",
+       "title": "ACCA AFM Day 1 Game Changer Webinar Series Dec'26 | Pass AFM First Attempt | VIFHE",
+       "type": "RecordedVideos",
+       "min": 267
+      },
+      {
+       "id": "2649703",
+       "title": "ACCA AFM Day 2 Game Changer Webinar Series Dec'26 | Pass AFM First Attempt | VIFHE",
+       "type": "RecordedVideos",
+       "min": 270
+      }
+     ]
+    },
+    {
+     "id": "2494055",
+     "title": "Past Paper Bank",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2494056",
+       "title": "AFM LIVE CLASS 2 - JANUARY-2026 - JUNE 2019 Q3 NEWIMBER",
+       "type": "RecordedVideos",
+       "min": 190
+      },
+      {
+       "id": "2494057",
+       "title": "ACCA AFM LIVE CLASS 2 - JANUARY-2026 - JUNE 2019 Q3 NEWIMBER",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2494407",
+       "title": "ACCA AFM LIVE CLASS MARCH 2026 - 11JAN26 - hathway company march2020q3",
+       "type": "RecordedVideos",
+       "min": 62
+      },
+      {
+       "id": "2494409",
+       "title": "ACCA AFM LIVE CLASS MARCH 2026 - 11JAN26 - hathway company march2020q3",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2502914",
+       "title": "ACCA AFM Live class 1st Feb 2026 - December 24 Q3 dividend valuation method and December 2018 Q3 Adjusted present value method",
+       "type": "RecordedVideos",
+       "min": 205
+      },
+      {
+       "id": "2502915",
+       "title": "ACCA AFM Live class 1st Feb 2026 - December 24 Q3 dividend valuation method and December 2018 Q3 Adjusted present value method",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2526575",
+       "title": "Practice Session 2 - AFM December 2012 Question 3 - Sigra and Dentro",
+       "type": "RecordedVideos",
+       "min": 64
+      },
+      {
+       "id": "2526576",
+       "title": "Practice Session 2 December 2012 Question 3 - Sigra and Dentro",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2528043",
+       "title": "Practice Session 4 - Past Paper Question December 2013 Nubo company",
+       "type": "RecordedVideos",
+       "min": 51
+      },
+      {
+       "id": "2528044",
+       "title": "Practice Session 4 - Past Paper Question December 2013 Nubo company",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2528481",
+       "title": "Practice Session 5 - December 2016 - Q3 - dividend policy",
+       "type": "RecordedVideos",
+       "min": 36
+      },
+      {
+       "id": "2528482",
+       "title": "Practice Session 5 - December 2016 - Q3 - dividend policy",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2536025",
+       "title": "Hanwood Shoes Co",
+       "type": "RecordedVideos",
+       "min": 85
+      },
+      {
+       "id": "2536026",
+       "title": "December 2021 Q3 hanwood company",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2579395",
+     "title": "Game Changer Webinar Series - Sep'26",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2579396",
+       "title": "Game Changer Webinar Series - Sep'26 [Google Drive Link]",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2579397",
+       "title": "Game Changer Webinar Series Day 1",
+       "type": "RecordedVideos",
+       "min": 111
+      },
+      {
+       "id": "2579398",
+       "title": "Game Changer Webinar Series Day 2",
+       "type": "RecordedVideos",
+       "min": 89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2579138",
+   "title": "Recording of the Live Practice Sessions",
+   "type": "Directory",
+   "items": [
+    {
+     "id": "2579139",
+     "title": "Recording of Live Sessions",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2594693",
+       "title": "AFM - English & Urdu/Hindi : Meet & Greet + Practice Session 1",
+       "type": "RecordedVideos",
+       "min": 32
+      },
+      {
+       "id": "2595633",
+       "title": "AFM - English & Urdu/Hindi : Live Practice Session 2",
+       "type": "RecordedVideos",
+       "min": 81
+      },
+      {
+       "id": "2622602",
+       "title": "AFM - English & Urdu/Hindi : Live Practice Session 3",
+       "type": "RecordedVideos",
+       "min": 141
+      },
+      {
+       "id": "2623686",
+       "title": "AFM - English & Urdu/Hindi : Live Practice Session 4",
+       "type": "RecordedVideos",
+       "min": 21
+      },
+      {
+       "id": "2624212",
+       "title": "AFM - English & Urdu/Hindi : Live Practice Session 5",
+       "type": "RecordedVideos",
+       "min": 45
+      },
+      {
+       "id": "2624737",
+       "title": "AFM - English & Urdu/Hindi : Live Practice Session 6",
+       "type": "RecordedVideos",
+       "min": 31
+      },
+      {
+       "id": "2648697",
+       "title": "AFM - Eng & Urdu-Hindi Game Changer Webinar Series Day 1",
+       "type": "RecordedVideos",
+       "min": 267
+      },
+      {
+       "id": "2649203",
+       "title": "ACCA AFM DEC 26 - Game Changer Day # 1 - with notings",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2648799",
+       "title": "AFM - Eng & Urdu-Hindi Game Changer Webinar Series Day 2",
+       "type": "RecordedVideos",
+       "min": 270
+      },
+      {
+       "id": "2649202",
+       "title": "ACCA AFM DEC 26 - Game Changer Day # 2 - notings - updated",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2649263",
+       "title": "AFM - English & Urdu/Hindi : Revision Practice Session",
+       "type": "RecordedVideos",
+       "min": 152
+      },
+      {
+       "id": "2649262",
+       "title": "AFM - English & Urdu/Hindi : Pre-Mock Debrief Session",
+       "type": "RecordedVideos",
+       "min": 122
+      },
+      {
+       "id": "2649525",
+       "title": "AFM - English & Urdu/Hindi : Extensive Grand Revision Session",
+       "type": "RecordedVideos",
+       "min": 162
+      },
+      {
+       "id": "2649748",
+       "title": "AFM - English & Urdu/Hindi : Detailed Debrief Session",
+       "type": "RecordedVideos",
+       "min": 77
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2579116",
+   "title": "Weekly Assignment",
+   "type": "Directory",
+   "items": [
+    {
+     "id": "2595281",
+     "title": "Guideline on How to Access Assignments & Mocks",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2595282",
+       "title": "Guideline on How to Access Assignments & Mocks",
+       "type": "RecordedVideos"
+      }
+     ]
+    },
+    {
+     "id": "2595265",
+     "title": "Assignment - 01",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2595427",
+       "title": "Assignment # 1 - Fernhurst Co. Sec B. Investment appraisal",
+       "type": "Exam"
+      },
+      {
+       "id": "2621729",
+       "title": "Fernhurst Co",
+       "type": "RecordedVideos",
+       "min": 97
+      },
+      {
+       "id": "2621730",
+       "title": "Workings: Fernhurst Co. Sec B. Investment appraisal",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2621731",
+       "title": "Answer Key Fernhurst Co",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2595267",
+     "title": "Assignment - 02",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2622595",
+       "title": "Assignment # 2 - Sigra Co. Sec B. Mergers and Acquisitions",
+       "type": "Exam"
+      },
+      {
+       "id": "2623680",
+       "title": "Sigra Co",
+       "type": "RecordedVideos",
+       "min": 70
+      },
+      {
+       "id": "2623681",
+       "title": "Answer Key - Sigra",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2623682",
+       "title": "Assignment 2 - Sigra (Workings)",
+       "type": "StudyMaterial"
+      }
+     ]
+    },
+    {
+     "id": "2595288",
+     "title": "Assignment - 03",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2623679",
+       "title": "Assignment # 3 - Vogel Co. Sec B.",
+       "type": "Exam"
+      },
+      {
+       "id": "2624248",
+       "title": "Assignment # 3 - Vogel Co. Sec B.",
+       "type": "Exam"
+      }
+     ]
+    },
+    {
+     "id": "2595273",
+     "title": "Assignment - 04",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2624167",
+       "title": "Assignment 4 - Tippletine Co",
+       "type": "Exam"
+      }
+     ]
+    },
+    {
+     "id": "2595283",
+     "title": "Assignment - 05",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2624637",
+       "title": "Assignment 5 - Lamri Co",
+       "type": "Exam"
+      }
+     ]
+    },
+    {
+     "id": "2595266",
+     "title": "Assignment - 06",
+     "type": "Directory"
+    }
+   ]
+  },
+  {
+   "id": "2579113",
+   "title": "Mock Exam",
+   "type": "Directory",
+   "items": [
+    {
+     "id": "2579114",
+     "title": "Mocks",
+     "type": "Directory",
+     "items": [
+      {
+       "id": "2579115",
+       "title": "Complementary Mock",
+       "type": "StudyMaterial"
+      },
+      {
+       "id": "2649379",
+       "title": "AFM - Pre - Mock Exam",
+       "type": "Exam"
+      },
+      {
+       "id": "2649543",
+       "title": "Complementary Mock Exam",
+       "type": "Exam"
+      },
+      {
+       "id": "2649544",
+       "title": "Detailed Debrief Session - Complementary Mock - AFM",
+       "type": "RecordedVideos",
+       "min": 132
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

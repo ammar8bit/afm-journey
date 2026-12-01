@@ -62,6 +62,9 @@ def main() -> int:
                 err(f"{tag}: links.{k} is not a Google Drive file/folder URL")
         if links.get("notesKind") not in (None, "summary"):
             err(f"{tag}: links.notesKind must be 'summary' or absent")
+        for v in q.get("vifhe", []):
+            if not (str(v.get("id", "")).isdigit() and v.get("title") and v.get("where") and isinstance(v.get("min"), int)):
+                err(f"{tag}: each vifhe entry needs a numeric id, title, where and whole-number min")
         for a in q.get("attempts", []):
             if not DATE.match(a.get("date", "")):
                 err(f"{tag}: attempt date must be YYYY-MM-DD")
