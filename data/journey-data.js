@@ -797,7 +797,7 @@ window.AFM_DATA = {
      "date": "2026-12-02",
      "marks": 13.5,
      "by": "Claude",
-     "notes": "First attempt, unseen, time not recorded. Today's format: technical 10.75/20 + professional 2.75/5 = 13.5/25. (a) 4.5/6: culture and turnover point strong; missed Richard and Katy's 80% (easy control), unlisted valuation and founder loyalty, and that soft skills are hard to put online. (b) 2.5/9: asset beta 1.2 used (Ke 13.4% not 15%), growth formula divided by (1+Ke) again, $9m synergies valued as a 5%-growing perpetuity instead of (60+70+9) x 8.4 = 1,167.6m; target price and % of gains never computed (590.8m, 44.6%). Minimum price 615.6m right. (c) 3.75/5: white knight and counter-bid sound; feasibility of finding a bidder and staff resistance missed. Claude 13, Gemini afm-examiner (Hydrogen High) 14. Marking script: notes/marking/Garnod-Co-Jun2024-Q3-Marking.pdf"
+     "notes": "First attempt, unseen, time not recorded. Today's format: technical 10.75/20 + professional 2.75/5 = 13.5/25. (a) 4.5/6: culture and turnover point strong; missed Richard and Katy's 80% (easy control), unlisted valuation and founder loyalty, and that soft skills are hard to put online. (b) 2.5/9: asset beta 1.2 used (Ke 13.4% not 15%), growth formula divided by (1+Ke) again, $9m synergies valued as a 5%-growing perpetuity instead of (60+70+9) x 8.4 = 1,167.6m; target price and % of gains never computed (590.8m, 44.6%). Minimum price 615.6m right. (c) 3.75/5: white knight and counter-bid sound; feasibility of finding a bidder and staff resistance missed. Claude 13, Gemini afm-examiner (Hydrogen High) 14. Marking script: notes/marking/Garnod-Co-Jun2024-Q3-Marking.pdf. Same day: (b) redone from a blank sheet in under 10 minutes, all figures right (Ke 15%, Pilsur 526.3, combined 1,167.6, gain 161.3, minimum 615.6, target 590.8, 44.6%); per-share prices not shown."
     }
    ],
    "vifhe": [
@@ -3385,8 +3385,8 @@ window.AFM_DATA = {
    "area": "M&A and valuation (C)",
    "method": "FCFE valuation, minimum price, split of gains",
    "status": "weak",
-   "evidence": "Garnod (b) 2.5/9: asset beta for FCFE, extra discount, synergies mis-valued, gain split not done",
-   "plan": "Redo Garnod (b) from a blank sheet in 12 minutes with the gain-sharing template"
+   "evidence": "Garnod (b) 2.5/9 unseen; blank-sheet redo same day: all 7 figures right in under 10 minutes (no per-share prices)",
+   "plan": "Unseen test: next FCFE/gain-split question cold, e.g. in the mock"
   },
   {
    "area": "M&A and valuation (C)",
