@@ -1143,7 +1143,14 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-02",
+     "marks": 10,
+     "by": "Claude",
+     "notes": "Calculation drill after watching the tutor: part (a) only, 10/10. (b) 5 marks, (c) 5 marks and professional skills skipped on purpose, so 10 of 25 available attempted. Dividends 0.2513 + 2.5157 = $2.767/share, 304.4m; FCFF 27.2m, growth 10.99% unrounded (model rounds to 11%: 1,006.4m vs your 1,003.2m, both full marks), equity 902.9m; post-IPO 395.7m and 1,173.8m. Label nit: row 21 is equity value from FCFF, not 'FCTE'. Not unseen, so the methods stay to be tested cold."
+    }
+   ],
    "vifhe": [
     {
      "id": "2436850",
@@ -3377,9 +3384,9 @@ window.AFM_DATA = {
   {
    "area": "M&A and valuation (C)",
    "method": "Dividend valuation model with non-constant growth",
-   "status": "todo",
-   "evidence": "Never done",
-   "plan": "Learn + attempt: Zulla, day 14"
+   "status": "weak",
+   "evidence": "Zulla (a) 10/10 as a drill straight after the tutor video (not unseen)",
+   "plan": "Unseen test: next DVM question cold"
   },
   {
    "area": "M&A and valuation (C)",
