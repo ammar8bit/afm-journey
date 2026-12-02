@@ -792,7 +792,14 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-02",
+     "marks": 13.5,
+     "by": "Claude",
+     "notes": "First attempt, unseen, time not recorded. Today's format: technical 10.75/20 + professional 2.75/5 = 13.5/25. (a) 4.5/6: culture and turnover point strong; missed Richard and Katy's 80% (easy control), unlisted valuation and founder loyalty, and that soft skills are hard to put online. (b) 2.5/9: asset beta 1.2 used (Ke 13.4% not 15%), growth formula divided by (1+Ke) again, $9m synergies valued as a 5%-growing perpetuity instead of (60+70+9) x 8.4 = 1,167.6m; target price and % of gains never computed (590.8m, 44.6%). Minimum price 615.6m right. (c) 3.75/5: white knight and counter-bid sound; feasibility of finding a bidder and staff resistance missed. Claude 13, Gemini afm-examiner (Hydrogen High) 14. Marking script: notes/marking/Garnod-Co-Jun2024-Q3-Marking.pdf"
+    }
+   ],
    "vifhe": [
     {
      "id": "2436837",
@@ -2922,6 +2929,14 @@ window.AFM_DATA = {
    "analysis": 2,
    "scepticism": 0,
    "commercial": 1
+  },
+  {
+   "date": "2026-12-02",
+   "source": "Garnod Co",
+   "communication": null,
+   "analysis": 1,
+   "scepticism": 1,
+   "commercial": 1
   }
  ],
  "errors": [
@@ -3140,6 +3155,46 @@ window.AFM_DATA = {
    "mistake": "Finance policy discussion repeated one refinancing point; no pecking order, matching, economic environment or divestment",
    "rule": "Finance policy: optimal gearing, pecking order, matching, then change triggers: scope, cheap sources, economy, divestment",
    "lost": 4
+  },
+  {
+   "date": "2026-12-02",
+   "question": "Garnod Co",
+   "topic": "M&A & valuation",
+   "mistake": "Valued FCFE with the asset beta (1.2) instead of the equity beta (1.4)",
+   "rule": "FCFE is geared equity cash flow: equity beta. Asset beta only for ungeared work",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-02",
+   "question": "Garnod Co",
+   "topic": "M&A & valuation",
+   "mistake": "Divided the growth-model value by (1+Ke) again, pushing it back a year",
+   "rule": "FCFE0(1+g)/(Ke-g) is already a today value; no extra discount",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-02",
+   "question": "Garnod Co",
+   "topic": "M&A & valuation",
+   "mistake": "Treated 'multiple increases by 5%' as a 5% growth rate on synergies",
+   "rule": "Map each % to what it changes; combined value = (sum of FCFE + synergies) x new multiple",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-02",
+   "question": "Garnod Co",
+   "topic": "M&A & valuation",
+   "mistake": "Target price set to full post-acquisition value; % of gains to bidder never computed",
+   "rule": "Price = target value + target's share of gain; bidder % = (combined - price - bidder value) / gain",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-02",
+   "question": "Garnod Co",
+   "topic": "M&A & valuation",
+   "mistake": "Missed that Marhew's founders own 80% and will talk: control is easy",
+   "rule": "In target comparisons, always contrast who owns the shares and how easy control is",
+   "lost": 1
   }
  ],
  "journal": [],
@@ -3329,9 +3384,9 @@ window.AFM_DATA = {
   {
    "area": "M&A and valuation (C)",
    "method": "FCFE valuation, minimum price, split of gains",
-   "status": "todo",
-   "evidence": "Never done",
-   "plan": "Unseen after Zulla: Garnod, day 14"
+   "status": "weak",
+   "evidence": "Garnod (b) 2.5/9: asset beta for FCFE, extra discount, synergies mis-valued, gain split not done",
+   "plan": "Redo Garnod (b) from a blank sheet in 12 minutes with the gain-sharing template"
   },
   {
    "area": "M&A and valuation (C)",
@@ -3343,9 +3398,9 @@ window.AFM_DATA = {
   {
    "area": "M&A and valuation (C)",
    "method": "Takeover defences",
-   "status": "weak",
-   "evidence": "Joshua (b)(v) left blank twice",
-   "plan": "Garnod (c), day 14"
+   "status": "done",
+   "evidence": "Garnod (c) 3.75/5: white knight and counter-bid both argued; add feasibility of finding a bidder",
+   "plan": "Keep: for each defence, effective? feasible? who resists?"
   },
   {
    "area": "M&A and valuation (C)",
