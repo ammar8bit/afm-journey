@@ -1278,7 +1278,14 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-07",
+     "marks": 12,
+     "by": "Claude",
+     "notes": "Unseen, 48 min for (a)+(b) (36 allowed). (c) skipped by choice to mirror today's format: technical (a) 3/5 + (b) 7/15 = 10/20, professional 2/5. FCF valuation structure perfect (growing perpetuity on post-tax CF, level perpetuity on capex, yr3 factor). Lost: debt at book 200 not MV 220, pre-tax Kd in WACC, group asset beta as 1.21/0.6 instead of ungearing 1.4, no discussion of results. Model: WACC 9.5% to 9.9%, Poynins beta 0.935, Ke 9.0%, value 331.4m. Marking PDF: notes/marking/Newimber-Co-Jun2019-Q3-Marking.pdf."
+    }
+   ],
    "vifhe": [
     {
      "id": "2494056",
@@ -3233,6 +3240,38 @@ window.AFM_DATA = {
    "mistake": "(c) skipped the reliance-on-Gerd barrier and opened by copying the chair's list",
    "rule": "One action per named barrier; never restate the scenario",
    "lost": 1.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Newimber Co",
+   "topic": "Reconstruction & unbundling",
+   "mistake": "Debt taken at book value 200; coupon, premium and term were given to price it (MV 220)",
+   "rule": "Given coupon + redemption + years: price the bond at Kd first; gearing always at market values",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Newimber Co",
+   "topic": "Reconstruction & unbundling",
+   "mistake": "WACC used the pre-tax Kd of 4.5%",
+   "rule": "Kd in WACC is always Kd x (1 - T) unless the question says it is post-tax",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Newimber Co",
+   "topic": "Reconstruction & unbundling",
+   "mistake": "Group asset beta computed as clothing beta / 0.6, division beta as group x 0.4",
+   "rule": "Ungear the group equity beta; group asset beta = weighted average of division asset betas, solve for the missing one",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Newimber Co",
+   "topic": "Reconstruction & unbundling",
+   "mistake": "'Briefly discuss your results' left blank; 12 minutes over time",
+   "rule": "Three lines at the hard stop: value vs benchmark, challenge forecasts, name the risk",
+   "lost": 3
   }
  ],
  "journal": [],
