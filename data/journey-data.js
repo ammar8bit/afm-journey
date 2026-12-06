@@ -1576,7 +1576,14 @@ window.AFM_DATA = {
     "xlsx": "https://drive.google.com/file/d/1pcHWKxu6KcBwRBlg28q4-8rNlNvurQQb/view"
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-06",
+     "marks": 16.5,
+     "by": "Claude",
+     "notes": "Unseen, CBE spreadsheet, time not recorded. Technical 13.5/20 ((a) 6/9, (b) 3.5/5, (c) 4/6) + professional 3/5. Cash flows, flat perpetuity at the yr4 factor and 85% equity all right. Synergies entered as 326 not 18.6; added the 31.5 required gain into the gain line. Model: 19.9% with synergies, 12.4% without. Marking PDF: notes/marking/Halstock-Co-Dec2025-Q2-Marking.pdf."
+    }
+   ],
    "vifhe": [
     {
      "id": "2526824",
@@ -3202,6 +3209,30 @@ window.AFM_DATA = {
    "mistake": "Missed that Marhew's founders own 80% and will talk: control is easy",
    "rule": "In target comparisons, always contrast who owns the shares and how easy control is",
    "lost": 1
+  },
+  {
+   "date": "2026-12-06",
+   "question": "Halstock Co",
+   "topic": "M&A & valuation",
+   "mistake": "Synergies given as a PV of $18.6m entered as 326 in the firm value",
+   "rule": "A figure given as a present value is added once to firm value; never re-discount or capitalise it",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-06",
+   "question": "Halstock Co",
+   "topic": "M&A & valuation",
+   "mistake": "Added the 15% required gain (31.5) into the gain calculation; 159% and 27.4% gains not sense-checked",
+   "rule": "Gain = combined equity - price paid - bidder value today; the target % is only compared at the end",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-06",
+   "question": "Halstock Co",
+   "topic": "M&A & valuation",
+   "mistake": "(c) skipped the reliance-on-Gerd barrier and opened by copying the chair's list",
+   "rule": "One action per named barrier; never restate the scenario",
+   "lost": 1.5
   }
  ],
  "journal": [],
