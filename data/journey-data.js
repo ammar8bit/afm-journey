@@ -4,7 +4,7 @@ window.AFM_DATA = {
   "candidate": "AFM candidate",
   "start": "2026-11-19",
   "exam": "2026-12-11",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "planRule": "Every calculation method in the syllabus learned and attempted before Mock 1 on 4 Dec. New topic: learn it first, attempt that question, then a second one unseen. Mar/Jun 2026 and Sep/Dec 2025 papers kept unseen for the mocks.",
   "mock1": "2026-12-04"
  },
@@ -423,7 +423,7 @@ window.AFM_DATA = {
    "reality": "Today you prove the last three days stuck: unseen questions on methods you learned this week. Then you stop, set up, sleep. Tired brains leave requirements blank, and you already have that habit."
   },
   {
-   "status": null,
+   "status": "Done",
    "actualHours": null,
    "day": 16,
    "phase": "3 Mocks and repair",
@@ -2848,15 +2848,15 @@ window.AFM_DATA = {
   {
    "id": "M1",
    "paper": "ACCA Mar/Jun 2026 (unseen)",
-   "questions": "Practice Platform past exam",
+   "questions": "Pittu Co / Colmcille Co / Trimpley Co",
    "day": 16,
    "target": 0.5,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "prof": null,
-   "date": null,
-   "lessons": ""
+   "q1": 16.5,
+   "q2": 12.5,
+   "q3": 18,
+   "prof": 7.5,
+   "date": "2026-12-07",
+   "lessons": "47/100, 3 short of a pass. Sat Q1, Q3, Q2. Q1 overran: (iv) and (v) (16 marks) never written and the word processor saved empty, so no report. Q3 18/25 and Q2 (b) 4/5 show the discussion is there. Repeats: lock-in rate with forecasts given, growth ^(1/3), division beta subtracted, synergies not multiplied, wrong side of the quote. Fixed: MV of debt, MBI vs MBO, capacity vs dividend. Marking PDF: notes/marking/Mock-MarJun2026-Full-Paper-Marking.pdf; answers: attempts-mock-j26/mock-j26-my-answers.md."
   },
   {
    "id": "M2",
@@ -2963,6 +2963,14 @@ window.AFM_DATA = {
    "source": "Garnod Co",
    "communication": null,
    "analysis": 1,
+   "scepticism": 1,
+   "commercial": 1
+  },
+  {
+   "date": "2026-12-07",
+   "source": "Mock 1 (Mar/Jun 2026)",
+   "communication": 0,
+   "analysis": 2,
    "scepticism": 1,
    "commercial": 1
   }
@@ -3311,6 +3319,78 @@ window.AFM_DATA = {
    "mistake": "Never compared dividend needed (1,123) with dividend capacity; trend calculations missing",
    "rule": "Viability = capacity vs required, stated in one line; do the 5 trend lines the data table invites",
    "lost": 4
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Lock-in rate (basis, unexpired basis) used although forecast closing spot and futures were given; gain counted twice",
+   "rule": "Forecasts given: foreign amount at forecast spot +/- futures gain. No basis, no lock-in",
+   "lost": 1.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Currency tick value 125,000 x 0.0001 x 3/12 and 27 ticks for a 0.27 move; contracts at spot 3.666 not futures 3.22",
+   "rule": "Tick = 0.0001 x contract size, no 3/12. Ticks = move / 0.0001. Contracts at futures price",
+   "lost": 1.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Wrong side of two-way quotes: 3.66 and 3.20 used, 3.56 and 3.12 correct",
+   "rule": "Ask which rate costs you more; the bank always uses that one",
+   "lost": 0.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Margin account shown in $, ticks from spot to futures, topped up to maintenance not initial, day 2 gain booked as a loss",
+   "rule": "Margin in contract currency; ticks futures to futures; below maintenance, top up to initial",
+   "lost": 2.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "Growth on total dividends ^(1/4) though shares changed 800m to 1,000m; extra 10% tax on subsidiary profit missed; invented TAD in tax",
+   "rule": "DPS growth, count the gaps (^1/3); home tax minus foreign tax on the whole foreign profit; tax = 30% x (PBIT - interest)",
+   "lost": 2.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Q1 (iv), (v), (i) comments and (ii) explanation never written; no report (word processor empty)",
+   "rule": "Q1 order: report skeleton, easy calc, every discussion part, then the hard hedging calcs",
+   "lost": 22
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Colmcille Co",
+   "topic": "Cost of capital & APV",
+   "mistake": "Division asset beta = group beta - 0.9 (0.33) instead of solving the weighted average (2.53); second time after Newimber",
+   "rule": "Beta2 = (Beta group - w1 x Beta1) / w2; a risky division must come out above the group",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Colmcille Co",
+   "topic": "Reconstruction & unbundling",
+   "mistake": "Demerger said to be done by MBI or MBO; no-cash point missed; (c)(ii) FCFE and comments not reached",
+   "rule": "Demerger: same shareholders, separate company, no cash raised. MBI, MBO, sell-off are sales",
+   "lost": 6.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Trimpley Co",
+   "topic": "M&A & valuation",
+   "mistake": "Combined value built by adding 10 points to FCFE/market cap; Trimpley FCFE left out; synergies added once; % gain on total gain not Rushock's market cap",
+   "rule": "Combined = (FCFE A + FCFE T + annual synergies) x new multiple; % gain = gain / bidder market cap",
+   "lost": 4
   }
  ],
  "journal": [],
@@ -3325,9 +3405,16 @@ window.AFM_DATA = {
   {
    "area": "Treasury & risk (E)",
    "method": "Currency futures: buy/sell, month, contracts, lock-in rate",
-   "status": "done",
-   "evidence": "Gogarth, Passmore, Mahoney 5/6 hedging",
+   "status": "weak",
+   "evidence": "Gogarth, Passmore, Mahoney 5/6; Mock 1 Pittu (i) 4.5/9: lock-in rate used with forecasts given, tick value with 3/12",
    "plan": null
+  },
+  {
+   "area": "Treasury & risk (E)",
+   "method": "Futures margin and mark-to-market",
+   "status": "weak",
+   "evidence": "Mock 1 Pittu (ii) 2.5/5: layout right, shown in $ and topped up to maintenance",
+   "plan": "Redo Pittu (ii) from a blank sheet"
   },
   {
    "area": "Treasury & risk (E)",
@@ -3445,7 +3532,7 @@ window.AFM_DATA = {
    "area": "Cost of capital (B)",
    "method": "Re-gearing betas, CAPM, WACC",
    "status": "done",
-   "evidence": "Joshua 5/5 twice",
+   "evidence": "Joshua 5/5 twice; Mock 1 Colmcille (c)(i) 3/5: MV of debt right, division beta subtracted",
    "plan": null
   },
   {
@@ -3501,7 +3588,7 @@ window.AFM_DATA = {
    "area": "M&A and valuation (C)",
    "method": "FCFE valuation, minimum price, split of gains",
    "status": "weak",
-   "evidence": "Garnod (b) 2.5/9 unseen; blank-sheet redo same day: all 7 figures right in under 10 minutes (no per-share prices)",
+   "evidence": "Garnod (b) 2.5/9 unseen; blank-sheet redo same day: all 7 figures right in under 10 minutes (no per-share prices); Mock 1 Trimpley (b)(i) 6/10: multiple not applied, synergies added once",
    "plan": "Unseen test: next FCFE/gain-split question cold, e.g. in the mock"
   },
   {
@@ -3535,22 +3622,22 @@ window.AFM_DATA = {
   {
    "area": "Reorganisation (D)",
    "method": "Unbundling / sell-off: price, EPS, SFP, WACC",
-   "status": "todo",
-   "evidence": "Never done",
+   "status": "weak",
+   "evidence": "Mock 1 Colmcille (a)+(b) 7/9; asset-based valuation (c)(ii) unfinished",
    "plan": "Unseen after Newimber: Eview (a), day 18"
   },
   {
    "area": "Reorganisation (D)",
    "method": "MBO / MBI, financial reconstruction schemes",
-   "status": "todo",
-   "evidence": "Never done",
+   "status": "weak",
+   "evidence": "Mock 1 Trimpley (a) MBI 5/6; reconstruction schemes still not done",
    "plan": "Corporate restructuring video, day 14"
   },
   {
    "area": "Financial strategy (A)",
    "method": "Dividend capacity (FCFE) and dividend policy",
-   "status": "todo",
-   "evidence": "Never done",
+   "status": "done",
+   "evidence": "Cadnam 10/25; Mock 1 Pittu (iii) 7.5/10 (growth ^1/3 and extra subsidiary tax missed); policy (v) not written",
    "plan": "Learn + attempt: Cadnam, day 17 (after the mock)"
   },
   {
@@ -3578,14 +3665,14 @@ window.AFM_DATA = {
    "area": "Exam technique",
    "method": "Section A report: header, intro, headings, conclusion",
    "status": "weak",
-   "evidence": "McKeever and Joshua: no report written",
+   "evidence": "McKeever and Joshua: no report written; Mock 1 Pittu: no report (word processor saved empty)",
    "plan": "Northney day 15, Kampai day 17"
   },
   {
    "area": "Exam technique",
    "method": "Discussion parts never left blank",
    "status": "weak",
-   "evidence": "73 technical marks left blank across 5 scripts",
+   "evidence": "73 technical marks left blank across 5 scripts; Mock 1: Q1 (iv)+(v) 16 marks blank",
    "plan": "Every question from day 12"
   },
   {
