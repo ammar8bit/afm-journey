@@ -1105,7 +1105,14 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-07",
+     "marks": 10,
+     "by": "Claude",
+     "notes": "Unseen, 48 min on (a)+(b) (31 allowed); (c) not attempted. Technical (a) 3/5 + (b) 6.5/12 + (c) 0/8 = 9.5/25 scaled to 7.5/20, professional 2.5/5. Revenue = profit/1.02 instead of /0.02 (capacity 1,281 vs 326). 318 of 686 discussion words in (b) were (c) points. Marking PDF with time diagnosis: notes/marking/Cadnam-Co-Dec2019-Q2-Marking.pdf."
+    }
+   ],
    "vifhe": [
     {
      "id": "2182084",
@@ -3272,6 +3279,38 @@ window.AFM_DATA = {
    "mistake": "'Briefly discuss your results' left blank; 12 minutes over time",
    "rule": "Three lines at the hard stop: value vs benchmark, challenge forecasts, name the risk",
    "lost": 3
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Cadnam Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "Revenue from a 2% margin taken as profit/1.02 (revenue below profit); additional investment 19 vs 975",
+   "rule": "Margin x% means divide by x/100; increase x% means divide by 1+x. Revenue must exceed profit",
+   "lost": 2
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Cadnam Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "Governance and remuneration points written in (b), scoring 0 there; (c) left blank",
+   "rule": "Plan 2 minutes: file every point under the requirement whose verb it answers",
+   "lost": 3
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Cadnam Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "686 words for 6 discussion marks (about 140 words a mark); 17 minutes over time",
+   "rule": "One mark = one 40-word point: judgement, evidence number, consequence",
+   "lost": 4
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Cadnam Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "Never compared dividend needed (1,123) with dividend capacity; trend calculations missing",
+   "rule": "Viability = capacity vs required, stated in one line; do the 5 trend lines the data table invites",
+   "lost": 4
   }
  ],
  "journal": [],
