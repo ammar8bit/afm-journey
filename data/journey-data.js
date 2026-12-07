@@ -2851,12 +2851,12 @@ window.AFM_DATA = {
    "questions": "Pittu Co / Colmcille Co / Trimpley Co",
    "day": 16,
    "target": 0.5,
-   "q1": 16.5,
+   "q1": 36,
    "q2": 12.5,
    "q3": 18,
-   "prof": 7.5,
+   "prof": 12.5,
    "date": "2026-12-07",
-   "lessons": "47/100, 3 short of a pass. Sat Q1, Q3, Q2. Q1 overran: (iv) and (v) (16 marks) never written and the word processor saved empty, so no report. Q3 18/25 and Q2 (b) 4/5 show the discussion is there. Repeats: lock-in rate with forecasts given, growth ^(1/3), division beta subtracted, synergies not multiplied, wrong side of the quote. Fixed: MV of debt, MBI vs MBO, capacity vs dividend. Marking PDF: notes/marking/Mock-MarJun2026-Full-Paper-Marking.pdf; answers: attempts-mock-j26/mock-j26-my-answers.md."
+   "lessons": "66.5/100, a pass (the platform said 47: it saved the whole Q1 word-processor report empty; re-marked 8 Dec from a retype from memory, so treat 66.5 as the top of the range). Sat Q1, Q3, Q2. Q1 36/50: (iv) 5.5/8, (v) 5/8, professional 7/10, but the long report ate Q2's time. Conclusions ignored the exhibits (forwards recommended despite Exhibit 1; CEO covenant claim accepted). Repeats: lock-in rate with forecasts given, growth ^(1/3), division beta subtracted, synergies not multiplied, wrong side of the quote. Fixed: MV of debt, MBI vs MBO, capacity vs dividend. Marking PDF: notes/marking/Mock-MarJun2026-Full-Paper-Marking.pdf; answers: attempts-mock-j26/mock-j26-my-answers.md and q1-retype-pack.md."
   },
   {
    "id": "M2",
@@ -2969,7 +2969,7 @@ window.AFM_DATA = {
   {
    "date": "2026-12-07",
    "source": "Mock 1 (Mar/Jun 2026)",
-   "communication": 0,
+   "communication": 2,
    "analysis": 2,
    "scepticism": 1,
    "commercial": 1
@@ -3364,9 +3364,33 @@ window.AFM_DATA = {
    "date": "2026-12-07",
    "question": "Pittu Co",
    "topic": "FX hedging",
-   "mistake": "Q1 (iv), (v), (i) comments and (ii) explanation never written; no report (word processor empty)",
-   "rule": "Q1 order: report skeleton, easy calc, every discussion part, then the hard hedging calcs",
-   "lost": 22
+   "mistake": "Whole Q1 word-processor report (comments, explanations, (iv), (v), assumptions) saved empty by the platform; written but lost",
+   "rule": "Before leaving a question, click into the sheet and back: is the text still there? If not, tell the invigilator before exiting",
+   "lost": 19.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "(iv) concluded 'use forwards' although Exhibit 1 says Pittu is leaving forwards because counterparty risk rose; basis risk and margin cash flow not discussed",
+   "rule": "Re-read the exhibit line before every conclusion; answer the board's named worries (basis, margin) first",
+   "lost": 2.5
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "Dividend capacity & policy",
+   "mistake": "(v) no shortfall figure quoted, FD's subsidiary and reserves ideas not tested, CEO's covenant claim taken as fact, M&M not named",
+   "rule": "Quote the shortfall; test each director's idea with your own numbers; covenants can be renegotiated",
+   "lost": 3
+  },
+  {
+   "date": "2026-12-07",
+   "question": "Pittu Co",
+   "topic": "FX hedging",
+   "mistake": "Over-wrote the Q1 report (long intro, conclusion, assumptions) and pushed Q2 out of time",
+   "rule": "Skeleton in 4 minutes; one line per assumption with its so-what; 3-line conclusion",
+   "lost": 5
   },
   {
    "date": "2026-12-07",
@@ -3664,9 +3688,9 @@ window.AFM_DATA = {
   {
    "area": "Exam technique",
    "method": "Section A report: header, intro, headings, conclusion",
-   "status": "weak",
-   "evidence": "McKeever and Joshua: no report written; Mock 1 Pittu: no report (word processor saved empty)",
-   "plan": "Northney day 15, Kampai day 17"
+   "status": "done",
+   "evidence": "McKeever and Joshua: no report written; Mock 1 Pittu: full report written (7/10 professional on retype) but lost by the platform, and too slow",
+   "plan": "Keep it to a 4-minute skeleton"
   },
   {
    "area": "Exam technique",
