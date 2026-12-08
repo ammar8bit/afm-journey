@@ -2670,7 +2670,14 @@ window.AFM_DATA = {
     }
    },
    "video": true,
-   "attempts": [],
+   "attempts": [
+    {
+     "date": "2026-12-09",
+     "marks": 18.5,
+     "by": "Claude + Gemini",
+     "notes": "Technical (a) 6/7 + (b) 10/15 + (c) 3/3 = 19/25 scaled to 15/20 (both markers); professional Claude 3, Gemini 4, agreed 3.5/5. Lost marks: 0.40% margin left out (FRA 708,000 vs 756,000), 72 contracts not 96 (x 4/3), futures gain from lock-in rate (83 ticks vs 69), puts labelled sell, premium left out of options total. Discussion and smoothing near full. Marking PDF: notes/marking/Brandon-Co-Dec2021-Q2-Marking.pdf."
+    }
+   ],
    "vifhe": [
     {
      "id": "2182202",
@@ -2973,6 +2980,14 @@ window.AFM_DATA = {
    "analysis": 2,
    "scepticism": 1,
    "commercial": 1
+  },
+  {
+   "date": "2026-12-09",
+   "source": "Brandon Co (Dec 2021 Q2)",
+   "communication": null,
+   "analysis": 2,
+   "scepticism": 1,
+   "commercial": 2
   }
  ],
  "errors": [
@@ -3415,6 +3430,46 @@ window.AFM_DATA = {
    "mistake": "Combined value built by adding 10 points to FCFE/market cap; Trimpley FCFE left out; synergies added once; % gain on total gain not Rushock's market cap",
    "rule": "Combined = (FCFE A + FCFE T + annual synergies) x new multiple; % gain = gain / bidder market cap",
    "lost": 4
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Brandon Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Borrowing margin (base + 0.40%) left out of FRA, futures and options interest",
+   "rule": "Interest line first: (rate + margin) x months/12 x amount; FRA net rate = FRA rate + margin",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Brandon Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Contracts = 36m / 500k = 72; loan is 4 months",
+   "rule": "Contracts = amount / size x loan months / 3 (96)",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Brandon Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Futures gain taken as lock-in rate - closing futures (83 ticks), double-counting unexpired basis",
+   "rule": "Futures gain = opening futures - closing futures (93.95 - 93.26 = 69 ticks)",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Brandon Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Options written as sell puts for a borrower",
+   "rule": "Borrower buys puts; depositor buys calls",
+   "lost": 1
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Brandon Co",
+   "topic": "Interest rate hedging & netting",
+   "mistake": "Premium worked out but left out of the options net cost",
+   "rule": "Options net = interest - option gain + premium; add an effective % row",
+   "lost": 1
   }
  ],
  "journal": [],
