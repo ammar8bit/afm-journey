@@ -1,8 +1,8 @@
 """Build the single-file AFM Journey page.
 
 Reads   src/index.template.html, data/journey-data.js and vendor/*
-Writes  dist/index.html: one self-contained file with the data, GSAP, fonts and
-        icons inlined, so it works offline, by double-click and on GitHub Pages.
+Writes  dist/index.html: one self-contained file with the trimmed data and fonts
+        inlined, so it works offline, by double-click and on GitHub Pages.
 
     python scripts/build.py
 
@@ -51,24 +51,24 @@ def font_css() -> str:
     )
 
 
-def icon_css() -> str:
-    css = (VENDOR / "phosphor" / "style.css").read_text(encoding="utf-8")
-    return re.sub(
-        r"src:\s*url\(\"\./Phosphor\.woff2\"\)[^;]*;",
-        'src:url(%s) format("woff2");' % b64(VENDOR / "phosphor" / "Phosphor.woff2"),
-        css,
-    )
+def slim_data() -> str:
+    """Only what the page shows: drop lecture lists, Drive links and the raw error log."""
+    import json
+    src = DATA.read_text(encoding="utf-8")
+    i = src.index("{", src.index("AFM_DATA"))
+    d = json.loads(src[i: src.rindex("}") + 1])
+    keep_q = ("name", "sitting", "marks", "topic", "attempts")
+    d["questions"] = [{k: q[k] for k in keep_q} for q in d["questions"] if q.get("attempts")]
+    for k in ("errors", "skills", "topicFrequency"):
+        d.pop(k, None)
+    return "window.AFM_DATA = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";"
 
 
 def main() -> None:
     html = SRC.read_text(encoding="utf-8")
     swaps = {
         '<link rel="stylesheet" href="../vendor/fonts/fonts.css">': "<style>\n%s\n</style>" % font_css(),
-        '<link rel="stylesheet" href="../vendor/phosphor/style.css">': "<style>\n%s\n</style>" % icon_css(),
-        '<script src="../data/journey-data.js"></script>': "<script>\n%s\n</script>" % js(DATA),
-        '<script src="../vendor/gsap.min.js"></script>': "<script>\n%s\n</script>" % js(VENDOR / "gsap.min.js"),
-        '<script src="../vendor/ScrollTrigger.min.js"></script>': "<script>\n%s\n</script>" % js(VENDOR / "ScrollTrigger.min.js"),
-        '<script src="../vendor/Flip.min.js"></script>': "<script>\n%s\n</script>" % js(VENDOR / "Flip.min.js"),
+        '<script src="../data/journey-data.js"></script>': "<script>\n%s\n</script>" % slim_data(),
     }
     for tag, inline in swaps.items():
         if tag not in html:

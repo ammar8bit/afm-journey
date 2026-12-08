@@ -33,12 +33,18 @@ def main() -> int:
         if not DATE.match(str(d["meta"].get(key, ""))):
             err(f"meta.{key} must be YYYY-MM-DD")
 
-    days = d["days"]
-    if [x["day"] for x in days] != list(range(1, len(days) + 1)):
-        err("days must be numbered 1..N in order")
-    for x in days:
-        if x.get("status") not in (None, "Done"):
-            err(f"day {x['day']}: status must be null or 'Done'")
+    for t in d["timeline"]:
+        if not DATE.match(t.get("date", "")) or not isinstance(t.get("done"), bool) or not t.get("what"):
+            err(f"timeline entry {t}: needs date YYYY-MM-DD, done true/false and what")
+
+    areas = set()
+    for l in d["lessons"]:
+        areas.add(l.get("area"))
+        if not (l.get("id") and l.get("title") and l.get("why") and l.get("do") and l.get("seen")):
+            err(f"lesson {l.get('id')}: needs id, title, why, do and seen")
+        for x in l.get("seen", []):
+            if not DATE.match(x.get("date", "")) or not x.get("q") or not x.get("what"):
+                err(f"lesson {l.get('id')}: each seen entry needs q, date and what")
 
     ids = set()
     for q in d["questions"]:
@@ -50,8 +56,6 @@ def main() -> int:
             err(f"{tag}: tier must be 1, 2 or 3")
         if q["topic"] not in topics:
             err(f"{tag}: topic '{q['topic']}' is not a topicFrequency key")
-        if q["day"] is not None and not 1 <= q["day"] <= len(days):
-            err(f"{tag}: day out of range")
         year = re.search(r"(\d{4})", q["sitting"])
         if q["tier"] in (1, 2) and year and int(year.group(1)) < 2023 and not q.get("why"):
             err(f"{tag}: core question before 2023 needs a 'why'")
@@ -91,7 +95,7 @@ def main() -> int:
         print("\n".join("  - " + e for e in errs))
         return 1
     core = sum(1 for q in d["questions"] if q["tier"] in (1, 2))
-    print(f"OK: {len(d['questions'])} questions ({core} core), {len(days)} days, "
+    print(f"OK: {len(d['questions'])} questions ({core} core), {len(d["lessons"])} lessons, "
           f"{len(d['mocks'])} mocks, {len(d['errors'])} logged mistakes")
     return 0
 
