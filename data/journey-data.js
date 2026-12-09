@@ -3150,7 +3150,7 @@ window.AFM_DATA = {
   {
    "date": "2026-12-10",
    "done": false,
-   "what": "Light day. Read the exam-day checks and the top 10 lessons twice. One timed drill each: futures gain route + lock-in check, money market hedge, beta of a division. Formulas only: duration, VaR, bond YTM. Stop by mid-afternoon."
+   "what": "Light day, no new attempts. Review the questions already attempted against their model answers: hedging set, then cost of capital and M&A, then dividends and reconstruction. Read the exam-day checks and the top 10 lessons twice. Stop by mid-afternoon."
   },
   {
    "date": "2026-12-11",
