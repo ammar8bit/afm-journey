@@ -2160,7 +2160,7 @@ window.AFM_DATA = {
    "q3": 18,
    "prof": 12.5,
    "date": "2026-12-07",
-   "lessons": "66.5/100, a pass (the platform said 47: it saved the whole Q1 word-processor report empty; re-marked 8 Dec from a retype from memory, so treat 66.5 as the top of the range). Sat Q1, Q3, Q2. Q1 36/50: (iv) 5.5/8, (v) 5/8, professional 7/10, but the long report ate Q2's time. Conclusions ignored the exhibits (forwards recommended despite Exhibit 1; CEO covenant claim accepted). Repeats: lock-in rate with forecasts given, growth ^(1/3), division beta subtracted, synergies not multiplied, wrong side of the quote. Fixed: MV of debt, MBI vs MBO, capacity vs dividend. Marking PDF: notes/marking/Mock-MarJun2026-Full-Paper-Marking.pdf; answers: attempts-mock-j26/mock-j26-my-answers.md and q1-retype-pack.md."
+   "lessons": "66.5/100, a pass (the platform said 47: it saved the whole Q1 word-processor report empty; re-marked 8 Dec from a retype from memory, so treat 66.5 as the top of the range). Sat Q1, Q3, Q2. Q1 36/50: (iv) 5.5/8, (v) 5/8, professional 7/10, but the long report ate Q2's time. Conclusions ignored the exhibits (forwards recommended despite Exhibit 1; CEO covenant claim accepted). Repeats: lock-in rate with forecasts given, growth ^(1/3), division beta subtracted, synergies not multiplied, wrong side of the quote. Fixed: MV of debt, MBI vs MBO, capacity vs dividend. Marking PDF: notes/marking/Mock-MarJun2026-Full-Paper-Marking.pdf; answers: attempts-mock-j26/mock-j26-my-answers.md and q1-retype-pack.md. Calc redo 9 Dec (no model answer except Q2 beta, MTM notes glanced at): Q1 calcs 17.5/20 [(i) 4.5/7: futures direction labelled buy, futures gain built as a conversion; (ii) 3/3; (iii) 10/10 incl. extra 10% tax and ^1/3 growth]. Q3 (b)(i) 10/10. Q2 (c) redone with the model answer open, not scored."
   }
  ],
  "skills": [
@@ -2797,6 +2797,14 @@ window.AFM_DATA = {
    "mistake": "P/E valuation of the enlarged bidder added the spun-off company's FCF instead of the retained department's earnings",
    "rule": "Map each piece to one method: retained part's earnings x new P/E; spun-off part valued separately by FCF",
    "lost": 1
+  },
+  {
+   "date": "2026-12-09",
+   "question": "Mock 1 redo (Pittu Co)",
+   "topic": "FX hedging",
+   "mistake": "Labelled the hedge 'buy $ futures' and built the futures gain as W£ ÷ two futures prices",
+   "rule": "Give $ = sell $ futures. Gain = price change × $125,000 × contracts in W£, converted at closing spot",
+   "lost": 2.5
   }
  ],
  "methods": [
@@ -3137,7 +3145,7 @@ window.AFM_DATA = {
   {
    "date": "2026-12-09",
    "done": true,
-   "what": "Brandon 18.5/25. Adverane (money market hedge, netting), Fitzharis, Blackbosca marked: calcs 11/15, 13/13, 10/10."
+   "what": "Brandon 18.5/25. Adverane (money market hedge, netting), Fitzharis, Blackbosca marked: calcs 11/15, 13/13, 10/10. Mock 1 calc redo: Q1 17.5/20, Q3 (b)(i) 10/10, Q2 (c) with the answer open."
   },
   {
    "date": "2026-12-10",
@@ -3246,6 +3254,12 @@ window.AFM_DATA = {
      "date": "2026-12-09",
      "what": "Never wrote 'buy CHF futures' or the 46 contracts",
      "lost": 2
+    },
+    {
+     "q": "Mock 1 redo (Pittu)",
+     "date": "2026-12-09",
+     "what": "Set-up said 'Buy Sept futures' for a $ company paying W£. It gives $, so it sells $ futures.",
+     "lost": 1
     }
    ],
    "fixed": "Northney and Fitzharis collars had the right buy/sell pair."
@@ -3287,7 +3301,7 @@ window.AFM_DATA = {
      "lost": 1
     }
    ],
-   "fixed": "Basis and unexpired basis now right (Brandon, Fitzharis, Adverane's predicted futures rate)."
+   "fixed": "Basis and unexpired basis now right (Brandon, Fitzharis, Adverane's predicted futures rate). Mock 1 redo: no lock-in rate when forecasts were given."
   },
   {
    "id": "units",
@@ -3319,6 +3333,12 @@ window.AFM_DATA = {
      "date": "2026-12-09",
      "what": "72 contracts, should be 96 (x 4/3)",
      "lost": 1
+    },
+    {
+     "q": "Mock 1 redo (Pittu)",
+     "date": "2026-12-09",
+     "what": "Futures gain worked as a currency conversion (W£ amount ÷ 3.22 and ÷ 2.95). Gain = 0.27 × 125,000 × 994 = W£33.5m, then ÷ 3.12 = $10.75m.",
+     "lost": 1.5
     }
    ],
    "fixed": "Premium % and contract count right in Fitzharis (576) and Brandon's premium."
@@ -3359,7 +3379,8 @@ window.AFM_DATA = {
      "what": "Spot typed 1.222 for 1.1222; netting not at mid-rates",
      "lost": 1.5
     }
-   ]
+   ],
+   "fixed": "Mock 1 redo: right quote sides (3.56 now, 3.12 at the end)."
   },
   {
    "id": "conclude",
@@ -3495,7 +3516,8 @@ window.AFM_DATA = {
      "what": "Target FCFE left out; synergies added, not multiplied",
      "lost": 3
     }
-   ]
+   ],
+   "fixed": "Mock 1 redo (Trimpley): (both FCFEs + synergies) × the new multiple, right in both scenarios."
   },
   {
    "id": "gain",
@@ -3622,7 +3644,8 @@ window.AFM_DATA = {
      "what": "Growth ^(1/4) on total dividends; shares had changed",
      "lost": 2.5
     }
-   ]
+   ],
+   "fixed": "Mock 1 redo: dividend growth from DPS over 3 years (^1/3) = 8.01%, right."
   },
   {
    "id": "instruments",
@@ -3863,7 +3886,8 @@ window.AFM_DATA = {
      "what": "Margin in $, topped up to maintenance, day 2 gain booked as a loss",
      "lost": 2.5
     }
-   ]
+   ],
+   "fixed": "Mock 1 redo: mark-to-market in W£, 30 and 11 ticks × W£12.50 × 994, top-up to the initial margin, day 2 gain: all right."
   },
   {
    "id": "platform",
